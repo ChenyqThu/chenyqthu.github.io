@@ -839,6 +839,108 @@
     html[data-theme="dark"] .pill-btn--download { color: #04101B; }
     .pill-btn--download:hover { filter: brightness(1.06); }
 
+    /* Per-Stop Segmented Route Quick Nav */
+    .route-stops-wrap {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border-hairline);
+    }
+    .route-stops-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .route-stops-head strong {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .route-stops-head span {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .route-stops-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+      gap: 9px;
+    }
+    .route-stop-card {
+      border-radius: 13px;
+      padding: 10px 11px;
+      background: var(--bg-inset);
+      border: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7px;
+    }
+    .route-stop-card--highlight {
+      border-color: var(--accent-pine-bd);
+      background: var(--accent-pine-bg);
+    }
+    .route-stop-card--alt {
+      border-style: dashed;
+      border-color: var(--accent-amber-bd);
+    }
+    .route-stop-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .route-stop-step {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--accent-fjord);
+    }
+    .route-stop-card--highlight .route-stop-step { color: var(--accent-pine); }
+    .route-stop-card--alt .route-stop-step { color: var(--accent-amber); }
+    .route-stop-leg {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-muted);
+    }
+    .route-stop-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.25;
+      margin-top: 3px;
+    }
+    .route-stop-note {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+    .route-stop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .route-stop-actions .nav-btn {
+      padding: 5px 10px;
+      font-size: 11.5px;
+    }
+    .route-stop-actions .mini-act {
+      padding: 4px 9px;
+      font-size: 11px;
+    }
+
     /* Tags & Badges */
     .tag {
       display: inline-flex;
@@ -2801,18 +2903,78 @@
         },
         {
           id: "day-5", code: "D5", dateStr: "2026-11-29", shortDate: "11/29 周日",
-          theme: "转场 ANC·动物中心", cityIndex: 1, cover: "assets/alaska/turnagain-arm.jpg",
-          title: "Day 5｜早班机转场安克雷奇 → 库克湾 & 野生动物保护中心 → 海鲜大餐",
-          routeLabel: "07:30 出发 → FAI 还车 → [[DOM_FLT]] → ANC 提车 → AWCC 动物中心 → Beluga Point → 市区海鲜",
-          sunWindow: "安克雷奇日落 ~03:52 PM（抢有限日照直奔 Seward Hwy）",
-          tempHint: "安克雷奇回暖至 -6°C ~ 0°C，夜间无需给车插电",
-          baselineNote: "在 FAI 机场或机上解决午餐，ANC 提车后别在市区耽误直奔南线；AWCC 16:00 停止入场。",
-          routeUrl: "https://www.google.com/maps/dir/?api=1&origin=5000+W+International+Airport+Rd,+Anchorage,+AK+99502&destination=737+W+5th+Ave,+Anchorage,+AK+99501&waypoints=43520+Seward+Hwy,+Girdwood,+AK+99587|61.0068,-149.6940&travelmode=driving",
+          theme: "转场 ANC·峡湾落日", cityIndex: 1, cover: "assets/alaska/bird-point-sunset.jpg",
+          title: "Day 5｜转场安克雷奇 → Moose's Tooth 披萨 → Turnagain Arm 峡湾追落日 → 入住 Cozy Pink House",
+          routeLabel: "FAI 还车 → ANC 提马自达 AWD → Moose's Tooth → Potter Marsh → Beluga / Bird Point 落日 → Cozy Pink House",
+          sunWindow: "安克雷奇日落 03:53 PM（蓝调至 ~04:20 PM · 跳过 AWCC 专攻峡湾落日）",
+          tempHint: "实测 -8°C ~ -11°C（体感 -13°C），夜间无需插电但勿把水留车过夜",
+          baselineNote: "11 月底 AWCC 熊多在冬眠且时间偏紧，已跳过；午饭后从 Moose's Tooth 沿 Seward Hwy 南下 25–40 分钟直奔 Beluga / Bird Point 守 15:53 落日。",
+          routeUrl: "https://www.google.com/maps/dir/?api=1&origin=3300+Old+Seward+Hwy,+Anchorage,+AK+99503&destination=Westchester+Lagoon,+Anchorage,+AK+99501&waypoints=15401+Old+Seward+Hwy,+Anchorage,+AK+99516|61.0068,-149.6940|60.9277,-149.3547&travelmode=driving",
+          routeStops: [
+            {
+              step: "01 · 当前午餐", title: "Moose's Tooth 披萨", leg: "起点",
+              note: "3300 Old Seward Hwy · 吃完准备南下",
+              mapQuery: "3300 Old Seward Hwy, Anchorage, AK 99503"
+            },
+            {
+              step: "02 · 可选补给", title: "Carrs Huffman 超市", leg: "约 10 分钟",
+              note: "进峡湾前最后大超市 · 买水/明天冰川干粮",
+              fromQuery: "3300 Old Seward Hwy, Anchorage, AK 99503",
+              mapQuery: "1501 Huffman Rd, Anchorage, AK 99515"
+            },
+            {
+              step: "03 · 可选顺停", title: "Potter Marsh 木栈道", leg: "约 10 分钟",
+              note: "冰封湿地木栈道 · 可顺停 10 分钟",
+              fromQuery: "1501 Huffman Rd, Anchorage, AK 99515",
+              mapQuery: "15401 Old Seward Hwy, Anchorage, AK 99516"
+            },
+            {
+              step: "04 · 峡湾礁石", title: "Beluga Point 白鲸角", leg: "约 10 分钟",
+              note: "Mile 110 · 库克湾雪山浮冰经典视角",
+              fromQuery: "15401 Old Seward Hwy, Anchorage, AK 99516",
+              mapQuery: "61.0068,-149.6940"
+            },
+            {
+              step: "05 · 日落主打", title: "Bird Point 落日观景台", leg: "约 15 分钟",
+              note: "Mile 96 · 守 15:53 日落 + 16:20 蓝调",
+              fromQuery: "61.0068,-149.6940",
+              mapQuery: "60.9277,-149.3547",
+              highlight: true
+            },
+            {
+              step: "06 · 回城入住", title: "Cozy Pink House 民宿", leg: "约 40 分钟",
+              note: "15:00+ 自助入住 · 贵重物与水拿进屋",
+              fromQuery: "60.9277,-149.3547",
+              mapQuery: "[[ANC_AIRBNB_ADDR]]",
+              lockedMapQuery: "Westchester Lagoon, Anchorage, AK 99501"
+            },
+            {
+              step: "07 · 弹性晚餐", title: "Glacier Brewhouse / 轻食", leg: "约 5 分钟",
+              note: "或步行 2 街区去 New Sagaya 买轻食/早饭",
+              fromQuery: "[[ANC_AIRBNB_ADDR]]",
+              lockedFromQuery: "Westchester Lagoon, Anchorage, AK 99501",
+              mapQuery: "737 W 5th Ave #110, Anchorage, AK 99501"
+            },
+            {
+              step: "备选 A · 云厚改近城", title: "Point Woronzof 跑道落日", leg: "距市区 ~15m",
+              note: "库克湾落日 + 头顶低空大飞机",
+              fromQuery: "3300 Old Seward Hwy, Anchorage, AK 99503",
+              mapQuery: "61.1995,-150.0258",
+              alt: true
+            },
+            {
+              step: "备选 B · 山顶俯瞰", title: "Glen Alps / Flattop 观景台", leg: "距市区 ~25m",
+              note: "俯瞰安克雷奇全城与库克湾日落",
+              fromQuery: "3300 Old Seward Hwy, Anchorage, AK 99503",
+              mapQuery: "61.1066,-149.6838",
+              alt: true
+            }
+          ],
           checklist: [
             { id: "d5-c1", text: "07:30 准时从 Chalet in the Hills 出发（12 分钟到机场），在机场旁加油站加满油", tag: "早班发车", tone: "rose" },
             { id: "d5-c2", text: "08:00 左右（绝对不晚于 08:29 AM）完成 Alamo（National 还车道）还车，拍满油里程留底后进航站楼安检", tag: "72h红线", tone: "rose", mapDest: "4480 Dale Rd, Fairbanks, AK 99709" },
-            { id: "d5-c3", text: "在 FAI 机场或机上吃午饭！12:25–13:00 ANC Alamo ([[ALA_CODE]]) 提车后直接沿 Seward Hwy 南下", tag: "抢日照时间", tone: "amber" },
-            { id: "d5-c4", text: "15:15 前从 AWCC 野生动物保护中心出园（16:00 末入），回程 Bird/Beluga Point 拍落日", tag: "15:52日落", tone: "pine" },
+            { id: "d5-c3", text: "ANC Alamo ([[ALA_CODE]]) 已升级马自达 AWD SUV！确认 12/01 ~12:00–12:30 48h 还车红线；午饭后可 10 分钟速逛 Carrs Huffman 补水/干粮", tag: "已提车·48h红线", tone: "amber" },
+            { id: "d5-c4", text: "已跳过 AWCC 动物园！沿 Seward Hwy 直奔 Beluga Point / Bird Point 守 15:53 落日（沿线州立公园与近城观景点均禁飞无人机）", tag: "15:53日落", tone: "pine" },
             { id: "d5-c5", text: "致电 Sheep Mountain Lodge (907) 745-5121 最终确认明早天气与 12:30 直升机放飞状态", tag: "冰川复核", tone: "pine", phone: "(907) 745-5121" }
           ],
           timeline: [
@@ -2851,16 +3013,16 @@
                 {
                   name: "航线空中俯瞰：Denali 德纳利雪峰",
                   address: "Denali National Park Aerial Corridor",
-                  note: "晴天右侧靠窗绝美视角 · 建议机上同时解决午餐",
+                  note: "晴天右侧靠窗绝美视角",
                   photo: "assets/alaska/denali-aerial.jpg",
                   xhs: "阿拉斯加航拍 德纳利雪山", ig: "denalinationalpark"
                 }
               ]
             },
             {
-              id: "d5-t3", time: "12:25 – 13:00", title: "ANC 航站楼 Alamo 柜台提车",
+              id: "d5-t3", time: "12:00 – 12:30 PM", title: "ANC Alamo 提车（免费升级马自达 AWD SUV）",
               badge: "48h 同步前移规则", tone: "warn", confirmCode: "[[ALA_CODE]]",
-              summary: "沿南航站楼室内连廊直达租车中心 Alamo 柜台（确认号 [[ALA_CODE]]，Standard SUV AWD/4X4；已 Accelerated Check-In，源泉 + 王总都到柜台出示驾照）。注意：若 12:30 PM 提前打单提车，12/01 免超时截止时间将同步变为 12:59 PM。出库前检查轮胎胎纹深度与雪地模式按键。",
+              summary: "沿南航站楼室内连廊至租车中心 Alamo 柜台（确认号 [[ALA_CODE]]），柜台免费升级了马自达 AWD SUV（CX-60 / 北美对应 CX-70 同平台）！记住两个马自达实用技巧：挡把旁 Mi-Drive 在深雪停车带可切 Off-Road 模式，下冰雪长坡用方向盘减挡拨片（-）做发动机制动；并牢记 12/01 还车按实际打单满 48 小时起算（约 12:00–12:30 前还车不超时）。",
               phrases: [
                 {
                   tag: "ANC Alamo 提车 + 确认还车时间",
@@ -2872,17 +3034,45 @@
                 {
                   name: "Alamo Rent A Car (ANC 航站楼)",
                   address: "5000 W International Airport Rd, Anchorage, AK 99502",
-                  note: "确认号 [[ALA_CODE]] · Standard SUV AWD/4X4",
+                  note: "确认号 [[ALA_CODE]] · 已免费升级马自达 AWD SUV",
                   mapQuery: "5000 W International Airport Rd, Anchorage, AK 99502",
                   phone: "(844) 914-1558"
                 }
               ]
             },
             {
-              id: "d5-t4", time: "13:30 – 16:15", title: "Turnagain Arm 景观公路 + 阿拉斯加野生动物保护中心",
-              badge: "16:00 末入 · $30/人", tone: "peak",
-              summary: "建议在 FAI 机场或机上解决午餐，ANC 提车后别在市区耽误，直接沿 Seward Hwy 往南抢 15:52 日落前的有限日照。车程约 1 小时 15 分抵 Portage 的 Alaska Wildlife Conservation Center（Mile 79；11 月周五至周一 10:00–17:00 开放，16:00 最后入场，$30/人），近距离看棕熊、驼鹿、麝牛和森林野牛，逛 1–1.5 小时。15:15 前出园回程，在 Bird Point 或 Beluga Point 看雪山峡湾落日。若提车晚或天气差，改为只去 Beluga Point（单程 25 分钟）。途经 Girdwood 的 Alyeska 雪场缆车是否运营出发前查官网。",
-              callout: { tone: "warn", text: "无人机禁飞提示：Seward Hwy 沿线 (Beluga Point / Bird Point) 属 Chugach State Park，且 AWCC 动物园内严禁飞无人机！" },
+              id: "d5-t4", time: "12:30 – 14:15", title: "Moose's Tooth 披萨午餐 & 顺路超市补给",
+              badge: "安克雷奇头号美食", tone: "fjord",
+              summary: "提车后先吃安克雷奇口碑第一的 Moose's Tooth Pub & Pizzeria（3300 Old Seward Hwy）。吃完若要顺手买饮用水与明天进马塔努斯卡冰川车上的三明治/能量棒/零食，直接沿 Seward Hwy 南下停零绕路的 Carrs (Safeway) Huffman 店（10 分钟拿完即走，免耽误落日窗口）；若想补暖宝宝、墨镜或厚袜，可拐进顺路的 Fred Meyer Dimond。",
+              pois: [
+                {
+                  name: "Moose's Tooth Pub & Pizzeria",
+                  address: "3300 Old Seward Hwy, Anchorage, AK 99503",
+                  note: "全美高分精酿披萨名店 · 吃完直上 Seward Hwy 南下",
+                  photo: "assets/alaska/mooses-tooth.jpg",
+                  mapQuery: "3300 Old Seward Hwy, Anchorage, AK 99503",
+                  phone: "(907) 258-2537",
+                  xhs: "安克雷奇 Moose's Tooth 披萨", ig: "moosestoothpub"
+                },
+                {
+                  name: "Carrs (Safeway) Huffman 超市（推荐 · 零绕路补给）",
+                  address: "1501 Huffman Rd, Anchorage, AK 99515",
+                  note: "Seward Hwy 出城口最后大超市 · 10 分钟速买水 + 明天冰川干粮",
+                  mapQuery: "1501 Huffman Rd, Anchorage, AK 99515"
+                },
+                {
+                  name: "Fred Meyer Dimond（备选 · 补防寒装备）",
+                  address: "2000 W Dimond Blvd, Anchorage, AK 99515",
+                  note: "如需补暖宝宝/厚袜/墨镜可停这家（明天冰川预报 -23°C）",
+                  mapQuery: "2000 W Dimond Blvd, Anchorage, AK 99515"
+                }
+              ]
+            },
+            {
+              id: "d5-t5", time: "14:15 – 16:30", title: "Turnagain Arm 峡湾追落日（跳过 AWCC · 15:53 日落）",
+              badge: "15:53 日落 · 蓝调至 16:20", tone: "peak",
+              summary: "11 月底 AWCC 熊大多已冬眠且园区不大，下午时间宝贵果断跳过，专心沿北美洲最美沿海公路 Turnagain Arm 追 15:53 落日！从 Moose's Tooth 南下：可选在 Potter Marsh 冰封木栈道停 10 分钟 → 经 Beluga Point（Mile 110，距城 ~25m）看海岸礁石与浮冰 → 再往前开 15 分钟到视野最开阔的 Bird Point（Mile 96）守 15:53 日落与 16:20 蓝调。若南边厚云压低或出发偏晚，改去近城的【备选 A】Point Woronzof 或【备选 B】Glen Alps 山顶。下午记得抽空致电 Sheep Mountain Lodge (907) 745-5121 确认明天 12:30 直升机天气。",
+              callout: { tone: "warn", text: "无人机禁飞提示：Turnagain Arm 沿线（Potter Marsh / Beluga Point / Bird Point）、Glen Alps 与 Point Woronzof 均属州立公园或机场空域，严禁飞无人机！把航拍留给明天的 Glenn Hwy。" },
               phrases: [
                 {
                   tag: "【必打】致电确认次日 12:30 直升机天气",
@@ -2892,33 +3082,64 @@
               ],
               pois: [
                 {
-                  name: "Alaska Wildlife Conservation Center (AWCC)",
-                  address: "43520 Seward Hwy (Mile 79), Girdwood, AK 99587",
-                  note: "11月周五至周一 10:00–17:00 (16:00末入) · 棕熊/驼鹿/麝牛用长焦",
-                  photo: "assets/alaska/awcc-wildlife.jpg",
-                  mapQuery: "43520 Seward Hwy, Girdwood, AK 99587",
-                  phone: "(907) 783-0058",
-                  xhs: "阿拉斯加 野生动物保护中心 AWCC", ig: "akwildlife"
+                  name: "Potter Marsh Boardwalk（波特沼泽木栈道 · 可选顺停）",
+                  address: "15401 Old Seward Hwy, Anchorage, AK 99516",
+                  note: "出城首站冰封湿地木栈道 · 紧贴公路可停 10 分钟",
+                  photo: "assets/alaska/potter-marsh.jpg",
+                  mapQuery: "15401 Old Seward Hwy, Anchorage, AK 99516",
+                  xhs: "Potter Marsh 安克雷奇"
                 },
                 {
-                  name: "Beluga Point / Bird Point 落日观景台",
+                  name: "Beluga Point（白鲸角 · Mile 110）",
                   address: "Seward Hwy Mile 110 · GPS: 61.0068, -149.6940",
-                  note: "15:15 出园返程顺路看 15:52 库克湾雪山峡湾落日",
-                  photo: "assets/alaska/turnagain-arm.jpg",
+                  note: "距城 ~25 分钟 · 库克湾雪山、礁石与浮冰经典视角",
+                  photo: "assets/alaska/beluga-point.jpg",
                   mapQuery: "61.0068,-149.6940",
                   xhs: "Turnagain Arm Beluga Point", ig: "turnagainarm"
+                },
+                {
+                  name: "Bird Point（鸟角落日观景台 · Mile 96 主打）",
+                  address: "Seward Hwy Mile 96 · GPS: 60.9277, -149.3547",
+                  note: "视野最开阔 · 守 15:53 日落与 16:20 蓝调时刻最佳点",
+                  photo: "assets/alaska/bird-point-sunset.jpg",
+                  mapQuery: "60.9277,-149.3547",
+                  xhs: "Bird Point 阿拉斯加 日落", ig: "turnagainarm"
+                },
+                {
+                  name: "【备选 A】Point Woronzof（机场跑道海湾落日）",
+                  address: "Point Woronzof Rd · GPS: 61.1995, -150.0258",
+                  note: "若南线起雾改来此处（距市区 ~15m）：海湾落日 + 头顶低空大飞机",
+                  photo: "assets/alaska/point-woronzof.jpg",
+                  mapQuery: "61.1995,-150.0258",
+                  xhs: "Point Woronzof 安克雷奇"
+                },
+                {
+                  name: "【备选 B】Glen Alps / Flattop Overlook（山顶俯瞰全城）",
+                  address: "Glen Alps Trailhead, Anchorage, AK 99516 · GPS: 61.1066, -149.6838",
+                  note: "距市区 ~25m · 马自达四驱轻松上山俯瞰安克雷奇全城与库克湾日落",
+                  photo: "assets/alaska/glen-alps-sunset.jpg",
+                  mapQuery: "61.1066,-149.6838",
+                  xhs: "Flattop Glen Alps 安克雷奇"
                 }
               ]
             },
             {
-              id: "d5-t5", time: "18:00 之后", title: "安克雷奇海鲜大餐 & 入住 Cozy Pink House 民宿",
-              badge: "OpenTable 订座 · [[ANC_AIRBNB_CODE]]", tone: "fjord", confirmCode: "[[ANC_AIRBNB_CODE]]",
-              summary: "推荐前往 Downtown 的 Glacier Brewhouse 或海景餐厅 Simon & Seafort's 品尝阿拉斯加帝王蟹腿、大比目鱼（Halibut）与三文鱼（建议提前在 OpenTable 免费订座）。晚饭后开 5 分钟前往 South Addition 的 Airbnb 民宿「Cozy Pink House: Forest Views」（[[ANC_AIRBNB_ADDR]]，15:00 起自助入住，确认码 [[ANC_AIRBNB_CODE]]）。锁好车门，相机包/无人机箱与随身贵重物品全部拿进屋，早点休息为次日冰川进山养精蓄锐。",
+              id: "d5-t6", time: "17:00 之后", title: "入住 Cozy Pink House 民宿 & 弹性海鲜/轻食晚餐",
+              badge: "确认码 [[ANC_AIRBNB_CODE]]", tone: "fjord", confirmCode: "[[ANC_AIRBNB_CODE]]",
+              summary: "看完落日开约 40 分钟回城，入住 South Addition 静区 Airbnb 民宿「Cozy Pink House: Forest Views」（[[ANC_AIRBNB_ADDR]]，15:00 起自助入住，确认码 [[ANC_AIRBNB_CODE]]）。实测今夜 -11°C，下车务必把相机包、无人机箱和刚买的整箱矿泉水全部搬进屋（水留车里会冻冰），泻湖边傍晚留心驼鹿。如果中午 Moose's Tooth 披萨还很顶，晚餐可往后推去 Downtown 吃 Glacier Brewhouse / Simon & Seafort's 海鲜，或步行 2 街区去 New Sagaya 买轻食与明早早餐。",
               pois: [
+                {
+                  name: "Cozy Pink House: Forest Views (安克雷奇 2 晚民宿)",
+                  address: "[[ANC_AIRBNB_ADDR]]",
+                  note: "确认码 [[ANC_AIRBNB_CODE]] · 房东 Anda · 贵重物品与矿泉水搬进屋",
+                  photo: "assets/alaska/westchester-lagoon.jpg",
+                  mapQuery: "[[ANC_AIRBNB_ADDR]]",
+                  lockedMapQuery: "Westchester Lagoon, Anchorage, AK 99501"
+                },
                 {
                   name: "Glacier Brewhouse",
                   address: "737 W 5th Ave #110, Anchorage, AK 99501",
-                  note: "阿拉斯加帝王蟹腿 & 现酿啤酒名店",
+                  note: "阿拉斯加帝王蟹腿 & 现酿啤酒名店 · 不饿可挪晚一点",
                   photo: "assets/alaska/glacier-brewhouse.jpg",
                   mapQuery: "737 W 5th Ave #110, Anchorage, AK 99501",
                   phone: "(907) 274-2739",
@@ -2932,10 +3153,11 @@
                   phone: "(907) 274-3502"
                 },
                 {
-                  name: "Cozy Pink House: Forest Views (安克雷奇 2 晚民宿)",
-                  address: "[[ANC_AIRBNB_ADDR]]",
-                  note: "确认码 [[ANC_AIRBNB_CODE]] · 房东 Anda · 15:00 起入住 · 贵重物品随身拿进屋",
-                  mapQuery: "[[ANC_AIRBNB_ADDR]]"
+                  name: "New Sagaya City Market（民宿旁 2 街区 · 轻食/明早早餐）",
+                  address: "900 W 13th Ave, Anchorage, AK 99501",
+                  note: "不饿可买热汤/轻食/水果，明早出发冰川前亦可在此解决热早",
+                  mapQuery: "900 W 13th Ave, Anchorage, AK 99501",
+                  phone: "(907) 274-6173"
                 }
               ]
             }
@@ -3537,8 +3759,17 @@
       document.body.removeChild(ta);
     }
 
+    function resolveNavDest(dest, lockedFallback) {
+      if (!dest) return "";
+      const s = String(dest);
+      if (s.indexOf("解锁") >= 0 || isLockedTokenVal(s)) return lockedFallback || "";
+      return s;
+    }
     function googleMapsDirUrl(dest) {
       return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(dest) + "&travelmode=driving";
+    }
+    function googleMapsLegUrl(origin, dest) {
+      return "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(origin) + "&destination=" + encodeURIComponent(dest) + "&travelmode=driving";
     }
     function xhsSearchUrl(q) {
       return "https://www.xiaohongshu.com/search_result?keyword=" + encodeURIComponent(q);
@@ -3963,10 +4194,12 @@
 
         const poisHtml = step.pois && step.pois.length ? `
           <div class="poi-grid">
-            ${step.pois.map(p => `
+            ${step.pois.map(p => {
+              const navDest = resolveNavDest(p.mapQuery, p.lockedMapQuery);
+              return `
               <div class="poi-card">
                 ${p.photo ? `
-                  <button type="button" class="poi-photo-btn" data-lightbox-img="${escapeHtml(p.photo)}" data-lightbox-title="${escapeHtml(p.name)}" data-lightbox-desc="${escapeHtml(p.address)}" data-lightbox-map="${p.mapQuery ? escapeHtml(googleMapsDirUrl(p.mapQuery)) : ""}">
+                  <button type="button" class="poi-photo-btn" data-lightbox-img="${escapeHtml(p.photo)}" data-lightbox-title="${escapeHtml(p.name)}" data-lightbox-desc="${escapeHtml(p.address)}" data-lightbox-map="${navDest ? escapeHtml(googleMapsDirUrl(navDest)) : ""}">
                     <img src="${p.photo}" alt="${escapeHtml(p.name)}" loading="lazy" />
                     <span class="poi-photo-zoom">查看大图</span>
                   </button>
@@ -3978,7 +4211,7 @@
                     ${p.note ? `<div class="poi-note">${escapeHtml(p.note)}</div>` : ""}
                   </div>
                   <div class="poi-actions">
-                    ${p.mapQuery ? `<a href="${googleMapsDirUrl(p.mapQuery)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>Google 导航</span></a>` : ""}
+                    ${navDest ? `<a href="${googleMapsDirUrl(navDest)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>Google 导航</span></a>` : ""}
                     <button type="button" class="mini-act btn-press" data-copy="${escapeHtml(p.address)}" data-copy-label="${escapeHtml(p.name)}地址">${ICONS.copy}<span>复制地址</span></button>
                     ${p.phone ? `<a href="tel:${p.phone.replace(/[^\d+]/g, "")}" class="mini-act btn-press">${ICONS.phone}<span>${escapeHtml(p.phone)}</span></a>` : ""}
                     ${p.xhs ? `<a href="${xhsSearchUrl(p.xhs)}" target="_blank" rel="noopener" class="mini-act social-xhs btn-press">小红书实拍</a>` : ""}
@@ -3986,7 +4219,8 @@
                   </div>
                 </div>
               </div>
-            `).join("")}
+              `;
+            }).join("")}
           </div>
         ` : "";
 
@@ -4024,6 +4258,38 @@
         `;
       }).join("");
 
+      const routeStopsHtml = day.routeStops && day.routeStops.length ? `
+        <div class="route-stops-wrap">
+          <div class="route-stops-head">
+            <strong>${ICONS.route}<span>分段导航快捷入口 · 按顺序点开即走</span></strong>
+            <span>「导航到此站」从当前位置直达 · 「段路线」看上站到此站</span>
+          </div>
+          <div class="route-stops-grid">
+            ${day.routeStops.map(st => {
+              const dest = resolveNavDest(st.mapQuery, st.lockedMapQuery);
+              const orig = st.fromQuery ? resolveNavDest(st.fromQuery, st.lockedFromQuery) : "";
+              const cardCls = st.highlight ? "route-stop-card--highlight" : st.alt ? "route-stop-card--alt" : "";
+              return `
+                <div class="route-stop-card ${cardCls}">
+                  <div>
+                    <div class="route-stop-meta">
+                      <span class="route-stop-step">${escapeHtml(st.step)}</span>
+                      ${st.leg ? `<span class="route-stop-leg">${escapeHtml(st.leg)}</span>` : ""}
+                    </div>
+                    <div class="route-stop-title">${escapeHtml(st.title)}</div>
+                    ${st.note ? `<div class="route-stop-note">${escapeHtml(st.note)}</div>` : ""}
+                  </div>
+                  <div class="route-stop-actions">
+                    ${dest ? `<a href="${googleMapsDirUrl(dest)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>导航到此站</span></a>` : ""}
+                    ${orig && dest ? `<a href="${googleMapsLegUrl(orig, dest)}" target="_blank" rel="noopener" class="mini-act btn-press">${ICONS.route}<span>段路线</span></a>` : ""}
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      ` : "";
+
       root.innerHTML = `
         <div class="card day-cover-card">
           <div class="day-cover-media">
@@ -4053,6 +4319,7 @@
               ${day.routeUrl ? `<a href="${day.routeUrl}" target="_blank" rel="noopener" class="pill-btn pill-btn--fjord btn-press">${ICONS.route}<span>一键整日路线导航</span></a>` : ""}
               <button type="button" class="pill-btn pill-btn--download btn-press" id="downloadDayOfflineBtn">${ICONS.download}<span>下载当日离线 HTML（无网可用）</span></button>
             </div>
+            ${routeStopsHtml}
           </div>
         </div>
 
@@ -4706,6 +4973,25 @@
                 <button type="button" class="btn" onclick="toggleAllPane(${idx}, false)">收起所有节点</button>
                 ${day.routeUrl ? `<a class="btn btn-nav" href="${day.routeUrl}" target="_blank">一键整日 Google 导航</a>` : ""}
               </div>
+              ${day.routeStops && day.routeStops.length ? `
+                <div class="off-stops">
+                  ${day.routeStops.map(st => {
+                    const dest = resolveNavDest(st.mapQuery, st.lockedMapQuery);
+                    const orig = st.fromQuery ? resolveNavDest(st.fromQuery, st.lockedFromQuery) : "";
+                    return `
+                      <div class="off-stop ${st.highlight ? "off-stop--hl" : st.alt ? "off-stop--alt" : ""}">
+                        <div class="off-stop-meta"><strong>${escapeHtml(st.step)}</strong>${st.leg ? ` · ${escapeHtml(st.leg)}` : ""}</div>
+                        <div class="off-stop-title">${escapeHtml(st.title)}</div>
+                        ${st.note ? `<div class="muted" style="font-size:11.5px; margin-bottom:6px;">${escapeHtml(st.note)}</div>` : ""}
+                        <div class="poi-btns">
+                          ${dest ? `<a class="btn btn-nav" href="${googleMapsDirUrl(dest)}" target="_blank">导航到此站</a>` : ""}
+                          ${orig && dest ? `<a class="btn" href="${googleMapsLegUrl(orig, dest)}" target="_blank">段路线</a>` : ""}
+                        </div>
+                      </div>
+                    `;
+                  }).join("")}
+                </div>
+              ` : ""}
             </div>
             <div class="card">
               <h3>当日重要事项核对</h3>
@@ -4748,7 +5034,7 @@
                             <div class="poi-addr">${escapeHtml(p.address)}</div>
                             ${p.note ? `<div class="muted" style="font-size:12px;">${escapeHtml(p.note)}</div>` : ""}
                             <div class="poi-btns">
-                              ${p.mapQuery ? `<a class="btn btn-nav" href="${googleMapsDirUrl(p.mapQuery)}" target="_blank">Google 地图导航</a>` : ""}
+                              ${resolveNavDest(p.mapQuery, p.lockedMapQuery) ? `<a class="btn btn-nav" href="${googleMapsDirUrl(resolveNavDest(p.mapQuery, p.lockedMapQuery))}" target="_blank">Google 地图导航</a>` : ""}
                               <button type="button" class="btn" data-off-copy="${escapeHtml(p.address)}">复制地址</button>
                               ${p.phone ? `<a class="btn" href="tel:${p.phone.replace(/[^\d+]/g, "")}">拨号 ${escapeHtml(p.phone)}</a>` : ""}
                             </div>
@@ -4824,6 +5110,12 @@
     .meta-grid span { display:block; font-size:11px; color:var(--muted); }
     .meta-grid strong { font-size:13px; }
     .ctrl-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .off-stops { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:8px; margin-top:12px; padding-top:12px; border-top:1px dashed var(--border); }
+    .off-stop { padding:9px 10px; border-radius:10px; background:#f9f8f4; border:1px solid var(--border); }
+    .off-stop--hl { border-color:rgba(13,110,91,.35); background:rgba(13,110,91,.07); }
+    .off-stop--alt { border-style:dashed; border-color:rgba(180,83,9,.35); }
+    .off-stop-meta { font-size:11px; color:var(--fjord); }
+    .off-stop-title { font-size:13px; font-weight:700; margin:2px 0 3px; }
     .btn { display:inline-flex; align-items:center; gap:5px; padding:7px 12px; border-radius:999px; border:1px solid var(--border); background:#f9f8f4; color:var(--text); font-size:12px; font-weight:600; text-decoration:none; cursor:pointer; }
     .btn-nav { background:var(--fjord); border-color:var(--fjord); color:#fff; }
     .check-list { display:flex; flex-direction:column; gap:8px; }
