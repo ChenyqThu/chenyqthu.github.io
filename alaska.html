@@ -2909,7 +2909,7 @@
           sunWindow: "安克雷奇日落 03:53 PM（蓝调至 ~04:20 PM · 跳过 AWCC 专攻峡湾落日）",
           tempHint: "实测 -8°C ~ -11°C（体感 -13°C），夜间无需插电但勿把水留车过夜",
           baselineNote: "11 月底 AWCC 熊多在冬眠且时间偏紧，已跳过；午饭后从 Moose's Tooth 沿 Seward Hwy 南下 25–40 分钟直奔 Beluga / Bird Point 守 15:53 落日。",
-          routeUrl: "https://www.google.com/maps/dir/?api=1&origin=3300+Old+Seward+Hwy,+Anchorage,+AK+99503&destination=Westchester+Lagoon,+Anchorage,+AK+99501&waypoints=15401+Old+Seward+Hwy,+Anchorage,+AK+99516|61.0068,-149.6940|60.9277,-149.3547&travelmode=driving",
+          routeUrl: "https://www.google.com/maps/dir/?api=1&origin=3300+Old+Seward+Hwy,+Anchorage,+AK+99503&destination=Westchester+Lagoon,+Anchorage,+AK+99501&waypoints=61.0778,-149.8271|61.0068,-149.6940|60.9277,-149.3547&travelmode=driving",
           routeStops: [
             {
               step: "01 · 当前午餐", title: "Moose's Tooth 披萨", leg: "起点",
@@ -2926,12 +2926,12 @@
               step: "03 · 可选顺停", title: "Potter Marsh 木栈道", leg: "约 10 分钟",
               note: "冰封湿地木栈道 · 可顺停 10 分钟",
               fromQuery: "1501 Huffman Rd, Anchorage, AK 99515",
-              mapQuery: "15401 Old Seward Hwy, Anchorage, AK 99516"
+              mapQuery: "61.0778,-149.8271"
             },
             {
               step: "04 · 峡湾礁石", title: "Beluga Point 白鲸角", leg: "约 10 分钟",
               note: "Mile 110 · 库克湾雪山浮冰经典视角",
-              fromQuery: "15401 Old Seward Hwy, Anchorage, AK 99516",
+              fromQuery: "61.0778,-149.8271",
               mapQuery: "61.0068,-149.6940"
             },
             {
@@ -3083,10 +3083,10 @@
               pois: [
                 {
                   name: "Potter Marsh Boardwalk（波特沼泽木栈道 · 可选顺停）",
-                  address: "15401 Old Seward Hwy, Anchorage, AK 99516",
+                  address: "Seward Hwy Mile 117 & E 154th Ave · GPS: 61.0778, -149.8271",
                   note: "出城首站冰封湿地木栈道 · 紧贴公路可停 10 分钟",
                   photo: "assets/alaska/potter-marsh.jpg",
-                  mapQuery: "15401 Old Seward Hwy, Anchorage, AK 99516",
+                  mapQuery: "61.0778,-149.8271",
                   xhs: "Potter Marsh 安克雷奇"
                 },
                 {
@@ -3166,46 +3166,135 @@
         {
           id: "day-6", code: "D6", dateStr: "2026-11-30", shortDate: "11/30 周一",
           theme: "重头戏·蓝冰洞", cityIndex: 2, cover: "assets/alaska/blue-ice-cave.jpg",
-          title: "Day 6｜Glenn Hwy 峡谷 → 马塔努斯卡双落点蓝冰洞 → 下山立刻办值机回安克雷奇",
-          routeLabel: "市区 → Palmer 补油吃饱 → Mile 101 观景 → Sheep Mountain 探冰 → 返城 Palmer 晚饭",
-          sunWindow: "日出 ~09:38 AM / 日落 ~03:50 PM（15:30 下冰川立刻值机回城）",
-          tempHint: "已付清 $1,268.82 · 订单 [[HELI_CODE1]] / [[HELI_CODE2]]",
-          baselineNote: "探冰跨过正午务必在 Palmer 买好简餐进山前垫饱！下冰川恢复信号立刻办 Delta 次日 14:21 值机 ([[DELTA_PNR]])。",
-          routeUrl: "https://www.google.com/maps/dir/?api=1&origin=Anchorage,+AK+99501&destination=61.812722,-147.498497&waypoints=Palmer,+AK+99645&travelmode=driving",
+          title: "Day 6｜Glenn Hwy 观景航拍 → 马塔努斯卡双落点蓝冰洞 → 下山立刻办值机 & Palmer 晚饭",
+          routeLabel: "市区 → Knik 河口晨光 → Palmer 补给 → Long Lake → Mile 101/103.3 冰川 → Lion Head → Sheep Mountain 探冰 → Palmer 晚饭",
+          sunWindow: "日出 09:40 AM / 日落 03:37 PM（NWS 预报全天大晴天 + 微风 0–5 mph，绝佳放飞窗口！）",
+          tempHint: "冰川实测预报 -14°C ~ -12°C（晴且几乎无风）· 已付 $1,268.82 · 订单 [[HELI_CODE1]] / [[HELI_CODE2]]",
+          baselineNote: "想沿途拍雪山公路+航拍建议 08:15–08:30 发车！Palmer 补油垫饱，11:45–12:00 报到；15:30 下冰川立刻办 Delta 值机 ([[DELTA_PNR]])。",
+          routeUrl: "https://www.google.com/maps/dir/?api=1&origin=Westchester+Lagoon,+Anchorage,+AK+99501&destination=61.812722,-147.498497&waypoints=61.4869,-149.2486|535+E+Palmer-Wasilla+Hwy,+Palmer,+AK+99645|61.8039,-148.2368|61.7979,-147.7960&travelmode=driving",
+          routeStops: [
+            {
+              step: "01 · 晨光雪峰", title: "Reflections Lake / Knik 河口", leg: "约 35 分钟",
+              note: "~Mile 30 · 09:00 朝霞拍 Pioneer Peak 雪峰与海湾湿地",
+              fromQuery: "[[ANC_AIRBNB_ADDR]]",
+              lockedFromQuery: "Westchester Lagoon, Anchorage, AK 99501",
+              mapQuery: "61.4869,-149.2486"
+            },
+            {
+              step: "02 · 必停补给", title: "Palmer 补油与简餐 (Fred Meyer)", leg: "约 15 分钟",
+              note: "进山前最后大镇加满油 + 买三明治/热饮车内吃饱",
+              fromQuery: "61.4869,-149.2486",
+              mapQuery: "535 E Palmer-Wasilla Hwy, Palmer, AK 99645"
+            },
+            {
+              step: "03 · 冰湖雪山", title: "Long Lake 长湖 (Mile 85.3)", leg: "约 45 分钟",
+              note: "公路贴高山冰湖 + 彩岩雪山（公园界外碎石带可航拍）",
+              fromQuery: "535 E Palmer-Wasilla Hwy, Palmer, AK 99645",
+              mapQuery: "61.8039,-148.2368"
+            },
+            {
+              step: "04 · 俯瞰全貌", title: "Matanuska 州立观景台 (Mile 101)", leg: "约 20 分钟",
+              note: "高架木栈道俯瞰整条冰川（公园停车场内禁飞无人机）",
+              fromQuery: "61.8039,-148.2368",
+              mapQuery: "61.8006,-147.8148"
+            },
+            {
+              step: "05 · 人车冰川同框", title: "Mile 103.3 路边免费观景带", leg: "约 5 分钟",
+              note: "悬崖边免徒步直拍汽车 + 公路 + 蓝白巨型冰川",
+              fromQuery: "61.8006,-147.8148",
+              mapQuery: "61.7979,-147.7960"
+            },
+            {
+              step: "06 · 彩岩公路", title: "Lion Head 火山岩路段 (Mile 106)", leg: "约 8 分钟",
+              note: "巨型火山岩体与彩色雪山弯道 · 紧邻基地注意直升机",
+              fromQuery: "61.7979,-147.7960",
+              mapQuery: "61.7907,-147.6756"
+            },
+            {
+              step: "07 · 硬报到点", title: "Sheep Mountain Lodge (基地)", leg: "约 10 分钟",
+              note: "Mile 113.5 · 11:45–12:00 报到称重 · 12:30 双落点探冰",
+              fromQuery: "61.7907,-147.6756",
+              mapQuery: "61.812722,-147.498497",
+              highlight: true
+            },
+            {
+              step: "08 · 返程晚餐", title: "Palmer Alehouse (周一营业)", leg: "约 1h25m",
+              note: "15:30 下冰川先办 Delta 值机！周一 11:00–21:00 营业",
+              fromQuery: "61.812722,-147.498497",
+              mapQuery: "320 E Dahlia Ave, Palmer, AK 99645"
+            },
+            {
+              step: "09 · 回城休整", title: "Cozy Pink House 民宿", leg: "约 50 分钟",
+              note: "约 19:30 到家 · 顺手用 Uber Reserve 预约明晚 ONT 接机",
+              fromQuery: "320 E Dahlia Ave, Palmer, AK 99645",
+              mapQuery: "[[ANC_AIRBNB_ADDR]]",
+              lockedMapQuery: "Westchester Lagoon, Anchorage, AK 99501"
+            }
+          ],
           checklist: [
-            { id: "d6-c1", text: "08:30 查 Alaska 511 路况，08:45 市区加满油准时发车（严禁赖床）", tag: "2.5h车程", tone: "rose" },
-            { id: "d6-c2", text: "Palmer 补满油并买三明治/能量棒/热饮，报到前在车内吃饱防探冰跨午低血糖失温", tag: "必垫饱", tone: "amber", mapDest: "Palmer, AK 99645" },
-            { id: "d6-c3", text: "穿防风衣裤 + 硬底防水鞋 + 偏光墨镜；11:45–12:00 报到称重 ([[HELI_CODE1]])", tag: "硬报到点", tone: "rose", phone: "(907) 745-5121" },
+            { id: "d6-c1", text: "08:00 查 Alaska 511 路况，若沿途拍雪山公路与航拍建议 08:15–08:30 准时发车（留意早间局地冻雾与背阴黑冰）", tag: "早发车留缓冲", tone: "rose" },
+            { id: "d6-c2", text: "Palmer 加满油并买三明治/能量棒/热饮，报到前在车内吃饱防探冰跨午低血糖失温", tag: "必垫饱", tone: "amber", mapDest: "535 E Palmer-Wasilla Hwy, Palmer, AK 99645" },
+            { id: "d6-c3", text: "大晴天冰面强反光务必带偏光墨镜！穿防风衣裤 + 硬底防水鞋 + 护耳薄帽；11:45–12:00 报到称重 ([[HELI_CODE1]])", tag: "硬报到点", tone: "rose", phone: "(907) 745-5121" },
             { id: "d6-c4", text: "【关键动作】15:30 下冰川通过王总 Xlink（或营地 Wi-Fi / 回 Palmer）立刻用 Delta App 值机明天的 [[RET_FLT1]] ([[DELTA_PNR]])！", tag: "24h值机·Xlink", tone: "pine" },
-            { id: "d6-c5", text: "1.5h 抵 Palmer 吃晚饭，19:30 回安克雷奇民宿 (Cozy Pink House)；顺手用 Uber Reserve (XL) 预约明晚 ONT 接机", tag: "返程/约车", tone: "fjord" }
+            { id: "d6-c5", text: "约 1.5h 到 Palmer Alehouse 吃晚饭，19:30 回安克雷奇民宿 (Cozy Pink House)；顺手用 Uber Reserve (XL) 预约明晚 ONT 接机", tag: "返程/约车", tone: "fjord" }
           ],
           timeline: [
             {
-              id: "d6-t1", time: "08:45 – 09:05 AM", title: "安克雷奇加满油发车 → Palmer 补给 → Mile 101 观景",
-              badge: "留足 2.5h · 防低血糖", tone: "red",
-              summary: "沿 Glenn Highway (AK-1) 往东北进山（至 Mile 113.5 的 Sheep Mountain Lodge 约 103 英里）。冬季峡谷背阴处常有积雪与黑冰，单程务必预留 2.5 小时；探冰（12:30–15:30）跨过正午，途经 Palmer 小镇时务必最后补满油箱，并买好三明治、能量棒与热饮，报到前在车内垫饱防低血糖失温。时间有余可在 Mile 101 的 Matanuska Glacier State Recreation Site 观景台停 10 分钟俯瞰冰川全景。",
-              callout: { tone: "emerald", text: "航拍贴士：Glenn Hwy 沿途停车带（Mile 85 Long Lake、Mile 101、Lion Head/Sheep Mountain）是全行程最适合合法飞无人机的路段（先查空域 App）。" },
+              id: "d6-t1", time: "08:15 – 11:45 AM", title: "Glenn Hwy 绝美雪山冰川自驾 & 合法航拍段（Palmer 补给）",
+              badge: "大晴+微风 · 留足30m拍照", tone: "red",
+              summary: "沿 Glenn Highway (AK-1) 往东北进山（至 Mile 113.5 基地约 103 英里）。NWS 预报全天大晴天且几乎无风（0–5 mph），早上留出 30–40 分钟拍照与航拍缓冲（建议 08:15–08:30 发车）：先经 ~Mile 30 的 Reflections Lake / Knik 河口看朝霞雪峰（09:40 日出金光正打山顶）；在 Palmer 最后加满油并买三明治/热饮车内垫饱；随后串联 Mile 55–84 河谷盘山公路、Mile 85.3 Long Lake 冰湖、Mile 101 州立观景台、Mile 103.3 路边免费冰川停车带（直接把车+公路+冰川框进一张图），以及 Mile 106 Lion Head 彩岩雪山段。早间注意局地冻雾与背阴弯道黑冰。",
+              callout: { tone: "emerald", text: "无人机合法航拍红线：最佳起飞点为 Mile 55–95 河谷段及 Mile 103 附近非公园的公路公共碎石停车带（Class G 空域）。严禁在州立公园正式停车场/步道口起飞（11 AAC 18.030，如 Mile 85 / Mile 101 园内停车场）；Mile 102–113.5（Sheep Mountain 机场 PASP 走廊）有高频低空直升机/小飞机，听到旋翼或引擎声立即降高落地避让！起飞前查 Aloft / AutoPylot，电池放内袋保温，电量 40% 返航。" },
               pois: [
                 {
-                  name: "Glenn Highway & Palmer 补给站",
-                  address: "Palmer, AK 99645 → AK-1 Glenn Hwy",
-                  note: "在此加满油 + 买三明治/热饮车内吃饱",
+                  name: "Reflections Lake / Knik 河口（~Mile 30 · 晨光雪峰）",
+                  address: "Knik River Access · GPS: 61.4869, -149.2486",
+                  note: "距市区 ~35 分钟 · 海湾湿地河谷正面仰拍 Pioneer Peak 金字塔雪山",
+                  photo: "assets/alaska/reflections-lake.jpg",
+                  mapQuery: "61.4869,-149.2486",
+                  xhs: "Reflections Lake 阿拉斯加"
+                },
+                {
+                  name: "Palmer 补给站（Fred Meyer / Carrs · 必加满油）",
+                  address: "535 E Palmer-Wasilla Hwy, Palmer, AK 99645",
+                  note: "进山前最后大镇加满油 + 买三明治/能量棒/热饮（旁 664 号也有 Carrs）",
                   photo: "assets/alaska/glenn-highway.jpg",
-                  mapQuery: "Palmer, AK 99645",
+                  mapQuery: "535 E Palmer-Wasilla Hwy, Palmer, AK 99645",
                   xhs: "Glenn Highway 马塔努斯卡", ig: "glennhighway"
                 },
                 {
-                  name: "Matanuska Glacier State Recreation Site (Mile 101)",
-                  address: "Mile 101 Glenn Hwy · GPS: 61.8054, -147.8012",
-                  note: "时间充裕可停 10 分钟俯瞰冰川全景",
-                  mapQuery: "61.8054,-147.8012"
+                  name: "Long Lake 长湖（Mile 85.3 · 冰湖雪山）",
+                  address: "Mile 85.3 Glenn Hwy · GPS: 61.8039, -148.2368",
+                  note: "公路贴高山冰湖 + Anthracite Ridge 雪山（航拍请选公园停车场外的公路碎石带）",
+                  photo: "assets/alaska/long-lake-glenn.jpg",
+                  mapQuery: "61.8039,-148.2368"
+                },
+                {
+                  name: "Matanuska Glacier 州立观景台（Mile 101）",
+                  address: "Mile 101 Glenn Hwy · GPS: 61.8006, -147.8148",
+                  note: "高架木栈道俯瞰整条冰川全貌（公园设施区禁起飞无人机）",
+                  photo: "assets/alaska/matanuska-sunrise.jpg",
+                  mapQuery: "61.8006,-147.8148"
+                },
+                {
+                  name: "Matanuska Glacier 路边观景停车带（Mile 103.3 · 人车冰川同框）",
+                  address: "Mile 103.3 Glenn Hwy · GPS: 61.7979, -147.7960",
+                  note: "悬崖边免费停车带 · 免徒步拍汽车 + 公路 + 蓝白巨型冰川",
+                  photo: "assets/alaska/matanuska-turnout.jpg",
+                  mapQuery: "61.7979,-147.7960"
+                },
+                {
+                  name: "Lion Head 火山岩与彩岩公路（Mile 106）",
+                  address: "Mile 106 Glenn Hwy · GPS: 61.7907, -147.6756",
+                  note: "巨型火山岩体与彩色雪山弯道 · 临近直升机走廊勿干扰载人机",
+                  photo: "assets/alaska/lion-head.jpg",
+                  mapQuery: "61.7907,-147.6756"
                 }
               ]
             },
             {
               id: "d6-t2", time: "11:45 – 12:30", title: "抵达 Sheep Mountain Lodge 报到称重 & 穿戴装备",
               badge: "12:00 前报到", tone: "warn", confirmCode: "[[HELI_CODE1]]",
-              summary: "提前 30 分钟以上完成登记称重、听取直升机安全简报，向导会发放专业冰爪与安全头盔（穿保暖防风且活动自如的冲锋衣/羽绒服、防水登山靴或硬底雪地靴，戴好墨镜防冰面眩光）。",
+              summary: "提前 30 分钟以上完成登记称重、听取直升机安全简报，向导会发放专业冰爪与安全头盔（穿保暖防风且活动自如的冲锋衣/羽绒服、防水登山靴或硬底雪地靴，大晴天冰面反光极强务必戴好偏光墨镜）。",
               phrases: [
                 {
                   tag: "直升机报到称重 + 拍摄询问",
@@ -3222,7 +3311,7 @@
                 {
                   name: "Sheep Mountain Lodge (直升机基地)",
                   address: "17701 W Glenn Hwy (Mile 113.5), Glacier View, AK 99674 (61.812722,-147.498497)",
-                  note: "订单 [[HELI_CODE1]] / [[HELI_CODE2]] · 戴护耳薄毛线帽+墨镜",
+                  note: "订单 [[HELI_CODE1]] / [[HELI_CODE2]] · 戴护耳薄毛线帽+偏光墨镜",
                   photo: "assets/alaska/matanuska-heli.jpg",
                   mapQuery: "61.812722,-147.498497",
                   phone: "(907) 745-5121",
@@ -3232,8 +3321,8 @@
             },
             {
               id: "d6-t3", time: "12:30 – 15:30", title: "双落点冬季蓝冰洞直升机探秘",
-              badge: "旅程最高光", tone: "peak", confirmCode: "[[HELI_CODE2]]",
-              summary: "搭乘直升机飞越壮阔冰川裂缝区，降落在徒步无法抵达的冰川腹地，深入晶莹剔透的幽蓝冰洞与冰墙秘境深度拍摄探索（蓝冰用广角，注意洞顶滴水，直升机上按飞行员要求固定器材）。",
+              badge: "旅程最高光 · 大晴无风", tone: "peak", confirmCode: "[[HELI_CODE2]]",
+              summary: "NWS 预报冰川表面 12:00–15:00 大部晴朗且风速几乎为 0 mph，气温约 -14°C ~ -12°C！搭乘直升机飞越壮阔冰川裂缝区，降落在徒步无法抵达的冰川腹地，深入晶莹剔透的幽蓝冰洞与冰墙秘境深度拍摄探索（蓝冰用广角，阳光直晒雪面强烈务必戴偏光墨镜防雪盲，注意洞顶滴水，直升机上按飞行员要求固定器材）。",
               pois: [
                 {
                   name: "Matanuska Glacier 蓝冰洞秘境",
@@ -3245,9 +3334,25 @@
               ]
             },
             {
-              id: "d6-t4", time: "15:30 之后", title: "【关键】下冰川立刻办 Delta 值机 & 返城 Palmer 晚饭",
+              id: "d6-t4", time: "15:30 之后", title: "【关键】下冰川立刻办 Delta 值机 & Palmer 晚饭回城",
               badge: "[[DELTA_PNR]] 值机 + Uber Reserve", tone: "warn", confirmCode: "[[DELTA_PNR]]",
-              summary: "探冰约 15:30 结束，此时接近日落（约 15:50）。【关键动作】下冰川立刻连王总带的 Xlink 全程网络（或 Sheep Mountain Lodge Wi-Fi / 回 Palmer），第一时间打开 Delta App 为次日 14:21 返程航班（确认码 [[DELTA_PNR]]）办理值机！收拾好立刻出发趁暮光开出山区，开启四驱控速慢行、保持双倍跟车距离并留意驼鹿。约 1.5 小时到 Palmer 吃晚饭，19:30 前后回到安克雷奇民宿 (Cozy Pink House)；当晚可顺手用 Uber Reserve (XL) 填航班号预约 12/01 晚 ONT 接机。"
+              summary: "探冰约 15:30 结束，此时接近日落（15:37 PM）。【关键动作】下冰川立刻连王总带的 Xlink 全程网络（或 Sheep Mountain Lodge Wi-Fi / 回 Palmer），第一时间打开 Delta App 为次日 14:21 返程航班（确认码 [[DELTA_PNR]]）办理值机！收拾好立刻出发趁暮光开出山区，开启四驱控速慢行、保持双倍跟车距离并留意驼鹿。约 1.5 小时到 Palmer Alehouse 吃晚饭（周一营业至 21:00），19:30 前后回到安克雷奇民宿 (Cozy Pink House)；当晚顺手用 Uber Reserve (XL) 填航班号预约 12/01 晚 ONT 接机。",
+              pois: [
+                {
+                  name: "Palmer Alehouse（周一营业晚餐推荐）",
+                  address: "320 E Dahlia Ave, Palmer, AK 99645",
+                  note: "周一 11:00–21:00 营业（汉堡/披萨/精酿）；⚠️ 网红店 Turkey Red 与 Bleeding Heart 周一休息勿跑空",
+                  mapQuery: "320 E Dahlia Ave, Palmer, AK 99645"
+                },
+                {
+                  name: "Cozy Pink House: Forest Views（回安克雷奇民宿）",
+                  address: "[[ANC_AIRBNB_ADDR]]",
+                  note: "约 19:30 到家；明天周二预报有 30–40% 降雪，早睡并打包好随身锂电池双肩包",
+                  photo: "assets/alaska/westchester-lagoon.jpg",
+                  mapQuery: "[[ANC_AIRBNB_ADDR]]",
+                  lockedMapQuery: "Westchester Lagoon, Anchorage, AK 99501"
+                }
+              ]
             }
           ]
         },
