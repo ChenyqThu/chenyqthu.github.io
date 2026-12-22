@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#140D0B" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C120E'/%3E%3Cpath d='M5 23l5-10h5l2 5 3-7h4l3 12z' fill='%23C2410C'/%3E%3Cpath d='M4 25c6-3 18-3 24 0' stroke='%230E7490' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <title>2026 圣诞美西大环线自驾执行手册 | 12.22 – 12.30</title>
+  <title>2026 圣诞美西大环线自驾执行手册 | 12.23 – 12.30</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -250,7 +250,7 @@
     .tele-drawer-inner { overflow: hidden; }
     .wx-matrix {
       padding: 14px 20px 18px; border-top: 1px solid rgba(255, 255, 255, 0.08);
-      display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 7px; overflow-x: auto;
+      display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 7px; overflow-x: auto;
     }
     .wx-day-card {
       padding: 9px 8px; border-radius: 10px; background: rgba(255, 255, 255, 0.05);
@@ -283,7 +283,7 @@
     .tag-rose { background: var(--accent-rose-bg); color: var(--accent-rose); border: 1px solid var(--accent-rose-bd); }
     .tag-glass { background: rgba(16, 12, 10, 0.62); color: #F8FAFC; border: 1px solid rgba(255, 255, 255, 0.24); }
 
-    /* Sticky 9-Day Tabs */
+    /* Sticky 8-Day Tabs */
     .day-tabs-sticky {
       position: sticky; top: 72px; z-index: 30; margin-bottom: 22px; padding: 7px;
       border-radius: 18px; background: rgba(247, 246, 242, 0.90);
@@ -292,7 +292,7 @@
     }
     .day-tabs-sticky::-webkit-scrollbar { display: none; }
     html[data-theme="dark"] .day-tabs-sticky { background: rgba(9, 13, 20, 0.90); }
-    .day-tabs-grid { display: grid; grid-template-columns: repeat(9, minmax(120px, 1fr)); gap: 6px; }
+    .day-tabs-grid { display: grid; grid-template-columns: repeat(8, minmax(120px, 1fr)); gap: 6px; }
     .dtab {
       display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 12px; text-align: left;
       background: var(--bg-surface); border: 1px solid var(--border-hairline); min-width: 0;
@@ -602,7 +602,7 @@
         <span>GRAND CIRCLE 2026</span>
       </a>
       <div class="nav-links">
-        <a href="#itinerary" class="nav-link">9日<span class="hide-xs">行程</span></a>
+        <a href="#itinerary" class="nav-link">8日<span class="hide-xs">行程</span></a>
         <a href="#urgent" class="nav-link">待订<span class="hide-xs">&amp;CSR</span> <span class="nav-count" id="navPendingCount">8</span></a>
         <a href="#ev" class="nav-link">Model Y<span class="hide-xs">超充</span></a>
         <a href="#bookings" class="nav-link"><span class="hide-xs">费用</span>账本</a>
@@ -636,11 +636,11 @@
           </div>
           <h1 class="hero-h1">美西大环线<br />圣诞自驾执行手册</h1>
           <p class="hero-lead">
-            2026 圣诞 9 天 8 晚（12.22 – 12.30），尔湾往返约 1,500 英里。已针对冬至短日照、锡安/塞多纳圣诞接驳车、大峡谷东门关塔、12/29 降雪预警完成全线优化。
+            2026 圣诞 8 天 7 晚（12.23 – 12.30），尔湾往返约 1,500 英里。已按冬至短日照、锡安圣诞无班车窗口与 12/26 起强制班车、大峡谷东门关塔、12/29 降雪预警排好全线。
           </p>
           <div class="hero-cta-row" style="justify-content:flex-start; margin-top:16px;">
             <a href="#itinerary" class="hero-btn hero-btn--primary btn-press">
-              <span>查看 9 日作战时间轴</span>
+              <span>查看 8 日作战时间轴</span>
               <span class="hero-btn-circle" data-icon="arrowDown"></span>
             </a>
             <button type="button" class="hero-btn hero-btn--glass btn-press" id="downloadFullBtnHero">
@@ -656,10 +656,10 @@
             <div><span class="lbl">犹他 / 亚利桑那 MST (快1h)</span><strong class="mono" id="clockMST">--:--:--</strong></div>
           </div>
           <div class="hero-meta-row">
-            <span class="hero-chip"><strong>12.22 – 12.30</strong> · 9天8晚</span>
+            <span class="hero-chip"><strong>12.23 – 12.30</strong> · 8天7晚</span>
             <span class="hero-chip">6 个落脚点 · 避开跨年高价</span>
             <span class="hero-chip">借用王总 Model Y</span>
-            <span class="hero-chip">CSR 预计省约 $650</span>
+            <span class="hero-chip">CSR 预计省约 $600</span>
           </div>
         </div>
       </div>
@@ -685,7 +685,7 @@
                 <span class="weather-big-num" id="wxTemp">--°C</span>
                 <div>
                   <div style="font-size:13.5px; font-weight:700;" id="wxCond">加载预报...</div>
-                  <div style="font-size:11.5px; color:rgba(203,213,225,0.78);" id="wxDateMeta">12/22 – 12/30 对应日期快照</div>
+                  <div style="font-size:11.5px; color:rgba(203,213,225,0.78);" id="wxDateMeta">12/23 – 12/30 对应日期快照</div>
                 </div>
               </div>
               <div class="weather-sub">
@@ -696,7 +696,7 @@
             </div>
             <div class="ice-alert-bar" id="iceAlertBar">
               <span data-icon="alert" style="flex-shrink:0;"></span>
-              <span id="iceAlertText">12/29 – 12/30 大峡谷南缘与 Flagstaff 预报有小到中雪（约 -3°C ~ 5°C），下山去塞多纳前先查 az511.gov，必要时改走 I-17 → AZ-179。</span>
+              <span id="iceAlertText">12/29 – 12/30 大峡谷南缘与 Flagstaff 预报有小到中雪（约 -3°C ~ 5°C），12/29 下山去塞多纳前先查 az511.gov，必要时改走 I-17 → AZ-179。</span>
             </div>
           </div>
 
@@ -710,9 +710,9 @@
         </div>
 
         <div class="tele-drawer-bar">
-          <span style="color:#E2E8F0;" id="wxStatusHint">已内置 12/21 Open-Meteo 基准预报，联网后自动拉取最新数据（点击展开 9 日逐站窗口）</span>
+          <span style="color:#E2E8F0;" id="wxStatusHint">已内置 12/21 Open-Meteo 基准预报，联网后自动拉取最新数据（点击展开 8 日逐站窗口）</span>
           <button type="button" class="hud-chip-btn active btn-press" id="toggleWxDrawerBtn">
-            <span id="wxDrawerLabel">展开 9 日天气 / 降雪 / 日落矩阵</span>
+            <span id="wxDrawerLabel">展开 8 日天气 / 降雪 / 日落矩阵</span>
             <span data-icon="chevron"></span>
           </button>
         </div>
@@ -725,17 +725,17 @@
     </div>
   </header>
 
-  <!-- SECTION 01: 9-DAY ITINERARY -->
+  <!-- SECTION 01: 8-DAY ITINERARY -->
   <section id="itinerary" class="ed-section">
     <div class="container">
       <div class="ed-head">
         <h2 class="ed-title">每日图文行程时间轴与分段导航</h2>
         <p class="ed-desc">
-          已将 Review 全部核心优化写入主线：12/24 提前发车并先去 Walmart 囤粮 + Watchman 日落，12/26 顺路走 Canyon Overlook（零回头路），12/27 提早至 07:00 发车加阿甘点并保东门日落，12/29 集成塞多纳强制接驳车与 89A 雪天备选路线。
+          出发改到 12/23 后的 8 日主线：12/24 在维加斯囤好圣诞两天口粮（Hurricane Walmart 圣诞不开），12/25 趁无班车自驾进锡安主峡谷，12/26 坐班车玩锡安，12/27 顺路走 Canyon Overlook 去佩吉，12/28 07:00 发车走阿甘点 + 纪念碑谷并保东门日落，12/29 大峡谷日出后下塞多纳（含 89A 雪天备选），12/30 上午 Cathedral Rock 后回尔湾。
         </p>
       </div>
 
-      <div class="day-tabs-sticky" role="tablist" aria-label="9天行程切换">
+      <div class="day-tabs-sticky" role="tablist" aria-label="8天行程切换">
         <div class="day-tabs-grid" id="dayTabsContainer"></div>
       </div>
 
@@ -747,9 +747,9 @@
   <section id="urgent" class="ed-section">
     <div class="container">
       <div class="ed-head">
-        <h2 class="ed-title">今晚 12/21 必办订房冲刺与 CSR 额度策略</h2>
+        <h2 class="ed-title">12/22 必办订房冲刺与 CSR 额度策略</h2>
         <p class="ed-desc">
-          以下 5 晚住宿与关键活动目前都还没订，按先后顺序今晚锁单。确认号、取消截止日与备注可直接填在卡片输入框，自动保存在当前浏览器并在导出离线 HTML 时一并打包。
+          以下 5 处住宿（共 7 晚）与关键活动目前都还没订，按先后顺序尽快锁单。确认号、取消截止日与备注可直接填在卡片输入框，自动保存在当前浏览器并在导出离线 HTML 时一并打包。
         </p>
       </div>
 
@@ -764,7 +764,7 @@
       <div class="ed-head">
         <h2 class="ed-title">王总 Model Y 冬季超充路网与借车全检</h2>
         <p class="ed-desc">
-          提醒：Kanab 超充（Honey's Marketplace）在 Tesla 官网还查不到，出发前在 Tesla App 确认是否已开放；12/26 以 La Verkin 酒店充满、到佩吉再补电为准。冬季按续航 7.5 – 8.5 折规划，全程约 450 kWh，预计充电费约 $200（记在车主账户，提前跟王总确认结算方式）。
+          提醒：Kanab 超充（Honey's Marketplace）在 Tesla 官网还查不到，出发前在 Tesla App 确认是否已开放；12/27 以 La Verkin 酒店充满、到佩吉再补电为准。冬季按续航 7.5 – 8.5 折规划，全程约 450 kWh，预计充电费约 $200（记在车主账户，提前跟王总确认结算方式）。
         </p>
       </div>
 
@@ -827,7 +827,7 @@
       <div class="ed-head">
         <h2 class="ed-title">无人机空域红线、冬季准则与随身装备清单</h2>
         <p class="ed-desc">
-          重点修正：塞多纳的 Bell Rock 与 Courthouse Butte 属于联邦荒野保护区 Munds Mountain Wilderness，严禁起降或飞越。下羚羊谷/Canyon X 严格执行全透明袋政策，且 12/24 – 12/25 锡安餐饮营业不确定，出发前务必备粮。
+          重点修正：塞多纳的 Bell Rock 与 Courthouse Butte 属于联邦荒野保护区 Munds Mountain Wilderness，严禁起降或飞越。下羚羊谷/Canyon X 严格执行全透明袋政策，且 12/25 – 12/26 锡安餐饮营业不确定，12/24 在维加斯务必备粮。
         </p>
       </div>
 
@@ -939,7 +939,7 @@
     const TRIP_DATA = {
       days: [
         {
-          code: "D1", dateStr: "2026-12-22", shortDate: "12/22 周二", theme: "拉斯维加斯", cityIndex: 0,
+          code: "D1", dateStr: "2026-12-23", shortDate: "12/23 周三", theme: "拉斯维加斯", cityIndex: 0,
           title: "尔湾 → 拉斯维加斯（I-15 沙漠出发）",
           routeLabel: "约 270 mi · 4h · PST (UTC-8)",
           baselineNote: "入住 Mandalay Bay（CSR The Edit 第 1 笔 $250 + 送 $100 餐饮额度），导航设避开收费路 Avoid Tolls。",
@@ -993,32 +993,34 @@
           ]
         },
         {
-          code: "D2", dateStr: "2026-12-23", shortDate: "12/23 周三", theme: "胡佛水坝与秀", cityIndex: 0,
-          title: "拉斯维加斯（胡佛水坝 + 演出夜）",
+          code: "D2", dateStr: "2026-12-24", shortDate: "12/24 平安夜", theme: "Strip 与演出夜", cityIndex: 0,
+          title: "拉斯维加斯（平安夜：逛 Strip + 囤粮 + 演出）",
           routeLabel: "不赶路 · PST (UTC-8)",
-          baselineNote: "白天轻逛胡佛水坝（单程 45 分钟），晚上用 CSR StubHub $150 额度看秀，睡前超充补至 90%。",
+          baselineNote: "白天随意逛 Strip（胡佛水坝只作可选），下午在维加斯买好 12/25–26 两天的吃喝（Hurricane Walmart 圣诞当天不开），晚上用 CSR StubHub $150 额度看秀，睡前超充补到 90%。",
           cover: "assets/southwest/hoover-dam.jpg",
           droneStatus: "禁飞/需授权", droneTone: "rose",
           bed: "Mandalay Bay（第 2 晚）",
-          routeUrl: "https://www.google.com/maps/dir/Mandalay+Bay,+Las+Vegas,+NV/Hoover+Dam+Overlook/Mandalay+Bay,+Las+Vegas,+NV",
+          routeUrl: "https://www.google.com/maps/dir/Mandalay+Bay,+Las+Vegas,+NV/Bellagio,+Las+Vegas,+NV/Tesla+Supercharger,+Las+Vegas,+NV/Mandalay+Bay,+Las+Vegas,+NV",
           routeStops: [
-            { step: "1 · 酒店", leg: "起点", title: "Mandalay Bay 出发", note: "白天往返约 70 mi，无续航压力", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
-            { step: "2 · 景点", leg: "~45 min", hl: true, title: "胡佛水坝 / 跨河大桥步道", note: "推荐先走 Mike O'Callaghan–Pat Tillman Bridge 观景", mapQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
-            { step: "3 · 超充", leg: "睡前", ev: true, title: "维加斯市区 V3 超充", note: "充到 90% 停回酒店，明早直接上路", mapQuery: "Tesla Supercharger, Las Vegas, NV", fromQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV" }
+            { step: "1 · 酒店", leg: "起点", title: "Mandalay Bay 出发", note: "白天随意逛 Strip，免费轻轨连 Luxor / Excalibur", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "2 · 囤粮", leg: "下午", hl: true, title: "维加斯超市买 12/25–26 的吃喝", note: "Hurricane Walmart 圣诞全天不开，锡安一带餐馆也没公布圣诞营业时间", mapQuery: "Grocery store near Mandalay Bay, Las Vegas, NV", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "3 · 可选", leg: "~45 min", alt: true, title: "胡佛水坝 / 跨河大桥步道", note: "有兴致再去，往返约 70 mi；不去也不影响主线", mapQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "4 · 超充", leg: "睡前", ev: true, title: "维加斯市区 V3 超充", note: "充到 90% 停回酒店，明早圣诞直接上路", mapQuery: "Tesla Supercharger, Las Vegas, NV", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" }
           ],
           checklist: [
             { id: "d2-c1", tag: "CSR 羊毛", tone: "canyon", text: "买演出票前务必先在 Chase Benefits / Offers 点击激活 StubHub $150 额度！" },
-            { id: "d2-c2", tag: "CSR 餐饮", tone: "amber", text: "先查 12/12 Ocean 48 账单是否已抵扣下半年 $150 Exclusive Tables 餐饮额度" },
-            { id: "d2-c3", tag: "超充", tone: "river", text: "今晚在市区超充补到 90%，明天平安夜出发少排一次队" }
+            { id: "d2-c2", tag: "圣诞备粮", tone: "rose", text: "今天下午在维加斯买齐 12/25 全天 + 12/26 早餐的吃喝、热饮与饮用水（Hurricane Walmart 圣诞当天不开）" },
+            { id: "d2-c3", tag: "CSR 餐饮", tone: "amber", text: "先查 12/12 Ocean 48 账单是否已抵扣下半年 $150 Exclusive Tables 餐饮额度" },
+            { id: "d2-c4", tag: "超充", tone: "river", text: "睡前在市区超充补到 90%，明天圣诞早上出发少排一次队" }
           ],
           timeline: [
             {
-              id: "d2-n1", time: "10:00 PST", badge: "日间短途", tone: "default",
-              title: "胡佛水坝与跨河大桥观景台",
-              summary: "单程约 45 分钟，冬季气温约 2°C – 8°C，桥面风大记得带防风外套。胡佛水坝本身及周边联邦设施禁飞无人机。",
+              id: "d2-n1", time: "10:00 PST", badge: "白天随意", tone: "default",
+              title: "白天随意逛 Strip（胡佛水坝可选）",
+              summary: "平安夜不赶路：白天沿 Strip 随意逛酒店、看百乐宫音乐喷泉。想看水坝再开车去胡佛水坝（单程约 45 分钟，冬季约 2°C – 8°C，桥面风大带防风外套），不去也不影响后面行程。胡佛水坝及周边联邦设施禁飞无人机。",
               pois: [
                 {
-                  name: "Hoover Dam & Memorial Bridge", photo: "assets/southwest/hoover-dam.jpg",
+                  name: "Hoover Dam & Memorial Bridge（可选）", photo: "assets/southwest/hoover-dam.jpg",
                   address: "US-93, Boulder City, NV 89005",
                   note: "大桥人行步道俯瞰大坝机位最佳，停车免费（坝顶停车场收费 $10）",
                   mapQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV", xhs: "胡佛水坝 拍照", ig: "hooverdam"
@@ -1026,10 +1028,17 @@
               ]
             },
             {
-              id: "d2-n2", time: "17:30 PST", badge: "晚餐 & 演出", tone: "peak",
-              title: "晚饭 + StubHub $150 维加斯演出",
-              summary: "圣诞前一周 Strip 人流量大，演出票与晚餐都提前锁好，开演前 45 分钟出发避免堵车。演出结束顺路去市区 V3 超充补到 90%。",
+              id: "d2-n2", time: "15:00 PST", badge: "圣诞囤粮", tone: "warn",
+              title: "在维加斯买好 12/25–26 两天的吃喝",
+              summary: "明天圣诞当天 Hurricane 的 Walmart 全天不开，锡安一带餐馆也都没公布圣诞营业时间。今天下午在维加斯超市一次买齐：圣诞当天三餐（三明治、熟食、面包、水果）、零食、热饮和 2 箱饮用水，够吃到 12/26 早上。",
+              callout: { tone: "warn", text: "别指望 12/25 路上买东西：Hurricane Walmart 圣诞全天关门。" }
+            },
+            {
+              id: "d2-n3", time: "17:30 PST", badge: "晚餐 & 演出", tone: "peak",
+              title: "平安夜晚饭 + StubHub $150 维加斯演出",
+              summary: "平安夜 Strip 人流大，演出票与晚餐都提前锁好，开演前 45 分钟出发避免堵车。演出结束顺路去市区 V3 超充补到 90%。",
               eat: [
+                "<span style='color:var(--accent-amber); font-weight:700;'>平安夜营业时间先打电话确认（下面为平时时间）：</span>",
                 "<b>Lotus of Siam（Flamingo 店）</b>泰北菜，人均 ~$30，午餐 11:30–16:00、晚餐 16:00–21:45，距 Strip 约 10 分钟车程 <span class='tag tag-river' style='margin-left:4px;'>CSR 餐饮额度</span>",
                 "<b>StripSteak / KUMI</b>（Mandalay Bay 内，把第一晚没用完的 $100 餐饮额度花完）<span class='tag tag-canyon' style='margin-left:4px;'>The Edit $100</span>",
                 "<b>Carbone</b>（ARIA 内，意式，人均 ~$100，晚餐 17:00–22:00，需在 MGM 官网订位）"
@@ -1038,97 +1047,63 @@
           ]
         },
         {
-          code: "D3", dateStr: "2026-12-24", shortDate: "12/24 平安夜", theme: "锡安 Watchman", cityIndex: 1,
-          title: "维加斯 → 锡安（优化版：囤粮 + Watchman 日落）",
+          code: "D3", dateStr: "2026-12-25", shortDate: "12/25 圣诞", theme: "锡安圣诞自驾", cityIndex: 1,
+          title: "维加斯 → 锡安（圣诞无班车 · 自驾进主峡谷）",
           routeLabel: "约 160 mi · 2.5–3h · 进犹他快 1h (MST)",
-          baselineNote: "已优化：取消原计划赶东门 Canyon Overlook（避免走两遍回头路），改在 18:00 关门前囤好两天饮食，傍晚轻松看 Watchman 日落。",
+          baselineNote: "圣诞当天锡安不开班车，私家车可以直接开 Zion Canyon Scenic Drive（停车满时 NPS 会临时封路，越早到越好）。Hurricane Walmart 圣诞不开，吃喝靠 12/24 在维加斯买好的。",
           cover: "assets/southwest/zion-canyon.jpg",
           droneStatus: "严格禁飞", droneTone: "rose",
           bed: "Holiday Inn La Verkin - Zion Park",
-          routeUrl: "https://www.google.com/maps/dir/Mandalay+Bay,+Las+Vegas,+NV/1835+S+Convention+Center+Dr,+St+George,+UT/Walmart+Supercenter,+Hurricane,+UT/Holiday+Inn+La+Verkin+-+Zion+Park/Watchman+Trailhead,+Zion+National+Park",
+          routeUrl: "https://www.google.com/maps/dir/Mandalay+Bay,+Las+Vegas,+NV/1835+S+Convention+Center+Dr,+St+George,+UT/Temple+of+Sinawava,+Zion+National+Park/Canyon+Junction,+Zion+National+Park/Holiday+Inn+La+Verkin+-+Zion+Park",
           routeStops: [
-            { step: "1 · 出发", leg: "08:30 PST", title: "Mandalay Bay 满电出发", note: "进犹他州时钟拨快 1 小时，预留时间余量", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
-            { step: "2 · 超充", leg: "~120 mi", ev: true, title: "St. George 超充 (250kW)", note: "Convention Center Dr 最快，可先去 Mesquite 备选", mapQuery: "1835 S Convention Center Dr, St George, UT 84790", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
-            { step: "3 · 补给", leg: "~18 mi", hl: true, title: "Hurricane Walmart 囤粮", note: "平安夜 18:00 关门，圣诞当天全天不开！", mapQuery: "Walmart Supercenter, Hurricane, UT", fromQuery: "1835 S Convention Center Dr, St George, UT 84790" },
-            { step: "4 · 酒店", leg: "~5 mi", title: "Holiday Inn La Verkin", note: "酒店有 4 个 Tesla 慢充位，连续两晚插着过夜", mapQuery: "186 E 500 N, La Verkin, UT 84745", fromQuery: "Walmart Supercenter, Hurricane, UT" },
-            { step: "5 · 日落", leg: "~22 mi", hl: true, title: "Watchman Trail 日落", note: "游客中心旁好停车，17:20 MST 日落俯瞰峡谷红光", mapQuery: "Watchman Trailhead, Springdale, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" }
+            { step: "1 · 出发", leg: "07:00 PST", title: "Mandalay Bay 满电出发", note: "进犹他州时钟拨快 1 小时；圣诞早上车少", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "2 · 超充", leg: "~120 mi", ev: true, title: "St. George 超充 (250kW)", note: "1835 S Convention Center Dr，充 20 分钟左右即走，早点进园抢车位", mapQuery: "1835 S Convention Center Dr, St George, UT 84790", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "3 · 景观路", leg: "~45 mi", hl: true, title: "Zion Canyon Scenic Drive → Temple of Sinawava", note: "今天无班车，私家车可开；车位满时 NPS 会临时封路", mapQuery: "Temple of Sinawava, Springdale, UT", fromQuery: "1835 S Convention Center Dr, St George, UT 84790" },
+            { step: "4 · 日落", leg: "~15 min", hl: true, title: "Watchman Trail 或 Canyon Junction 日落", note: "17:20 MST 日落，Canyon Junction 桥头看 Watchman 峰最省力", mapQuery: "Canyon Junction, Zion National Park, UT", fromQuery: "Temple of Sinawava, Springdale, UT" },
+            { step: "5 · 酒店", leg: "~22 mi", title: "Holiday Inn La Verkin", note: "酒店有 4 个 Tesla 慢充位，连续两晚插着过夜", mapQuery: "186 E 500 N, La Verkin, UT 84745", fromQuery: "Canyon Junction, Zion National Park, UT" }
           ],
           checklist: [
             { id: "d3-c1", tag: "年卡精算", tone: "canyon", text: "进锡安门口出示美国驾照/绿卡/护照买 $80 居民年卡（比非居民 $250 省一大笔），通刷大峡谷+塞多纳" },
-            { id: "d3-c2", tag: "关键关门", tone: "rose", text: "Hurricane Walmart 平安夜 18:00 关门、12/25 不开，务必买齐 12/24 晚 – 12/25 全天早午晚餐与饮用水" },
-            { id: "d3-c3", tag: "时差", tone: "river", text: "进犹他后比加州快 1 小时（MST UTC-7），今晚酒店 4 个 Tesla 慢充位尽早占位充电" },
-            { id: "d3-c4", tag: "餐饮电话", tone: "amber", text: "Springdale 餐馆均未公布平安夜时间，出门前致电确认营业" }
+            { id: "d3-c2", tag: "圣诞断粮", tone: "rose", text: "Hurricane Walmart 圣诞全天不开，今天吃的、热饮和水都靠 12/24 在维加斯买好的" },
+            { id: "d3-c3", tag: "抢车位", tone: "rose", text: "尽早进园直开 Scenic Drive；车位满时 NPS 会临时关闭观景路入口，进不去就先走 Watchman Trail" },
+            { id: "d3-c4", tag: "圣诞晚餐", tone: "amber", text: "园内 Red Rock Grill（Zion Lodge）全年营业但圣诞时间没公布，先打 833-778-9290 问；其他餐馆也都没公布圣诞时间" },
+            { id: "d3-c5", tag: "充电", tone: "river", text: "Springdale / La Verkin 无超充，今晚尽早占酒店 Tesla 慢充位，补到 95%+" }
           ],
           timeline: [
             {
-              id: "d3-n1", time: "08:30 PST", badge: "跨州 & 超充", tone: "default",
-              title: "维加斯出发 → St. George 250kW 超充 → Walmart 囤粮",
-              summary: "走 I-15 东北上穿 Virgin River Gorge 峡谷景观路进入犹他（时间跳快 1 小时为 MST）。St. George Convention Center Dr 有 250kW 超充，顺路在 Hurricane 的 Walmart 一次买齐圣诞两天食物、热饮与零食。",
-              callout: { tone: "warn", text: "平安夜 Walmart 18:00 准时关门，圣诞当天全关！不要先去锡安再折返买菜。" }
+              id: "d3-n1", time: "07:00 PST", badge: "跨州 & 超充", tone: "default",
+              title: "维加斯出发 → St. George 250kW 超充 → 锡安南门",
+              summary: "走 I-15 东北上穿 Virgin River Gorge 峡谷景观路进入犹他（时间跳快 1 小时为 MST）。St. George Convention Center Dr 有 250kW 超充，充 20 分钟左右即走，约 11:00 MST 到锡安南门。今天不用绕去 Hurricane Walmart（圣诞不开）。",
+              callout: { tone: "warn", text: "圣诞当天沿途超市基本关门，吃喝全靠 12/24 在维加斯囤好的。" }
             },
             {
-              id: "d3-n2", time: "14:30 MST", badge: "入住 & 日落", tone: "peak",
-              title: "入住 La Verkin → Watchman Trail 峡谷日落",
-              summary: "放好行李顺便把车插上酒店 Tesla 慢充位（若满位可晚间再挪）。随后驱车 25–30 分钟到游客中心，走轻松好停车的 Watchman Trail（约 3.3 mi 往返，也可走到一半观景台折返）看 17:20 MST 的 Watchman 峰金光。Canyon Overlook 已挪至 12/26 上午顺路走，省下约 1.5 小时回头路！",
-              pois: [
-                {
-                  name: "The Watchman & Zion Canyon", photo: "assets/southwest/zion-canyon.jpg",
-                  address: "1 Zion Park Blvd, Springdale, UT 84767",
-                  note: "12/24–25 无园区班车，可私家车直开峡谷观景路，下午游客中心停车位宽裕",
-                  mapQuery: "Watchman Trailhead, Springdale, UT", xhs: "锡安 Watchman 日落", ig: "zionnps"
-                }
-              ],
-              eat: [
-                "<span style='color:var(--accent-amber); font-weight:700;'>平安夜营业时间需提前致电确认（下面为平时时间）：</span>",
-                "<b>Zion Canyon Brew Pub</b>（公园南门，美式啤酒馆，人均 ~$30，平时 11:30–22:00）",
-                "<b>Thai Sapa</b>（Springdale，泰式，平时 11:30–20:30）",
-                "<b>Bit & Spur</b>（Springdale，墨/西南菜，平时 16:00–21:00，历年偶有 12 月停业）",
-                "<b>Stagecoach Grille</b>（La Verkin 离酒店最近，美式，平时周四 8:00–21:00）"
-              ]
-            }
-          ]
-        },
-        {
-          code: "D4", dateStr: "2026-12-25", shortDate: "12/25 圣诞", theme: "锡安主峡谷", cityIndex: 1,
-          title: "锡安国家公园（私家车最后一天窗口）",
-          routeLabel: "酒店到园 30min · 自己开车进峡谷 · MST",
-          baselineNote: "卡位神时机：12/26–1/2 锡安恢复强制班车并禁私家车入主峡谷，今天是圣诞前最后一天可自驾直达 The Narrows 入口。",
-          cover: "assets/southwest/zion-narrows.jpg",
-          droneStatus: "严格禁飞", droneTone: "rose",
-          bed: "Holiday Inn La Verkin（第 2 晚）",
-          routeUrl: "https://www.google.com/maps/dir/186+E+500+N,+La+Verkin,+UT/Temple+of+Sinawava,+Zion+National+Park/Zion+Lodge,+UT",
-          routeStops: [
-            { step: "1 · 酒店", leg: "07:20 MST", title: "Holiday Inn La Verkin 出发", note: "务必早进园，避免停车场满后临时封路", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
-            { step: "2 · 终点", leg: "~35 min", hl: true, title: "Temple of Sinawava / Riverside Walk", note: "沿河走到底即为 The Narrows 入口", mapQuery: "Temple of Sinawava, Springdale, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" },
-            { step: "3 · 园内餐", leg: "~10 min", hl: true, title: "Zion Lodge Red Rock Grill", note: "园内全年营业；圣诞当天营业时间官网没公布，先打电话确认", mapQuery: "Zion Lodge, Springdale, UT", fromQuery: "Temple of Sinawava, Springdale, UT" }
-          ],
-          checklist: [
-            { id: "d4-c1", tag: "抢车位", tone: "rose", text: "08:00 前驶过 Canyon Junction！车位满时 NPS 会临时关闭观景路入口" },
-            { id: "d4-c2", tag: "圣诞晚餐", tone: "canyon", text: "先打 833-778-9290 问 Zion Lodge Red Rock Grill 圣诞当天营业时间并订位" },
-            { id: "d4-c3", tag: "防滑", tone: "river", text: "带冰爪鞋套走 Emerald Pools；不租干式防水服勿贸然下水 The Narrows" },
-            { id: "d4-c4", tag: "充电", tone: "pine", text: "Springdale / La Verkin 无超充，今晚务必在酒店慢充补满到 95%–100%" }
-          ],
-          timeline: [
-            {
-              id: "d4-n1", time: "07:20 MST", badge: "黄金窗口", tone: "peak",
-              title: "早进园自驾 Scenic Drive → Riverside Walk / Emerald Pools",
-              summary: "12/25 当天主峡谷无强制班车，私家车可直接开到最深处 Temple of Sinawava。沿平缓的 Riverside Walk 走进 The Narrows 入口；冬季溪水刺骨，如不下水在岸边拍照折返即可，再挑一条 Emerald Pools 轻松步道。",
+              id: "d3-n2", time: "11:00 – 15:30 MST", badge: "无班车窗口", tone: "peak",
+              title: "自驾 Scenic Drive → Temple of Sinawava → Riverside Walk",
+              summary: "圣诞当天主峡谷不开班车，私家车可直接开 Zion Canyon Scenic Drive 到最深处 Temple of Sinawava（停车满时 NPS 会临时封路，越早越好）。沿平缓的 Riverside Walk（约 2.2 mi 往返）走到 The Narrows 入口；冬季溪水刺骨，不租干式防水服就在岸边拍照折返。回程可在 Zion Lodge 停一下。",
               pois: [
                 {
                   name: "Riverside Walk & The Narrows", photo: "assets/southwest/zion-narrows.jpg",
                   address: "Zion Canyon Scenic Dr, Springdale, UT 84767",
-                  note: "若走 Angels Landing 必须提前抽签拿许可，不走可忽略",
+                  note: "沿河走到底即为 The Narrows 入口；冬季下水必须穿干式防水服",
                   mapQuery: "Temple of Sinawava, Springdale, UT", xhs: "锡安国家公园 冬天 Narrows", ig: "thenarrowszion"
                 }
-              ],
-              callout: { tone: "ok", text: "今晚从 12/25 晚上起插好酒店慢充到 95%–100%，如果被占满，12/26 路上先在 Tesla App 看 Kanab 超充是否已开放，到佩吉再补电。" }
+              ]
             },
             {
-              id: "d4-n2", time: "12:00 / 17:00 MST", badge: "圣诞餐饮", tone: "warn",
-              title: "园内 Zion Lodge 圣诞大餐 + Walmart 备粮兜底",
-              summary: "圣诞当天春田镇大部分独立餐厅歇业，园内 Zion Lodge 的 Red Rock Grill 全年营业，但圣诞当天营业时间和菜单官网没公布。务必提前订位并用 12/24 买的零食/熟食兜底。",
+              id: "d3-n3", time: "16:00 MST", badge: "日落 & 入住", tone: "peak",
+              title: "Watchman Trail / Canyon Junction 日落 → 入住 La Verkin",
+              summary: "回到游客中心附近走 Watchman Trail（约 3.3 mi 往返，也可走一半折返），或直接到 Canyon Junction 桥头看 17:20 MST Watchman 峰金光。天黑后开 25–30 分钟回 La Verkin 入住，插上酒店 Tesla 慢充。",
+              pois: [
+                {
+                  name: "The Watchman & Zion Canyon", photo: "assets/southwest/zion-canyon.jpg",
+                  address: "1 Zion Park Blvd, Springdale, UT 84767",
+                  note: "12/25 无园区班车，可私家车直开峡谷观景路；明天 12/26 起恢复班车",
+                  mapQuery: "Watchman Trailhead, Springdale, UT", xhs: "锡安 Watchman 日落", ig: "zionnps"
+                }
+              ],
               eat: [
-                "<b>Red Rock Grill（Zion Lodge 园内）</b>圣诞当天营业时间和菜单官网没公布，建议致电 <b>833-778-9290</b> 或 zionlodge.com 核实订位",
+                "<span style='color:var(--accent-amber); font-weight:700;'>圣诞当天各餐馆都没公布营业时间，以维加斯带来的食物为主：</span>",
+                "<b>Red Rock Grill（Zion Lodge 园内）</b>全年营业，圣诞时间和菜单没公布，先打 <b>833-778-9290</b> 确认并订位",
                 "<b>Zion Canyon Brew Pub / Thai Sapa / Stagecoach Grille</b>：均需出发前致电确认圣诞是否开门"
               ],
               phrases: [
@@ -1138,13 +1113,69 @@
           ]
         },
         {
-          code: "D5", dateStr: "2026-12-26", shortDate: "12/26 周六", theme: "佩吉双绝", cityIndex: 2,
+          code: "D4", dateStr: "2026-12-26", shortDate: "12/26 周六", theme: "锡安班车日", cityIndex: 1,
+          title: "锡安国家公园（班车季首日）",
+          routeLabel: "酒店到游客中心 30min · 坐班车进峡谷 · MST",
+          baselineNote: "今天起锡安恢复强制班车，私家车不能开 Scenic Drive：首班 8:00，出峡谷末班 17:45。车停游客中心（满了停 Springdale 镇上）坐免费班车。",
+          cover: "assets/southwest/zion-narrows.jpg",
+          droneStatus: "严格禁飞", droneTone: "rose",
+          bed: "Holiday Inn La Verkin（第 2 晚）",
+          routeUrl: "https://www.google.com/maps/dir/186+E+500+N,+La+Verkin,+UT/Zion+Canyon+Visitor+Center,+Springdale,+UT",
+          routeStops: [
+            { step: "1 · 酒店", leg: "07:15 MST", title: "Holiday Inn La Verkin 出发", note: "游客中心停车场早满，满了停 Springdale 镇上坐镇区班车", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
+            { step: "2 · 换乘", leg: "~22 mi", hl: true, title: "Zion Canyon Visitor Center 班车站", note: "首班 8:00；出峡谷末班 17:45", mapQuery: "Zion Canyon Visitor Center, Springdale, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" },
+            { step: "3 · 终点站", leg: "班车", hl: true, title: "Temple of Sinawava → Riverside Walk / The Narrows", note: "下水需租干式防水服", mapQuery: "Temple of Sinawava, Springdale, UT", fromQuery: "Zion Canyon Visitor Center, Springdale, UT" },
+            { step: "4 · 步道", leg: "班车", hl: true, title: "Emerald Pools（Zion Lodge 站）", note: "冬季背阴路段易结冰，套上冰爪", mapQuery: "Emerald Pools Trailhead, Zion National Park, UT", fromQuery: "Temple of Sinawava, Springdale, UT" },
+            { step: "5 · 晚饭", leg: "~5 min", title: "Springdale 晚饭", note: "节后第一天，出门前先打电话确认营业", mapQuery: "Zion Canyon Brew Pub, Springdale, UT", fromQuery: "Zion Canyon Visitor Center, Springdale, UT" }
+          ],
+          checklist: [
+            { id: "d4-c1", tag: "班车", tone: "rose", text: "今天起禁私家车进 Scenic Drive：首班 8:00，出峡谷末班 17:45，别错过末班" },
+            { id: "d4-c2", tag: "The Narrows", tone: "river", text: "要下水走 The Narrows 先在 Springdale 租干式防水服（如 Zion Outfitter，最好提前预约）；不租勿贸然下水" },
+            { id: "d4-c3", tag: "许可", tone: "amber", text: "Angels Landing 必须有许可（提前抽签）；没有许可最多走到 Scout Lookout 折返" },
+            { id: "d4-c4", tag: "防滑", tone: "canyon", text: "带冰爪鞋套走 Emerald Pools 与背阴步道" },
+            { id: "d4-c5", tag: "充电", tone: "pine", text: "Springdale / La Verkin 无超充，今晚插酒店慢充补到 95%–100%" }
+          ],
+          timeline: [
+            {
+              id: "d4-n1", time: "07:15 – 12:30 MST", badge: "班车进峡谷", tone: "peak",
+              title: "首班车 → Riverside Walk / The Narrows → Emerald Pools",
+              summary: "07:15 从 La Verkin 出发，08:00 左右在游客中心坐首班车。先坐到底站 Temple of Sinawava 走 Riverside Walk（约 2.2 mi 往返）；租了干式防水服可以继续蹚水走一段 The Narrows。回程在 Zion Lodge 站下车走 Emerald Pools（冬季背阴处易结冰）。Angels Landing 需提前抽签拿许可，不走可忽略。",
+              pois: [
+                {
+                  name: "Riverside Walk & The Narrows", photo: "assets/southwest/zion-narrows.jpg",
+                  address: "Zion Canyon Scenic Dr, Springdale, UT 84767",
+                  note: "班车终点站 Temple of Sinawava 下车即是步道口",
+                  mapQuery: "Temple of Sinawava, Springdale, UT", xhs: "锡安国家公园 冬天 Narrows", ig: "thenarrowszion"
+                }
+              ]
+            },
+            {
+              id: "d4-n2", time: "13:00 – 17:45 MST", badge: "午后 & 末班车", tone: "default",
+              title: "Zion Lodge 午饭 → Pa'rus Trail 或 Canyon Junction 日落",
+              summary: "午饭可在 Zion Lodge 的 Red Rock Grill 或吃自带的。下午按体力选：游客中心旁平缓的 Pa'rus Trail 散步，或在 Canyon Junction 看 Watchman 日落（约 17:21 MST）。出峡谷末班车 17:45，留好时间。",
+              callout: { tone: "ok", text: "今晚把车插上酒店慢充补到 95%–100%；如被占满，明天路上先在 Tesla App 看 Kanab 超充是否已开放，到佩吉再补电。" }
+            },
+            {
+              id: "d4-n3", time: "18:00 MST", badge: "晚饭", tone: "default",
+              title: "Springdale / La Verkin 晚饭",
+              summary: "节后第一天，下面是平时营业时间，出门前先打电话确认。",
+              eat: [
+                "<b>Zion Canyon Brew Pub</b>（公园南门，美式啤酒馆，人均 ~$30，平时每天 11:30–22:00）",
+                "<b>Bit & Spur</b>（Springdale，墨/西南菜，平时每天 16:00–21:00）",
+                "<b>Thai Sapa</b>（Springdale，泰式，平时 11:30–20:30）",
+                "<b>Stagecoach Grille</b>（La Verkin 离酒店最近，美式）"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D5", dateStr: "2026-12-27", shortDate: "12/27 周日", theme: "佩吉双绝", cityIndex: 2,
           title: "锡安东门顺路 Canyon Overlook → 佩吉",
           routeLabel: "约 120 mi · 2.5h · 全程统一 MST",
           baselineNote: "已优化：退房翻越锡安–卡梅尔公路与隧道，顺路走 Canyon Overlook（零回头路！），午后羚羊谷 + 马蹄湾日落。",
           cover: "assets/southwest/antelope-canyon.jpg",
           droneStatus: "严格禁飞", droneTone: "rose",
-          bed: "Best Western View of Lake Powell 或 Lake Powell Resort",
+          bed: "Best Western View of Lake Powell（Lake Powell Resort 12/27 已无房）",
           routeUrl: "https://www.google.com/maps/dir/186+E+500+N,+La+Verkin,+UT/Canyon+Overlook+Trailhead,+UT/352+S+250+E,+Kanab,+UT/Lower+Antelope+Canyon,+Page,+AZ/Horseshoe+Bend,+Page,+AZ",
           routeStops: [
             { step: "1 · 退房", leg: "07:30 MST", title: "La Verkin 满电出发", note: "翻东侧山路谨慎使用 Autopilot/FSD", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
@@ -1163,7 +1194,7 @@
             {
               id: "d5-n1", time: "08:15 MST", badge: "动线去重亮点", tone: "peak",
               title: "穿隧道顺路走 Canyon Overlook Trail",
-              summary: "退房后走 US-9 东出锡安隧道，隧道口右手边小停车场即 Canyon Overlook。往返约 1 英里、耗时 45 分钟，晨光照在 Pine Creek 弯道红岩上非常立体，且比原方案 12/24 专门跑两遍省力得多。下山后若电量偏低，先在 Tesla App 看 Kanab 超充是否已开放。",
+              summary: "退房后走 US-9 东出锡安隧道，隧道口右手边小停车场即 Canyon Overlook。往返约 1 英里、耗时 45 分钟，晨光照在 Pine Creek 弯道红岩上非常立体，比专门再跑一趟回头路省力得多。下山后若电量偏低，先在 Tesla App 看 Kanab 超充是否已开放。",
               pois: [
                 {
                   name: "Canyon Overlook Trail", photo: "assets/southwest/canyon-overlook.jpg",
@@ -1192,22 +1223,22 @@
                 }
               ],
               eat: [
+                "<span style='color:var(--accent-amber); font-weight:700;'>今天是周日：Blue Buddha Sushi 与 Bonkers 周日不开。</span>",
                 "<b>Big John's Texas BBQ</b>（烧烤，人均 $20–30，周三到周日 11:00–20:00，不接受订位）",
-                "<b>Blue Buddha Sushi Lounge</b>（寿司，周二到周六 17:00–21:00）",
-                "<b>El Tapatio</b>（墨西哥菜，周六 10:00–23:00）",
+                "<b>El Tapatio</b>（墨西哥菜，周日营业）",
                 "<b>Mandarin Gourmet</b>（中餐，平时每天 11:00–21:30）"
               ]
             }
           ]
         },
         {
-          code: "D6", dateStr: "2026-12-27", shortDate: "12/27 周日", theme: "纪念碑谷+东门", cityIndex: 3,
+          code: "D6", dateStr: "2026-12-28", shortDate: "12/28 周一", theme: "纪念碑谷+东门", cityIndex: 3,
           title: "佩吉 → 阿甘点 → 纪念碑谷 → 大峡谷东门日落",
           routeLabel: "约 280 mi · 6h · 全程最长一天 · MST",
-          baselineNote: "重大重构：原 08:00 发车 + Goulding's 堂食 + 死磕 90% 充电必错过东门关塔！现改为 07:00 发车 + 补阿甘点 + Kayenta 充至 85% 赶 15:30 登塔看日落。",
+          baselineNote: "重大重构：原 08:00 发车 + Goulding's 堂食 + 死磕 90% 充电必错过东门关塔！现改为 07:00 发车 + 补阿甘点 + Kayenta 快充（住园内 85%，住 Williams 90%）赶 15:30 登塔看日落。",
           cover: "assets/southwest/forrest-gump.jpg",
           droneStatus: "严格禁飞", droneTone: "rose",
-          bed: "大峡谷园内 Yavapai Lodge",
+          bed: "大峡谷：Williams 的 Americas Best Value Inn 或园内 Yavapai Lodge（待定）",
           routeUrl: "https://www.google.com/maps/dir/Page,+AZ/Forrest+Gump+Point,+UT/Monument+Valley+Visitor+Center/Kayenta+Supercharger,+AZ/Cameron+Trading+Post,+AZ/Desert+View+Watchtower,+AZ/Yavapai+Lodge,+Grand+Canyon+Village,+AZ",
           routeStops: [
             { step: "1 · 早发车", leg: "07:00 MST", hl: true, title: "佩吉 90%+ 准时发车", note: "取消坐下来吃早饭，打包快餐在车上吃", mapQuery: "Page, AZ" },
@@ -1216,13 +1247,13 @@
             { step: "4 · 快充", leg: "~24 mi", ev: true, title: "Kayenta 超充 (250kW)", note: "充至 85% 约 25–30 min 即走，勿死磕 95% 涓流", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
             { step: "5 · 顺路餐", leg: "~76 mi", title: "Cameron Trading Post", note: "快手 Navajo Taco；Desert View 冬天无餐饮", mapQuery: "Cameron Trading Post, Cameron, AZ", fromQuery: "Tesla Supercharger, Kayenta, AZ" },
             { step: "6 · 登塔日落", leg: "~31 mi", hl: true, title: "东门 Desert View 瞭望塔", note: "15:30 前到！15:40 发末批免费限流票，16:00 关楼上", mapQuery: "Desert View Watchtower, Grand Canyon, AZ", fromQuery: "Cameron Trading Post, Cameron, AZ" },
-            { step: "7 · 酒店/超充", leg: "~25 mi", ev: true, title: "Yavapai Lodge / Tusayan 超充", note: "天黑注意路边鹿群；Tusayan 有 12 桩超充", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" }
+            { step: "7 · 酒店/超充", leg: "~25 / ~85 mi", ev: true, title: "Yavapai Lodge 或 Williams / Tusayan 超充", note: "住处待定：Yavapai 约 25 mi，Williams 约 85 mi；天黑注意鹿群，Tusayan 有 12 桩超充", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" }
           ],
           checklist: [
             { id: "d6-c1", tag: "P0 时间线", tone: "rose", text: "07:00 必须出发！Desert View 瞭望塔约 15:40 发完最后限流票、16:00 关楼上、17:00 关商店" },
             { id: "d6-c2", tag: "保护借车", tone: "canyon", text: "纪念碑谷 17 英里谷底为搓板坑洼土路，绝不开王总的 Model Y 下谷，改报纳瓦霍导游团" },
-            { id: "d6-c3", tag: "高效充电", tone: "river", text: "Kayenta（8 桩 250kW）充到 85% 即走（到东门+Yavapai 约 152 mi 够用且省 15–20 min）" },
-            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "Desert View 开往 Yavapai Lodge（约 25 mi）日落后无路灯，减速防鹿群与麋鹿蹿出" }
+            { id: "d6-c3", tag: "高效充电", tone: "river", text: "Kayenta（8 桩 250kW）充到 85% 即走（到东门+Yavapai 约 152 mi 够用）；若住 Williams 多开约 60 mi，充到 90% 或在 Tusayan 补电" },
+            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "Desert View 开往 Yavapai Lodge（约 25 mi）或 Williams（约 85 mi）日落后无路灯，减速防鹿群与麋鹿蹿出" }
           ],
           timeline: [
             {
@@ -1241,7 +1272,7 @@
             {
               id: "d6-n2", time: "12:30 – 17:30 MST", badge: "关键赶点", tone: "warn",
               title: "Kayenta 快充 85% → Cameron 简餐 → 东门 Desert View 日落",
-              summary: "取消绕路去 Goulding's 坐下来吃午饭。12:30 在 Kayenta 超充（8 桩 250kW）充到 85% 同步快餐解决，经 Tuba City、Cameron 一路爬升至海拔 7,000 ft 以上（中间无超充）。务必争取 15:30 前到达 Desert View 抢登塔免费限流票，静等 17:21 MST 日落，然后慢速开 35 分钟去 Yavapai Lodge 入住。",
+              summary: "取消绕路去 Goulding's 坐下来吃午饭。12:30 在 Kayenta 超充（8 桩 250kW）充到 85% 同步快餐解决，经 Tuba City、Cameron 一路爬升至海拔 7,000 ft 以上（中间无超充）。务必争取 15:30 前到达 Desert View 抢登塔免费限流票，静等 17:21 MST 日落，然后慢速开去今晚住处（Yavapai 约 35 分钟；Williams 约 1 小时 40 分钟，可在 Tusayan 补电）。",
               pois: [
                 {
                   name: "Desert View Watchtower", photo: "assets/southwest/desert-view.jpg",
@@ -1260,135 +1291,121 @@
           ]
         },
         {
-          code: "D7", dateStr: "2026-12-28", shortDate: "12/28 周一", theme: "大峡谷南缘", cityIndex: 4,
-          title: "大峡谷南缘深度日（晴好窗口）",
-          routeLabel: "园内短途 · 海拔约 7,000 ft · MST",
-          baselineNote: "天气极佳（大部晴朗，-4°C ~ 5°C）。冬季 Hermit Road 对私家车开放，Arizona Steakhouse 与 Yavapai 主餐厅冬季关闭。",
+          code: "D7", dateStr: "2026-12-29", shortDate: "12/29 周二", theme: "大峡谷日出→塞多纳", cityIndex: 4,
+          title: "大峡谷 Mather 日出 → 塞多纳（雪天 Plan B）",
+          routeLabel: "南缘→塞多纳约 115 mi · 2.5h · 统一 MST",
+          baselineNote: "大峡谷只住 1 晚，南缘精华压到上午：Mather Point 07:38 日出 + Rim Trail，园内午饭后约 13:00 下山。12/29 南缘与 Flagstaff 预报有雪，89A 结冰立即改走 I-17 → AZ-179。",
           cover: "assets/southwest/grand-canyon-rim.jpg",
-          droneStatus: "严格禁飞", droneTone: "rose",
-          bed: "Yavapai Lodge（第 2 晚）",
-          routeUrl: "https://www.google.com/maps/dir/11+Yavapai+Lodge+Rd,+Grand+Canyon+Village,+AZ/Mather+Point,+Grand+Canyon,+AZ/Hopi+Point,+Grand+Canyon,+AZ/El+Tovar+Hotel,+Grand+Canyon,+AZ",
+          droneStatus: "大峡谷禁飞 · 塞多纳限区", droneTone: "amber",
+          bed: "塞多纳：Oak Creek Terrace Resort 或 Villas at Poco Diablo",
+          routeUrl: "https://www.google.com/maps/dir/Mather+Point,+Grand+Canyon,+AZ/Yavapai+Geology+Museum,+Grand+Canyon,+AZ/Tesla+Supercharger,+Flagstaff,+AZ/Airport+Mesa,+Sedona,+AZ/4548+N+State+Route+89A,+Sedona,+AZ",
           routeStops: [
-            { step: "1 · 日出", leg: "~5 min", hl: true, title: "Mather Point 日出", note: "07:38 MST 日出，提前 25 min 到；气温约 -4°C", mapQuery: "Mather Point, Grand Canyon Village, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
-            { step: "2 · 步道路线", leg: "步行", title: "Rim Trail → Yavapai 地质博物馆", note: "平缓无雪易走，博物馆室内暖和视野绝佳", mapQuery: "Yavapai Geology Museum, Grand Canyon, AZ", fromQuery: "Mather Point, Grand Canyon Village, AZ" },
-            { step: "3 · 日落", leg: "~15 min", hl: true, title: "Hermit Road → Hopi Point", note: "冬季私家车开放（限 22 ft 以下），17:22 MST 日落", mapQuery: "Hopi Point, Grand Canyon, AZ", fromQuery: "Yavapai Geology Museum, Grand Canyon, AZ" },
-            { step: "4 · 晚饭/超充", leg: "~15 min", ev: true, title: "El Tovar 晚饭 / Tusayan 超充", note: "明早去塞多纳前今晚先补到 80%+", mapQuery: "Tesla Supercharger, Tusayan, AZ", fromQuery: "Hopi Point, Grand Canyon, AZ" }
+            { step: "1 · 日出", leg: "06:30 / 07:10", hl: true, title: "Mather Point 日出", note: "07:38 MST 日出；住 Williams 约 06:30 出发（约 1h），住 Yavapai 5 分钟", mapQuery: "Mather Point, Grand Canyon Village, AZ" },
+            { step: "2 · 步道路线", leg: "步行", title: "Rim Trail → Yavapai 地质博物馆", note: "平缓好走，博物馆室内暖和视野绝佳", mapQuery: "Yavapai Geology Museum, Grand Canyon, AZ", fromQuery: "Mather Point, Grand Canyon Village, AZ" },
+            { step: "3 · 午饭", leg: "~10 min", hl: true, title: "Harvey House Café / El Tovar 午餐", note: "El Tovar 午餐 11:00–14:30 需订位；Harvey House 免订位", mapQuery: "Bright Angel Lodge, Grand Canyon Village, AZ", fromQuery: "Yavapai Geology Museum, Grand Canyon, AZ" },
+            { step: "4 · 出发/查雪", leg: "13:00 MST", title: "查 az511.gov 决定路线", note: "无冰雪走 89A 峡谷；下雪结冰走 I-17 → AZ-179", mapQuery: "Bright Angel Lodge, Grand Canyon Village, AZ" },
+            { step: "5 · 超充", leg: "~80 mi", ev: true, title: "Flagstaff Courtyard (150kW)", note: "12 桩，在这里把电充够再下塞多纳！", mapQuery: "Tesla Supercharger, Flagstaff, AZ", fromQuery: "Bright Angel Lodge, Grand Canyon Village, AZ" },
+            { step: "6 · Plan B", leg: "雪天推荐", alt: true, title: "AZ-179 红岩景观大道", note: "从 I-17 南下转 179 北上，迎面正对 Bell Rock 极稳", mapQuery: "Bell Rock Trailhead, Sedona, AZ" },
+            { step: "7 · 日落", leg: "~30 mi", hl: true, title: "Airport Mesa 日落", note: "约 17:25 MST；紧邻机场禁飞无人机，停车位少早点到", mapQuery: "Airport Mesa, Sedona, AZ", fromQuery: "Tesla Supercharger, Flagstaff, AZ" },
+            { step: "8 · 酒店", leg: "~10 mi", title: "Oak Creek Terrace / Villas at Poco Diablo", note: "Oak Creek Terrace 在 89A 溪谷边，雪天慢行；Poco Diablo 在 AZ-179 旁", mapQuery: "4548 N State Route 89A, Sedona, AZ 86336", fromQuery: "Airport Mesa, Sedona, AZ" }
           ],
           checklist: [
             { id: "d7-c1", tag: "保暖", tone: "canyon", text: "清晨 Mather Point 约 -4°C 且风大，戴齐抓绒帽、手套、防风羽绒与暖宝宝" },
-            { id: "d7-c2", tag: "晚餐订位", tone: "amber", text: "今晚核心用餐 El Tovar Dining Room（16:30–21:00），如未订上改去 Harvey House Café" },
-            { id: "d7-c3", tag: "备战明日雪", tone: "rose", text: "睡前查 az511.gov 确认明天 Flagstaff / AZ-89A 是否降雪结冰（12/29 预报有小到中雪）" },
-            { id: "d7-c4", tag: "充电", tone: "river", text: "去 Tusayan（12 桩）或 Williams 补电，明早出发电量不低于 60%" }
+            { id: "d7-c2", tag: "早起", tone: "pine", text: "住 Williams 的话 06:30 出发（约 1 小时到 Mather Point）；住 Yavapai 07:10 出门即可" },
+            { id: "d7-c3", tag: "P0 雪天备选", tone: "rose", text: "12/29 预报南缘与 Flagstaff 有小到中雪！出发前查 az511.gov，89A 发卡弯结冰时禁开 FSD，直接改走 I-17 → AZ-179" },
+            { id: "d7-c4", tag: "订位", tone: "amber", text: "Elote Cafe 只接受订位（周二到周六 17:00 起）；El Tovar 午餐 11:00–14:30 也要订" },
+            { id: "d7-c5", tag: "超充策略", tone: "river", text: "塞多纳超充只有 72kW 较慢，先在 Flagstaff（150kW）充到 85%+，够明天开到北凤凰城" }
           ],
           timeline: [
             {
-              id: "d7-n1", time: "07:10 – 17:30 MST", badge: "全景日出日落", tone: "peak",
-              title: "Mather Point 日出 → South Kaibab 轻徒步 → Hermit Road 日落",
-              summary: "早上 07:10 到 Mather Point 看 07:38 MST 日出。想体验下谷步行，可搭免费蓝/橙线去 South Kaibab 走到 Ooh Aah Point（约 1.8 mi 往返，冬季上段台阶容易结冰，套冰爪极稳；注：谷底 Phantom Ranch 饮水维修关闭）。下午自驾 Hermit Road 到 Hopi Point 看 17:22 日落。",
+              id: "d7-n1", time: "07:10 – 11:30 MST", badge: "日出 + 南缘", tone: "peak",
+              title: "Mather Point 日出 → Rim Trail → Yavapai 地质博物馆",
+              summary: "Mather Point 看 07:38 MST 日出，提前 25 分钟到（住 Yavapai 07:10 出门；住 Williams 约 06:30 出发，开约 1 小时）。日出后沿平缓的 Rim Trail 往西走到 Yavapai 地质博物馆（室内暖和、视野极好），时间够可坐免费蓝线班车去 Village 一带看 El Tovar 与 Bright Angel Lodge。",
               pois: [
                 {
-                  name: "Hopi Point & Mather Point", photo: "assets/southwest/grand-canyon-rim.jpg",
+                  name: "Mather Point & Yavapai Point", photo: "assets/southwest/grand-canyon-rim.jpg",
                   address: "Grand Canyon Village, AZ 86023",
                   note: "园区路面冬季撒煤渣不撒盐，留意前车碎石保持车距",
-                  mapQuery: "Hopi Point, Grand Canyon, AZ", xhs: "大峡谷南缘 冬天 日出 Hopi Point", ig: "grandcanyonnps"
+                  mapQuery: "Mather Point, Grand Canyon Village, AZ", xhs: "大峡谷南缘 冬天 日出 Mather Point", ig: "grandcanyonnps"
                 }
               ]
             },
             {
-              id: "d7-n2", time: "18:00 MST", badge: "园内餐饮", tone: "default",
-              title: "El Tovar / Harvey House Café 晚餐",
-              summary: "Arizona Steakhouse 与 Yavapai 主餐厅冬季均关门（Yavapai 仅留咖啡 07:00–12:00 和 Tavern 酒吧 16:00–20:00）。园内正餐首选 El Tovar（需订位）或 Harvey House Café（不用订）。",
+              id: "d7-n2", time: "11:30 – 13:00 MST", badge: "园内午饭", tone: "default",
+              title: "Harvey House Café / El Tovar 午餐",
+              summary: "Arizona Steakhouse 与 Yavapai 主餐厅冬季均关门（Yavapai 仅留咖啡 07:00–12:00 和 Tavern 酒吧 16:00–20:00）。园内午饭首选 Harvey House Café（不用订），想吃好一点订 El Tovar 午餐。约 13:00 出发下山。",
               eat: [
-                "<b>El Tovar Dining Room</b>（园内最佳，人均 $50–70，晚餐 16:30–21:00，电话 (928) 638-2631 ext.6432）",
                 "<b>Harvey House Café</b>（Bright Angel Lodge，人均 ~$20，早餐 06:30–10:00，午晚 11:00–20:00，免订位）",
-                "<b>Maswik Food Court</b>（07:00–20:00，Pizza Pub 16:00–21:00）"
+                "<b>El Tovar Dining Room</b>（园内最佳，午餐 11:00–14:30，需订位，电话 (928) 638-2631 ext.6432）",
+                "<b>Maswik Food Court</b>（07:00–20:00）"
               ]
-            }
-          ]
-        },
-        {
-          code: "D8", dateStr: "2026-12-29", shortDate: "12/29 周二", theme: "塞多纳航拍", cityIndex: 5,
-          title: "大峡谷 → 塞多纳（雪天 Plan B + 圣诞接驳车）",
-          routeLabel: "约 115 mi · 2.5h · 统一 MST",
-          baselineNote: "双重预警：1) 预报南缘/Flagstaff 降雪，若 89A 结冰立即切换 I-17 → AZ-179；2) 圣诞周 Cathedral Rock 停车场关闭，须停 Park & Ride 坐 15 路接驳车。",
-          cover: "assets/southwest/sedona-cathedral.jpg",
-          droneStatus: "部分可飞", droneTone: "pine",
-          bed: "Oak Creek Terrace Resort",
-          routeUrl: "https://www.google.com/maps/dir/11+Yavapai+Lodge+Rd,+Grand+Canyon+Village,+AZ/Courtyard+Flagstaff+Supercharger,+AZ/1294+State+Route+179,+Sedona,+AZ/4548+N+State+Route+89A,+Sedona,+AZ",
-          routeStops: [
-            { step: "1 · 出发/查雪", leg: "08:30 MST", title: "查 az511.gov 决定路线", note: "无冰雪走 89A 峡谷；下雪结冰走 I-17 → AZ-179", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
-            { step: "2 · 超充", leg: "~78 mi", ev: true, title: "Flagstaff Courtyard (150kW)", note: "12 桩，在这里把电充够再下塞多纳！", mapQuery: "Tesla Supercharger, Flagstaff, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
-            { step: "3 · 接驳车", leg: "~30 mi", hl: true, title: "North SR 179 Park & Ride", note: "圣诞周 Cathedral Rock 封停车场，坐 15 路免费车", mapQuery: "1294 State Route 179, Sedona, AZ 86336", fromQuery: "Tesla Supercharger, Flagstaff, AZ" },
-            { step: "4 · Plan B", leg: "雪天推荐", alt: true, title: "AZ-179 红岩景观大道", note: "从 I-17 南下转 179 北上，迎面正对 Bell Rock 极稳", mapQuery: "Bell Rock Trailhead, Sedona, AZ" },
-            { step: "5 · 晚间慢充", leg: "~8 mi", ev: true, title: "The Collective Sedona (72kW)", note: "14 桩但较慢，晚饭前后补至 90% 备战回家", mapQuery: "7000 AZ-179, Sedona, AZ 86351", fromQuery: "1294 State Route 179, Sedona, AZ 86336" },
-            { step: "6 · 酒店", leg: "~10 mi", title: "Oak Creek Terrace Resort", note: "注意峡谷段冬季湿滑，慢行入住", mapQuery: "4548 N State Route 89A, Sedona, AZ 86336", fromQuery: "7000 AZ-179, Sedona, AZ 86351" }
-          ],
-          checklist: [
-            { id: "d8-c1", tag: "P0 雪天备选", tone: "rose", text: "12/29 预报南缘与 Flagstaff 有小到中雪！89A 发卡弯结冰时禁开 FSD，直接改走 I-17 → AZ-179" },
-            { id: "d8-c2", tag: "P0 接驳车", tone: "amber", text: "12/17–1/3 每天 07:00–17:30 运行 Sedona Shuttle，Cathedral Rock 需停 1294 SR 179 换乘 15 路" },
-            { id: "d8-c3", tag: "P0 航拍红线", tone: "rose", text: "Bell Rock / Courthouse Butte 属联邦荒野区 Munds Mountain Wilderness，严禁起降或飞越！" },
-            { id: "d8-c4", tag: "超充策略", tone: "river", text: "塞多纳超充只有 72kW 较慢，先在 Flagstaff（150kW）充到 85%+ 更省时间" }
-          ],
-          timeline: [
+            },
             {
-              id: "d8-n1", time: "08:30 – 12:00 MST", badge: "路线决策", tone: "warn",
-              title: "大峡谷 → Flagstaff 超充 → AZ-89A（或雪天 I-17/AZ-179）",
-              summary: "Open-Meteo 显示 12/29 大峡谷南缘与高海拔 Flagstaff 存在降雪窗口（-3.4°C ~ 4.9°C），塞多纳市区为小雨。出发前打开 az511.gov：若 89A Oak Creek Canyon 无积雪冰冻可走经典盘山景观路；若结冰降雪，立刻切换 Plan B（I-17 南下 → AZ-179 北上红岩景观大道），路面宽阔安全且视觉震撼。",
+              id: "d7-n3", time: "13:00 – 16:30 MST", badge: "路线决策", tone: "warn",
+              title: "南缘 → Flagstaff 超充 → AZ-89A（或雪天 I-17/AZ-179）",
+              summary: "Open-Meteo 显示 12/29 大峡谷南缘与高海拔 Flagstaff 有降雪窗口（约 -3°C ~ 5°C），塞多纳市区为小雨。出发前打开 az511.gov：若 89A Oak Creek Canyon 无积雪冰冻可走经典盘山景观路；若结冰降雪，立刻切换 Plan B（I-17 南下 → AZ-179 北上红岩景观大道），路面宽阔安全且视觉震撼。",
               callout: { tone: "warn", text: "塞多纳 72kW 慢桩效率低，离开 Flagstaff 前尽量把电补到 85% 以上！" }
             },
             {
-              id: "d8-n2", time: "13:00 – 17:30 MST", badge: "接驳 + 合法航拍", tone: "peak",
-              title: "Cathedral Rock（接驳车）+ 非荒野国家森林航拍 + Airport Mesa 日落",
-              summary: "圣诞周期间 Cathedral Rock 步道停车场封闭，免费停在 North SR 179 Park & Ride（1294 SR 179）坐 15 路免费接驳车（每 15 分钟一班）。若天气允许飞无人机，请避开 Bell Rock 所在的 Munds Mountain Wilderness、市区公园及 Airport Mesa（紧邻 KSEZ 机场），改至西侧 Dry Creek Rd 外围非荒野国家森林区域，用 Air Control/B4UFLY 确认 LAANC 限高。",
-              pois: [
-                {
-                  name: "Cathedral Rock（需换乘 15 路）", photo: "assets/southwest/sedona-cathedral.jpg",
-                  address: "1294 State Route 179, Sedona, AZ 86336（Park & Ride）", phone: "(928) 203-5152",
-                  note: "接驳车免费且免预约，最后回程约 17:00–17:30，看好时间",
-                  mapQuery: "1294 State Route 179, Sedona, AZ 86336", xhs: "塞多纳 Cathedral Rock 接驳车", ig: "cathedralrocksedona"
-                },
-                {
-                  name: "Bell Rock / Red Rock Scenic Byway (AZ-179)", photo: "assets/southwest/sedona-bell-rock.jpg",
-                  address: "Bell Rock Blvd, Sedona, AZ 86351",
-                  note: "属于 Munds Mountain Wilderness，严禁飞无人机！用国家森林年卡免费停车",
-                  mapQuery: "Bell Rock Trailhead, Sedona, AZ", xhs: "塞多纳 Bell Rock 日落", ig: "bellrocksedona"
-                }
-              ],
+              id: "d7-n4", time: "16:45 – 20:00 MST", badge: "日落 + 晚饭", tone: "peak",
+              title: "Airport Mesa 日落 → Elote Cafe 晚饭 → 入住",
+              summary: "Airport Mesa 看约 17:25 MST 日落（紧邻 KSEZ 机场，禁飞无人机；观景点停车位少，早点到）。晚饭 Elote Cafe（只接受订位）。饭后入住；若电量低于 70%，顺路到 The Collective Sedona（72kW，14 桩）补电。",
               eat: [
-                "午饭：<b>Hideaway House</b>（意式露台看红岩，人均 $25–35，周二 11:00–20:30，可网订）",
                 "晚饭：<b>Elote Cafe</b>（网红墨餐，人均 $40–60，周二到周六 17:00 起，仅接受订位 (928) 203-0105）",
-                "备选：<b>Mariposa</b>（拉美烧烤风景绝佳，人均 $50+，周二午 11:00–14:00 / 晚 16:00–21:00）",
+                "备选：<b>Mariposa</b>（拉美烧烤风景绝佳，人均 $50+，周二晚 16:00–21:00）",
                 "亚洲菜：<b>Thai Spices</b>（泰式，周一到周六午晚餐）"
               ]
             }
           ]
         },
         {
-          code: "D9", dateStr: "2026-12-30", shortDate: "12/30 周三", theme: "回尔湾与中餐", cityIndex: 5,
-          title: "塞多纳 → 北凤凰城亚洲餐 → Quartzsite → 尔湾",
-          routeLabel: "约 390 mi · 6h · 回加州赚 1h (PST)",
-          baselineNote: "已优化：取消原荒漠简餐方案，改沿 I-17 转 Loop 101 西绕城（避开凤凰城市中心拥堵），顺路在北凤凰城或傍晚罗兰岗吃热乎中餐！",
-          cover: "assets/southwest/sonoran-sunset.jpg",
-          droneStatus: "无需航拍", droneTone: "river",
+          code: "D8", dateStr: "2026-12-30", shortDate: "12/30 周三", theme: "塞多纳晨游→回尔湾", cityIndex: 5,
+          title: "塞多纳 Cathedral Rock 晨游 → 北凤凰城 → Quartzsite → 尔湾",
+          routeLabel: "约 390 mi · 10:00 出发 · 回加州赚 1h (PST)",
+          baselineNote: "上午留给塞多纳：Cathedral Rock（接驳车若运营需停 Park & Ride 换乘），可在非荒野国家森林合法航拍；约 10:00 出发，沿 I-17 转 Loop 101 西绕城，北凤凰城午饭，傍晚罗兰岗吃中餐回尔湾。",
+          cover: "assets/southwest/sedona-cathedral.jpg",
+          droneStatus: "部分可飞", droneTone: "pine",
           bed: "回家 · 尔湾",
-          routeUrl: "https://www.google.com/maps/dir/4548+N+State+Route+89A,+Sedona,+AZ/Loop+101+Phoenix+AZ/350+Main+Event+Ln,+Quartzsite,+AZ/Irvine,+CA",
+          routeUrl: "https://www.google.com/maps/dir/4548+N+State+Route+89A,+Sedona,+AZ/1294+State+Route+179,+Sedona,+AZ/Loop+101+Phoenix+AZ/350+Main+Event+Ln,+Quartzsite,+AZ/Irvine,+CA",
           routeStops: [
-            { step: "1 · 出发", leg: "08:30 MST", title: "塞多纳出发沿 I-17 南下", note: "昨晚已补电，早出发趁白天过山路", mapQuery: "4548 N State Route 89A, Sedona, AZ 86336" },
-            { step: "2 · 午饭+超充", leg: "~115 mi", ev: true, hl: true, title: "北凤凰城 / Loop 101 西绕城", note: "避开市中心堵车！吃热乎中餐/日料/面食 + 快充", mapQuery: "Tesla Supercharger, Glendale, AZ", fromQuery: "4548 N State Route 89A, Sedona, AZ 86336" },
-            { step: "3 · 二次补电", leg: "~125 mi", ev: true, title: "Quartzsite 超充 (250kW)", note: "Main Event Ln 新站最快（亦可在 Indio 补电）", mapQuery: "350 Main Event Ln, Quartzsite, AZ 85346", fromQuery: "Tesla Supercharger, Glendale, AZ" },
-            { step: "4 · 晚饭中餐", leg: "~130 mi", hl: true, title: "Rowland Heights / Diamond Bar", note: "进加州赚回 1 小时！吃顿中餐再回尔湾", mapQuery: "Rowland Heights, CA", fromQuery: "350 Main Event Ln, Quartzsite, AZ 85346" },
-            { step: "5 · 到家", leg: "~28 mi", title: "Irvine 到家休息", note: "避开跨年夜房价高峰，12/31 安心跨年", mapQuery: "Irvine, CA", fromQuery: "Rowland Heights, CA" }
+            { step: "1 · 晨游", leg: "07:30 MST", hl: true, title: "North SR 179 Park & Ride → Cathedral Rock", note: "接驳车若运营，Cathedral Rock 停车场关闭，停这里坐 15 路；不运营则直接开到步道口", mapQuery: "1294 State Route 179, Sedona, AZ 86336", fromQuery: "4548 N State Route 89A, Sedona, AZ 86336" },
+            { step: "2 · 观景", leg: "顺路", alt: true, title: "Bell Rock / AZ-179（禁飞）", note: "Munds Mountain Wilderness，可拍照，严禁无人机", mapQuery: "Bell Rock Trailhead, Sedona, AZ", fromQuery: "1294 State Route 179, Sedona, AZ 86336" },
+            { step: "3 · 午饭+超充", leg: "~115 mi", ev: true, hl: true, title: "北凤凰城 / Loop 101 西绕城", note: "约 10:00 出发；避开市中心堵车，吃热乎中餐/日料/面食 + 快充", mapQuery: "Tesla Supercharger, Glendale, AZ", fromQuery: "1294 State Route 179, Sedona, AZ 86336" },
+            { step: "4 · 二次补电", leg: "~125 mi", ev: true, title: "Quartzsite 超充 (250kW)", note: "Main Event Ln 新站最快（亦可在 Indio 补电）", mapQuery: "350 Main Event Ln, Quartzsite, AZ 85346", fromQuery: "Tesla Supercharger, Glendale, AZ" },
+            { step: "5 · 晚饭中餐", leg: "~130 mi", hl: true, title: "Rowland Heights / Diamond Bar", note: "进加州赚回 1 小时！吃顿中餐再回尔湾", mapQuery: "Rowland Heights, CA", fromQuery: "350 Main Event Ln, Quartzsite, AZ 85346" },
+            { step: "6 · 到家", leg: "~28 mi", title: "Irvine 到家休息", note: "避开跨年夜房价高峰，12/31 安心跨年", mapQuery: "Irvine, CA", fromQuery: "Rowland Heights, CA" }
           ],
           checklist: [
-            { id: "d9-c1", tag: "还车收尾", tone: "canyon", text: "记下总里程/超充账单截图，与王总核对充电费用及洗车/清洁安排" },
-            { id: "d9-c2", tag: "避收费", tone: "river", text: "进加州橙县段再次确认 Avoid Tolls 已开启，避免误上 241/261/133/73" },
-            { id: "d9-c3", tag: "时差赚回", tone: "pine", text: "过科罗拉多河进加州拨慢 1 小时（PST），傍晚时间充裕" }
+            { id: "d8-c1", tag: "接驳车", tone: "amber", text: "出门前查 Sedona Shuttle 当天是否运营（每天约 07:00–17:30）；运营时 Cathedral Rock 停车场关闭，需停 1294 SR 179 换乘 15 路" },
+            { id: "d8-c2", tag: "P0 航拍红线", tone: "rose", text: "Bell Rock / Courthouse Butte 属联邦荒野区 Munds Mountain Wilderness，严禁起降或飞越！" },
+            { id: "d8-c3", tag: "还车收尾", tone: "canyon", text: "记下总里程/超充账单截图，与王总核对充电费用及洗车/清洁安排" },
+            { id: "d8-c4", tag: "避收费", tone: "river", text: "进加州橙县段再次确认 Avoid Tolls 已开启，避免误上 241/261/133/73" },
+            { id: "d8-c5", tag: "时差赚回", tone: "pine", text: "过科罗拉多河进加州拨慢 1 小时（PST），傍晚时间充裕" }
           ],
           timeline: [
             {
-              id: "d9-n1", time: "08:30 MST – 18:30 PST", badge: "返程舒适节奏", tone: "peak",
+              id: "d8-n1", time: "07:30 – 10:00 MST", badge: "晨游 + 合法航拍", tone: "peak",
+              title: "Cathedral Rock（接驳车若运营）+ 非荒野国家森林航拍",
+              summary: "早上去 Cathedral Rock：接驳车运营期间步道停车场封闭，停 North SR 179 Park & Ride（1294 SR 179）坐 15 路免费接驳车；不运营就直接开到步道口。想飞无人机请避开 Bell Rock 所在的 Munds Mountain Wilderness、市区公园及 Airport Mesa（紧邻 KSEZ 机场），只在非荒野国家森林空旷处起飞（如西侧 Dry Creek Rd 外围），先用 Air Control/B4UFLY 确认 LAANC 限高。约 10:00 出发回家。",
+              pois: [
+                {
+                  name: "Cathedral Rock（接驳车运营时需换乘 15 路）", photo: "assets/southwest/sedona-cathedral.jpg",
+                  address: "1294 State Route 179, Sedona, AZ 86336（Park & Ride）", phone: "(928) 203-5152",
+                  note: "接驳车免费且免预约；出发前查当天是否运营",
+                  mapQuery: "1294 State Route 179, Sedona, AZ 86336", xhs: "塞多纳 Cathedral Rock 接驳车", ig: "cathedralrocksedona"
+                },
+                {
+                  name: "Bell Rock / Red Rock Scenic Byway (AZ-179)", photo: "assets/southwest/sedona-bell-rock.jpg",
+                  address: "Bell Rock Blvd, Sedona, AZ 86351",
+                  note: "属于 Munds Mountain Wilderness，严禁飞无人机！用国家森林年卡免费停车",
+                  mapQuery: "Bell Rock Trailhead, Sedona, AZ", xhs: "塞多纳 Bell Rock", ig: "bellrocksedona"
+                }
+              ]
+            },
+            {
+              id: "d8-n2", time: "10:00 MST – 18:30 PST", badge: "返程舒适节奏", tone: "peak",
               title: "北凤凰城 / Loop 101 中餐补电 → Quartzsite V3 → 罗兰岗收官",
-              summary: "全程约 390 英里，按车机导航停两次超充。中午正好到北凤凰城 / Loop 101 沿线（走西绕城 Loop 101 转 I-10 West 可完美避开市区高峰），顺路吃顿热乎亚洲菜；下午在 Quartzsite Main Event Ln（250kW）或 Indio 补电。进加州时钟赚回 1 小时，可经 CA-60 在罗兰岗吃晚饭再回尔湾！",
+              summary: "全程约 390 英里，按车机导航停两次超充。约 10:00 从塞多纳出发，中午正好到北凤凰城 / Loop 101 沿线（走西绕城 Loop 101 转 I-10 West 可避开市区高峰），顺路吃顿热乎亚洲菜；下午在 Quartzsite Main Event Ln（250kW）或 Indio 补电。进加州时钟赚回 1 小时，可经 CA-60 在罗兰岗吃晚饭再回尔湾！",
               pois: [
                 {
                   name: "Quartzsite Main Event Ln Supercharger", photo: "assets/southwest/sonoran-sunset.jpg",
@@ -1406,31 +1423,30 @@
         }
       ],
       csrCredits: [
-        { title: "The Edit $250 × 2", big: "用 1 笔", text: "给维加斯 Mandalay Bay 12/22–24（Chase Travel 筛 The Edit 选 Pay now 预付），送 $100 餐饮额度（不含小费/停车/度假村费）；Chase 页面没列早餐，入住时问。第 2 笔本趟用不上。" },
-        { title: "2026 IHG 酒店 $250", big: "给锡安", text: "Holiday Inn La Verkin - Zion Park 12/24–26 两晚，在 Chase Travel 预付且确认页面显示可用 $250 指定品牌额度，预计抵后自付约 $30。" },
-        { title: "StubHub $150", big: "买演出票", text: "必须先在 Chase Benefits / Offers 点击激活 Activate！12/31 前在 StubHub 或 viagogo 直购 12/23 维加斯演出票才算下半年额度。" },
+        { title: "The Edit $250 × 2", big: "用 1 笔", text: "给维加斯 Mandalay Bay 12/23–25（Chase Travel 筛 The Edit 选 Pay now 预付；只剩不可退价，公开价两晚含税+度假村费约 $195），送 $100 餐饮额度（不含小费/停车/度假村费）；Chase 页面没列早餐，入住时问。第 2 笔本趟用不上。" },
+        { title: "2026 IHG 酒店 $250", big: "给锡安", text: "Holiday Inn La Verkin - Zion Park 12/25–27 两晚，在 Chase Travel 预付且确认页面显示可用 $250 指定品牌额度；Chase 价格还没查，估抵后自付约 $90。" },
+        { title: "StubHub $150", big: "买演出票", text: "必须先在 Chase Benefits / Offers 点击激活 Activate！12/31 前在 StubHub 或 viagogo 直购 12/23 或 12/24 维加斯演出票才算下半年额度。" },
         { title: "餐饮 $150", big: "先查账单", text: "仅限 OpenTable Exclusive Tables（维加斯有 Lotus of Siam、Sparrow+Wolf 等 6 家）。12/12 在 Ocean 48 若已刷掉 CSR 则下半年额度已用尽。" }
       ],
       urgentItems: [
-        { id: "bk-vegas", order: "1", title: "Mandalay Bay 12/22–24", sub: "Chase Travel · The Edit 预付 · 估 $184 → 自付 ~$0", note: "Google 无免费取消价；如有酒店高卡先 Match MGM Pearl 免 $40 停车", map: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", phone: "(702) 632-7777" },
-        { id: "bk-zion", order: "2", title: "Holiday Inn La Verkin 12/24–26", sub: "Chase Travel · IHG $250 预付 · 估 $280 → 自付 ~$30", note: "酒店配 4 个 Tesla 慢充位；订前确认页面标明触发 $250 额度", map: "186 E 500 N, La Verkin, UT 84745", phone: "(435) 359-4881" },
-        { id: "bk-page", order: "3", title: "佩吉住宿 12/26（1 晚）", sub: "Best Western $148（含早）或 Lake Powell Resort $150", note: "Best Western 官网 $178 可免费取消到 12/23；Courtyard 约 $162（超充就在楼下）", map: "716 Rimview Dr, Page, AZ 86040", phone: "(928) 645-8868" },
-        { id: "bk-gc", order: "4", title: "大峡谷 Yavapai Lodge 12/27–28", sub: "12/21 复查：Super.com 低价已没；官网两晚含税 $720（到达前 48 小时可免费取消）", note: "园内离 Mather Point 仅 5 分钟，无餐饮主餐厅（留咖啡和酒吧）；嫌贵可改住园外：Williams 两晚含税约 $295，或 Tusayan 一晚 + Flagstaff 一晚约 $390", map: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", phone: "(928) 638-4001" },
-        { id: "bk-sedona", order: "5", title: "塞多纳 Oak Creek Terrace 12/29", sub: "Booking.com 含税约 $176（免费取消到 12/25）", note: "在 89A 溪谷边，若遇降雪注意从南面经 AZ-179 慢速上行", map: "4548 N State Route 89A, Sedona, AZ 86336", phone: "(928) 282-3562" },
-        { id: "bk-antelope", order: "6", title: "下羚羊谷 / Canyon X 导览 12/26", sub: "优先 Ken's / Dixie's 11:30–13:30 场次", note: "冬季圣诞周极易售罄；严守 Clear Bag 全透明袋规定", map: "Indian Route 222, Page, AZ 86040", phone: "(928) 645-6997" },
-        { id: "bk-dining", order: "7", title: "三顿关键圣诞正餐锁位", sub: "12/25 Zion Lodge · 12/28 El Tovar · 12/29 Elote/Mariposa", note: "圣诞当天锡安一带餐厅都没公布营业时间，Red Rock Grill 先打电话；Elote Cafe 仅限订位", map: "1 El Tovar Rd, Grand Canyon Village, AZ 86023", phone: "(833) 778-9290" },
-        { id: "bk-show", order: "8", title: "维加斯演出票（12/23 晚）", sub: "先激活 Chase Offer 再上 StubHub 买", note: "12/31 前入账触发下半年 $150 返现；顺手备好 $80 国家公园居民年卡预算", map: "Las Vegas Strip, NV", phone: "" }
+        { id: "bk-vegas", order: "1", title: "Mandalay Bay 12/23–25", sub: "Chase Travel · The Edit 预付 · 公开价两晚含税+度假村费约 $195 → The Edit 应可抵", note: "已无可退款价（订了不能取消）；如有酒店高卡先 Match MGM Pearl 免 $40 停车", map: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", phone: "(702) 632-7777" },
+        { id: "bk-zion", order: "2", title: "Holiday Inn La Verkin 12/25–27", sub: "Chase Travel · IHG $250 预付 · Chase 价格未查 · 估自付 ~$90", note: "酒店配 4 个 Tesla 慢充位；订前确认页面标明触发 $250 额度", map: "186 E 500 N, La Verkin, UT 84745", phone: "(435) 359-4881" },
+        { id: "bk-page", order: "3", title: "佩吉 Best Western View of Lake Powell 12/27", sub: "不可退价 $135，或官网 $185 可免费取消到 12/24", note: "Lake Powell Resort 12/27 已无房；Courtyard 超充就在旁边", map: "716 Rimview Dr, Page, AZ 86040", phone: "(928) 645-8868" },
+        { id: "bk-gc", order: "4", title: "大峡谷 12/28（1 晚，待定）", sub: "Williams Americas Best Value Inn 含税约 $131（12/27 前可退）或园内 Yavapai 官网含税 $326（12/26 前可退）", note: "Yavapai 离 Mather Point 5 分钟，日出不用早起；住 Williams 需约 06:30 出发赶 07:38 日出，12/28 晚从东门过去多开约 60 mi", map: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", phone: "(928) 638-4001" },
+        { id: "bk-sedona", order: "5", title: "塞多纳 12/29（1 晚）", sub: "Oak Creek Terrace 约 $166 或 Villas at Poco Diablo 约 $89", note: "Oak Creek Terrace 在 89A 溪谷边，若遇降雪从南面经 AZ-179 慢速上行；Poco Diablo 在 AZ-179 旁更便宜", map: "4548 N State Route 89A, Sedona, AZ 86336", phone: "(928) 282-3562" },
+        { id: "bk-antelope", order: "6", title: "下羚羊谷 / Canyon X 导览 12/27", sub: "优先 Ken's / Dixie's 11:30–13:30 场次", note: "冬季圣诞周极易售罄；严守 Clear Bag 全透明袋规定", map: "Indian Route 222, Page, AZ 86040", phone: "(928) 645-6997" },
+        { id: "bk-dining", order: "7", title: "关键正餐锁位", sub: "12/25 Zion Lodge · 12/29 El Tovar 午餐 · 12/29 Elote Cafe", note: "圣诞当天锡安一带餐厅都没公布营业时间，Red Rock Grill 先打电话；Elote Cafe 仅限订位", map: "1 El Tovar Rd, Grand Canyon Village, AZ 86023", phone: "(833) 778-9290" },
+        { id: "bk-show", order: "8", title: "维加斯演出票（12/23 或 12/24 晚）", sub: "先激活 Chase Offer 再上 StubHub 买", note: "12/31 前入账触发下半年 $150 返现；顺手备好 $80 国家公园居民年卡预算", map: "Las Vegas Strip, NV", phone: "" }
       ],
       evLegs: [
-        { day: "12/22 D1", leg: "尔湾 → 维加斯 · 270 mi", station: "Barstow / Baker 大站", tip: "90% 出发，停 1 次；圣诞高峰先在 App 看空位", map: "Tesla Supercharger, Baker, CA" },
-        { day: "12/23 D2", leg: "维加斯市内 · 短途", station: "Mandalay 代客慢充 / 市区 V3", tip: "睡前去市区超充补到 90%，次日直接上路", map: "Tesla Supercharger, Las Vegas, NV" },
-        { day: "12/24 D3", leg: "维加斯 → 锡安 · 160 mi", station: "St. George (250kW) + 酒店慢充", tip: "Convention Center Dr 最快，顺路去 Hurricane Walmart", map: "1835 S Convention Center Dr, St George, UT 84790" },
-        { day: "12/25 D4", leg: "锡安主峡谷 · 短途", station: "Holiday Inn La Verkin（4 慢充）", tip: "周边无超充，今晚务必插着补满到 95%+", map: "186 E 500 N, La Verkin, UT 84745" },
-        { day: "12/26 D5", leg: "锡安 → 佩吉 · 120 mi", station: "Page (150kW)；Kanab 待确认", tip: "Kanab 站 Tesla 官网还查不到，以佩吉当晚充到 90%+ 为准", map: "352 S 250 E, Kanab, UT 84741" },
-        { day: "12/27 D6", leg: "佩吉 → 纪念碑谷 → 大峡谷 · 280 mi", station: "Kayenta (250kW) + Tusayan (12桩)", tip: "Kayenta 充到 85% 即可（省 15–20 min 保东门日落）", map: "Tesla Supercharger, Kayenta, AZ" },
-        { day: "12/28 D7", leg: "大峡谷南缘 · 短途", station: "Tusayan (12桩) 或 Williams (12桩)", tip: "晚上补足，明早出发别低于 60%", map: "Tesla Supercharger, Tusayan, AZ" },
-        { day: "12/29 D8", leg: "大峡谷 → 塞多纳 · 115 mi", station: "Flagstaff (150kW) → 塞多纳 (72kW)", tip: "Flagstaff 先充够！塞多纳 14 桩但仅 72kW 较慢", map: "Tesla Supercharger, Flagstaff, AZ" },
-        { day: "12/30 D9", leg: "塞多纳 → 尔湾 · 390 mi", station: "北凤凰城 + Quartzsite (250kW)", tip: "Main Event Ln 新站最快，也可在 Indio 二次快充", map: "350 Main Event Ln, Quartzsite, AZ 85346" }
+        { day: "12/23 D1", leg: "尔湾 → 维加斯 · 270 mi", station: "Barstow / Baker 大站", tip: "90% 出发，停 1 次；圣诞高峰先在 App 看空位", map: "Tesla Supercharger, Baker, CA" },
+        { day: "12/24 D2", leg: "维加斯市内 · 短途", station: "Mandalay 代客慢充 / 市区 V3", tip: "睡前去市区超充补到 90%，圣诞早上直接上路", map: "Tesla Supercharger, Las Vegas, NV" },
+        { day: "12/25 D3", leg: "维加斯 → 锡安 · 160 mi", station: "St. George (250kW) + 酒店慢充", tip: "1835 S Convention Center Dr 最快；圣诞 Walmart 不开，不用绕路", map: "1835 S Convention Center Dr, St George, UT 84790" },
+        { day: "12/26 D4", leg: "锡安班车日 · 短途", station: "Holiday Inn La Verkin（4 慢充）", tip: "周边无超充，今晚务必插着补满到 95%+", map: "186 E 500 N, La Verkin, UT 84745" },
+        { day: "12/27 D5", leg: "锡安 → 佩吉 · 120 mi", station: "Page Courtyard (150kW)；Kanab 待确认", tip: "Kanab 站 Tesla 官网还查不到，以佩吉当晚充到 90%+ 为准", map: "600 Clubhouse Dr, Page, AZ 86040" },
+        { day: "12/28 D6", leg: "佩吉 → 纪念碑谷 → 大峡谷 · 280 mi", station: "Kayenta (250kW) + Tusayan / Williams", tip: "住园内 Kayenta 充到 85% 即可；住 Williams 充到 90% 或在 Tusayan 补电", map: "Tesla Supercharger, Kayenta, AZ" },
+        { day: "12/29 D7", leg: "大峡谷 → 塞多纳 · 115 mi", station: "Flagstaff (150kW) → 塞多纳 (72kW)", tip: "Flagstaff 先充到 85%+！塞多纳 14 桩但仅 72kW 较慢", map: "Tesla Supercharger, Flagstaff, AZ" },
+        { day: "12/30 D8", leg: "塞多纳 → 尔湾 · 390 mi", station: "北凤凰城 + Quartzsite (250kW)", tip: "Main Event Ln 新站最快，也可在 Indio 二次快充", map: "350 Main Event Ln, Quartzsite, AZ 85346" }
       ],
       evChecklists: [
         { title: "出发前跟王总确认（6 项）", items: [
@@ -1451,16 +1467,16 @@
         ]}
       ],
       ledgerInit: [
-        { id: "lg-vegas", module: "维加斯 Mandalay Bay (2晚)", date: "12/22–24", gross: 184, credit: 184, status: "pending", note: "The Edit 第 1 笔 $250 抵完余量作废；另送 $100 餐饮" },
-        { id: "lg-zion", module: "锡安 Holiday Inn La Verkin (2晚)", date: "12/24–26", gross: 280, credit: 250, status: "pending", note: "IHG 指定品牌 $250 额度，预估自付约 $30" },
-        { id: "lg-page", module: "佩吉住宿 (1晚)", date: "12/26", gross: 148, credit: 0, status: "pending", note: "Best Western $148 含早 / Lake Powell $150" },
-        { id: "lg-gc", module: "大峡谷 Yavapai Lodge (2晚)", date: "12/27–28", gross: 720, credit: 0, status: "pending", note: "官网两晚含税 $720（到达前 48 小时可免费取消）；园外 Williams 约 $295，待定" },
-        { id: "lg-sedona", module: "塞多纳 Oak Creek Terrace (1晚)", date: "12/29", gross: 176, credit: 0, status: "pending", note: "Booking.com 免费取消至 12/25" },
-        { id: "lg-park", module: "国家公园年卡 + 马蹄湾停车", date: "12/24–26", gross: 90, credit: 0, status: "pending", note: "居民年卡 $80（免锡安+大峡谷+塞多纳）+ 马蹄湾 $10" },
-        { id: "lg-show", module: "维加斯演出票 (StubHub)", date: "12/23", gross: 150, credit: 150, status: "pending", note: "先在 Chase Offers 激活再下单，上限 $150" },
-        { id: "lg-antelope", module: "下羚羊谷 / Canyon X 导览", date: "12/26", gross: 180, credit: 0, status: "pending", note: "按实际人数填写含纳瓦霍税费总价" },
-        { id: "lg-mv", module: "纪念碑谷门票 + 导览团", date: "12/27", gross: 220, credit: 0, status: "pending", note: "纳瓦霍门票 $10/人 + $15/车 + 导览团，年卡不免" },
-        { id: "lg-parking", module: "Mandalay 自助停车 (2晚)", date: "12/22–24", gross: 40, credit: 0, status: "pending", note: "MGM Pearl 会员可免为 $0" },
+        { id: "lg-vegas", module: "维加斯 Mandalay Bay (2晚)", date: "12/23–25", gross: 195, credit: 195, status: "pending", note: "公开价两晚含税+度假村费约 $195，The Edit 第 1 笔 $250 应可抵；另送 $100 餐饮" },
+        { id: "lg-zion", module: "锡安 Holiday Inn La Verkin (2晚)", date: "12/25–27", gross: 340, credit: 250, status: "pending", note: "IHG 指定品牌 $250 额度；Chase 价格未查，估自付约 $90" },
+        { id: "lg-page", module: "佩吉 Best Western View of Lake Powell (1晚)", date: "12/27", gross: 153, credit: 0, status: "pending", note: "不可退价 $135（含税约 $153）；官网 $185 可免费取消到 12/24" },
+        { id: "lg-gc", module: "大峡谷 (1晚)", date: "12/28", gross: 131, credit: 0, status: "pending", note: "Williams $131 / Yavapai $326 待定" },
+        { id: "lg-sedona", module: "塞多纳 (1晚)", date: "12/29", gross: 188, credit: 0, status: "pending", note: "按 Oak Creek Terrace（$166）含税估；改 Villas at Poco Diablo（$89）更省" },
+        { id: "lg-park", module: "国家公园年卡 + 马蹄湾停车", date: "12/25–27", gross: 90, credit: 0, status: "pending", note: "居民年卡 $80（免锡安+大峡谷+塞多纳）+ 马蹄湾 $10" },
+        { id: "lg-show", module: "维加斯演出票 (StubHub)", date: "12/23–24", gross: 150, credit: 150, status: "pending", note: "先在 Chase Offers 激活再下单，上限 $150" },
+        { id: "lg-antelope", module: "下羚羊谷 / Canyon X 导览", date: "12/27", gross: 180, credit: 0, status: "pending", note: "按实际人数填写含纳瓦霍税费总价" },
+        { id: "lg-mv", module: "纪念碑谷门票 + 导览团", date: "12/28", gross: 220, credit: 0, status: "pending", note: "纳瓦霍门票 $10/人 + $15/车 + 导览团，年卡不免" },
+        { id: "lg-parking", module: "Mandalay 自助停车 (2晚)", date: "12/23–25", gross: 40, credit: 0, status: "pending", note: "MGM Pearl 会员可免为 $0" },
         { id: "lg-ev", module: "Model Y 全程超充 (~450 kWh)", date: "全程", gross: 200, credit: 0, status: "pending", note: "冬季按 $0.42–0.50/kWh 估算，结算给王总" }
       ],
       droneMatrix: [
@@ -1472,8 +1488,8 @@
         { stop: "塞多纳（关键红线）", ok: true, badge: "仅非荒野森林可飞", text: "Bell Rock 与 Courthouse Butte 属 Munds Mountain Wilderness 严禁起降/飞越！Airport Mesa 及市区公园也禁飞。仅可去 Dry Creek Rd 西侧非荒野国家森林空旷处，避让观光直升机。" }
       ],
       winterRules: [
-        { title: "时区统一规则（冬令时）", text: "加州与内华达州为 PST (UTC-8)。12 月冬季犹他州、亚利桑那州及纳瓦霍部落全部统一为 MST (UTC-7)，比加州快 1 小时。即 12/24 进犹他拨快 1 小时，12/30 回加州拨慢 1 小时，中间 6 天完全无需再换算！" },
-        { title: "圣诞假期特殊开放表", text: "锡安：12/24–25 可自驾进主峡谷，12/26–1/2 恢复强制班车。羚羊谷 & 纪念碑谷：12/25 与 1/1 闭园，其余日正常开放（纪念碑谷冬季 14:30 停入谷）。塞多纳接驳车：12/17–1/3 每天 07:00–17:30（仅 12/25 停运）。" },
+        { title: "时区统一规则（冬令时）", text: "加州与内华达州为 PST (UTC-8)。12 月冬季犹他州、亚利桑那州及纳瓦霍部落全部统一为 MST (UTC-7)，比加州快 1 小时。即 12/25 进犹他拨快 1 小时，12/30 回加州拨慢 1 小时，中间几天完全无需再换算！" },
+        { title: "圣诞假期特殊开放表", text: "锡安：12/25 圣诞当天无班车，私家车可开 Zion Canyon Scenic Drive（车位满时 NPS 会临时封路）；12/26 起强制班车，首班 8:00、出峡谷末班 17:45。羚羊谷 & 纪念碑谷：12/25 与 1/1 闭园，其余日正常开放（纪念碑谷冬季 14:30 停入谷）。塞多纳接驳车：节日期间每天约 07:00–17:30，12/30 出门前查当天是否运营。" },
         { title: "12/29 降雪与高原黑冰应对", text: "大峡谷南缘与 Flagstaff 海拔达 7,000 ft，12/29–30 预报有小到中雪。大峡谷冬季撒煤渣不撒盐，跟车拉大距离防崩玻璃；出发前查 az511.gov 与 udottraffic.utah.gov，89A 结冰立即切 I-17 → AZ-179。" },
         { title: "2026 国家公园年卡政策", text: "America the Beautiful 年卡分美国居民 $80（美国驾照/绿卡/护照）与非居民 $250。只要同车有 1 名居民购入 $80 年卡，即可免锡安($35)+大峡谷($35)+塞多纳停车($5)+鲍威尔湖($30)。马蹄湾($10)与纪念碑谷（$10/人 + $15/车）不适用。" }
       ],
@@ -1497,7 +1513,7 @@
           { id: "g12", text: "相机备用电池（低温耗电极快）+ 车载多口快充线" }
         ]},
         { title: "车载应急与圣诞备粮", items: [
-          { id: "g13", text: "2 箱饮用水 + 能量棒（12/24 Walmart 补足两天量）" },
+          { id: "g13", text: "2 箱饮用水 + 能量棒 + 圣诞两天口粮（12/24 在维加斯买齐，Hurricane Walmart 圣诞不开）" },
           { id: "g14", text: "急救包、暖宝宝、湿巾、垃圾袋" },
           { id: "g15", text: "提前在手机装好 AZ511 / UDOT / Tesla / PlugShare App" }
         ]}
@@ -1506,16 +1522,16 @@
         { name: "美国紧急救援 (Police / EMS / Fire)", note: "危及生命第一时间拨打", display: "911", tel: "911" },
         { name: "Tesla 美国道路救援 (24/7)", note: "爆胎/无法充电/故障（借车提前通知王总）", display: "1-877-798-3752", tel: "+18777983752" },
         { name: "AZ 511 / UT 511 实时路况", note: "冰雪封路查询（或直接开网页）", display: "511", tel: "511" },
-        { name: "Mandalay Bay 维加斯", note: "3950 S Las Vegas Blvd · 12/22–24", display: "(702) 632-7777", tel: "+17026327777" },
-        { name: "Holiday Inn La Verkin - Zion", note: "186 E 500 N · 12/24–26 · 确认慢充位", display: "(435) 359-4881", tel: "+14353594881" },
+        { name: "Mandalay Bay 维加斯", note: "3950 S Las Vegas Blvd · 12/23–25", display: "(702) 632-7777", tel: "+17026327777" },
+        { name: "Holiday Inn La Verkin - Zion", note: "186 E 500 N · 12/25–27 · 确认慢充位", display: "(435) 359-4881", tel: "+14353594881" },
         { name: "Zion Lodge / Red Rock Grill", note: "12/25 问营业时间并订位", display: "(833) 778-9290", tel: "+18337789290" },
-        { name: "Best Western View of Lake Powell", note: "716 Rimview Dr, Page · 12/26", display: "(928) 645-8868", tel: "+19286458868" },
-        { name: "Ken's Tours 下羚羊谷", note: "Indian Route 222, Page · 12/26", display: "(928) 645-6997", tel: "+19286456997" },
+        { name: "Best Western View of Lake Powell", note: "716 Rimview Dr, Page · 12/27", display: "(928) 645-8868", tel: "+19286458868" },
+        { name: "Ken's Tours 下羚羊谷", note: "Indian Route 222, Page · 12/27", display: "(928) 645-6997", tel: "+19286456997" },
         { name: "Dixie's Lower Antelope Canyon", note: "下羚羊谷备选运营商", display: "(928) 640-1761", tel: "+19286401761" },
-        { name: "Monument Valley 游客中心", note: "12/27 冬季 08:00–17:00 路况确认", display: "(435) 727-5870", tel: "+14357275870" },
-        { name: "Yavapai Lodge 大峡谷园内", note: "11 Yavapai Lodge Rd · 12/27–28", display: "(928) 638-4001", tel: "+19286384001" },
-        { name: "El Tovar Dining Room 订位", note: "1 El Tovar Rd · 12/28 晚餐", display: "(928) 638-2631", tel: "+19286382631" },
-        { name: "Sedona Shuttle 接驳车", note: "12/29 North SR 179 Park & Ride", display: "(928) 203-5152", tel: "+19282035152" },
+        { name: "Monument Valley 游客中心", note: "12/28 冬季 08:00–17:00 路况确认", display: "(435) 727-5870", tel: "+14357275870" },
+        { name: "Yavapai Lodge 大峡谷园内", note: "11 Yavapai Lodge Rd · 12/28（若住园内）", display: "(928) 638-4001", tel: "+19286384001" },
+        { name: "El Tovar Dining Room 订位", note: "1 El Tovar Rd · 12/29 午餐 11:00–14:30", display: "(928) 638-2631", tel: "+19286382631" },
+        { name: "Sedona Shuttle 接驳车", note: "12/30 上午 North SR 179 Park & Ride（若运营）", display: "(928) 203-5152", tel: "+19282035152" },
         { name: "Oak Creek Terrace Resort 塞多纳", note: "4548 N SR 89A · 12/29", display: "(928) 282-3562", tel: "+19282823562" },
         { name: "Elote Cafe / Mariposa 塞多纳", note: "12/29 晚餐（先打 Elote）", display: "(928) 203-0105", tel: "+19282030105" },
         { name: "Mariposa Sedona", note: "700 W AZ-89A · 风景拉美烤肉", display: "(928) 862-4444", tel: "+19288624444" }
@@ -1623,7 +1639,7 @@
       document.getElementById("clockPST").textContent = fmt("America/Los_Angeles");
       document.getElementById("clockMST").textContent = fmt("America/Phoenix");
 
-      const departMs = Date.parse("2026-12-22T09:00:00-08:00");
+      const departMs = Date.parse("2026-12-23T09:00:00-08:00");
       const endMs = Date.parse("2026-12-30T21:00:00-08:00");
       const diff = departMs - now.getTime();
       const pill = document.getElementById("tripCountdownPill");
@@ -1631,7 +1647,7 @@
         const d = Math.floor(diff / 86400000);
         const h = Math.floor((diff % 86400000) / 3600000);
         const m = Math.floor((diff % 3600000) / 60000);
-        pill.textContent = d > 0 ? `距 12/22 出发剩 ${d} 天 ${h} 小时` : `明天出发 · 倒计时 ${h} 时 ${m} 分`;
+        pill.textContent = d > 0 ? `距 12/23 出发剩 ${d} 天 ${h} 小时` : `明天出发 · 倒计时 ${h} 时 ${m} 分`;
       } else if (now.getTime() <= endMs) {
         const todayAZ = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Phoenix" }).format(now);
         const idx = TRIP_DATA.days.findIndex(x => x.dateStr === todayAZ);
@@ -1683,7 +1699,7 @@
       if (btn) btn.style.opacity = "0.55";
       try {
         const reqs = WX_CITIES.map(c => {
-          const u = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunrise,sunset&timezone=${encodeURIComponent(c.tz)}&start_date=2026-12-22&end_date=2026-12-30`;
+          const u = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunrise,sunset&timezone=${encodeURIComponent(c.tz)}&start_date=2026-12-23&end_date=2026-12-30`;
           return fetch(u).then(r => r.json());
         });
         const res = await Promise.allSettled(reqs);
@@ -1707,7 +1723,7 @@
           }
         });
         if (okCount > 0) {
-          document.getElementById("wxStatusHint").textContent = `已同步 ${okCount}/6 站 Open-Meteo 最新预报（点击展开 9 日逐站窗口）`;
+          document.getElementById("wxStatusHint").textContent = `已同步 ${okCount}/6 站 Open-Meteo 最新预报（点击展开 8 日逐站窗口）`;
           if (forceToast) showToast(`已刷新 ${okCount}/6 站最新天气预报`);
         }
       } catch (e) {
@@ -1721,8 +1737,8 @@
     }
 
     function getBestDateForCity(cityIdx) {
-      const map = { 0: "2026-12-22", 1: "2026-12-25", 2: "2026-12-26", 3: "2026-12-27", 4: "2026-12-29", 5: "2026-12-29" };
-      return map[cityIdx] || "2026-12-22";
+      const map = { 0: "2026-12-23", 1: "2026-12-26", 2: "2026-12-27", 3: "2026-12-28", 4: "2026-12-29", 5: "2026-12-29" };
+      return map[cityIdx] || "2026-12-23";
     }
 
     function renderWeatherPane() {
@@ -1776,7 +1792,7 @@
     }
 
     /* ============================================================================
-       SECTION 01: 9-DAY TABS & TIMELINE
+       SECTION 01: 8-DAY TABS & TIMELINE
     ============================================================================ */
     function renderDayTabs() {
       const el = document.getElementById("dayTabsContainer");
@@ -2375,7 +2391,7 @@
       document.getElementById("toggleWxDrawerBtn").addEventListener("click", () => {
         const dock = document.getElementById("telemetryDock");
         dock.classList.toggle("is-expanded");
-        document.getElementById("wxDrawerLabel").textContent = dock.classList.contains("is-expanded") ? "收起 9 日天气矩阵" : "展开 9 日天气 / 降雪 / 日落矩阵";
+        document.getElementById("wxDrawerLabel").textContent = dock.classList.contains("is-expanded") ? "收起 8 日天气矩阵" : "展开 8 日天气 / 降雪 / 日落矩阵";
       });
       document.querySelectorAll("[data-wx-city]").forEach(b => b.addEventListener("click", () => { activeWxCity = Number(b.getAttribute("data-wx-city")); renderWeatherPane(); }));
       document.querySelectorAll("#bookingFilterPills [data-filter]").forEach(b => b.addEventListener("click", () => { bookingFilter = b.getAttribute("data-filter"); renderLedger(); }));
