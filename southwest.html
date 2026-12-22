@@ -1,0 +1,2407 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#140D0B" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231C120E'/%3E%3Cpath d='M5 23l5-10h5l2 5 3-7h4l3 12z' fill='%23C2410C'/%3E%3Cpath d='M4 25c6-3 18-3 24 0' stroke='%230E7490' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <title>2026 圣诞美西大环线自驾执行手册 | 12.22 – 12.30</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Colorado Plateau Light Theme */
+      --bg-page: #F7F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #ECEAE4;
+      --bg-inset: #F3F1EC;
+      --border-hairline: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
+      --text-main: #0F172A;
+      --text-body: #334155;
+      --text-muted: #64748B;
+      --shadow-card: 0 12px 34px -12px rgba(15, 23, 42, 0.08), 0 2px 8px -2px rgba(15, 23, 42, 0.04);
+
+      --accent-canyon: #C2410C;
+      --accent-canyon-bg: rgba(194, 65, 12, 0.09);
+      --accent-canyon-bd: rgba(194, 65, 12, 0.25);
+
+      --accent-river: #0E7490;
+      --accent-river-bg: rgba(14, 116, 144, 0.09);
+      --accent-river-bd: rgba(14, 116, 144, 0.24);
+
+      --accent-pine: #0D6E5B;
+      --accent-pine-bg: rgba(13, 110, 91, 0.09);
+      --accent-pine-bd: rgba(13, 110, 91, 0.24);
+
+      --accent-amber: #B45309;
+      --accent-amber-bg: rgba(180, 83, 9, 0.10);
+      --accent-amber-bd: rgba(180, 83, 9, 0.28);
+
+      --accent-rose: #BE123C;
+      --accent-rose-bg: rgba(190, 18, 60, 0.09);
+      --accent-rose-bd: rgba(190, 18, 60, 0.26);
+
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+      --font-sans: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg-page: #090D14;
+      --bg-surface: #111827;
+      --bg-subtle: #1A2436;
+      --bg-inset: #0D131F;
+      --border-hairline: rgba(186, 230, 253, 0.11);
+      --border-strong: rgba(186, 230, 253, 0.20);
+      --text-main: #F8FAFC;
+      --text-body: #CBD5E1;
+      --text-muted: #7C92AD;
+      --shadow-card: 0 18px 40px -12px rgba(0, 0, 0, 0.45);
+
+      --accent-canyon: #FB923C;
+      --accent-canyon-bg: rgba(251, 146, 60, 0.14);
+      --accent-canyon-bd: rgba(251, 146, 60, 0.32);
+
+      --accent-river: #38BDF8;
+      --accent-river-bg: rgba(56, 189, 248, 0.12);
+      --accent-river-bd: rgba(56, 189, 248, 0.28);
+
+      --accent-pine: #2DE2B3;
+      --accent-pine-bg: rgba(45, 226, 179, 0.12);
+      --accent-pine-bd: rgba(45, 226, 179, 0.30);
+
+      --accent-amber: #FBBF24;
+      --accent-amber-bg: rgba(251, 191, 36, 0.13);
+      --accent-amber-bd: rgba(251, 191, 36, 0.32);
+
+      --accent-rose: #FB7185;
+      --accent-rose-bg: rgba(251, 113, 133, 0.14);
+      --accent-rose-bd: rgba(251, 113, 133, 0.32);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: clip;
+      transition: background-color 260ms var(--ease-out), color 260ms var(--ease-out);
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; touch-action: manipulation; }
+    img { display: block; max-width: 100%; }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .btn-press { transition: transform 140ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), opacity 180ms var(--ease-out); }
+    .btn-press:active { transform: scale(0.97); }
+    .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 28px; }
+    header[id], section[id] { scroll-margin-top: 84px; }
+
+    /* Floating Single-Line Pill Nav */
+    .top-nav-wrap {
+      position: fixed; top: 14px; left: 0; right: 0; z-index: 40; padding: 0 20px;
+      display: flex; justify-content: center; pointer-events: none;
+    }
+    .top-nav {
+      pointer-events: auto; width: 100%; max-width: 1264px; height: 54px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 6px 10px 6px 18px; border-radius: 999px;
+      background: rgba(20, 14, 12, 0.78);
+      backdrop-filter: blur(20px) saturate(165%);
+      -webkit-backdrop-filter: blur(20px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #F8FAFC;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+    }
+    .nav-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 13px; letter-spacing: 0.05em; white-space: nowrap; }
+    .nav-brand-dot { width: 8px; height: 8px; border-radius: 999px; background: #FB923C; }
+    .nav-links { display: flex; align-items: center; gap: 3px; overflow-x: auto; scrollbar-width: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-link {
+      padding: 6px 11px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      color: rgba(248, 250, 252, 0.80); white-space: nowrap; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .nav-link:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.11); }
+    .nav-count {
+      padding: 1px 6px; border-radius: 999px; font-size: 11px; font-weight: 700;
+      background: rgba(251, 146, 60, 0.26); color: #FED7AA;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .nav-pill-btn {
+      display: inline-flex; align-items: center; gap: 5px; padding: 6px 12px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 600; background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.15); color: #F8FAFC; white-space: nowrap;
+    }
+    .nav-pill-btn:hover { background: rgba(255, 255, 255, 0.19); }
+    .nav-pill-btn--river { background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.42); color: #BAE6FD; }
+    .nav-pill-btn--river:hover { background: rgba(56, 189, 248, 0.28); }
+
+    /* Hero */
+    .hero {
+      position: relative; min-height: 100dvh; display: flex; flex-direction: column; justify-content: flex-end;
+      padding-top: 86px; padding-bottom: 30px; color: #F8FAFC; overflow: hidden; background: #140D0B;
+    }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 44%; }
+    .hero-scrim {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(16, 10, 8, 0.56) 0%, rgba(16, 10, 8, 0.20) 38%, rgba(16, 10, 8, 0.68) 70%, rgba(12, 8, 6, 0.94) 100%),
+        linear-gradient(90deg, rgba(16, 10, 8, 0.72) 0%, rgba(16, 10, 8, 0.26) 56%, rgba(16, 10, 8, 0.36) 100%);
+    }
+    .hero-inner { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 22px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 28px; align-items: end; }
+    .hero-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .kicker-pill {
+      font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px;
+      background: rgba(251, 146, 60, 0.20); border: 1px solid rgba(251, 146, 60, 0.48); color: #FED7AA;
+    }
+    .hero-h1 {
+      margin: 0; font-size: clamp(2.4rem, 4.9vw, 4.4rem); font-weight: 900; line-height: 1.07;
+      letter-spacing: -0.025em; text-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+    }
+    .hero-lead { margin: 14px 0 0; max-width: 580px; font-size: 15px; color: rgba(248, 250, 252, 0.88); line-height: 1.7; }
+    .hero-aside { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+    .hero-clocks {
+      display: inline-flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 10px 16px; border-radius: 14px;
+      background: rgba(16, 12, 10, 0.72); border: 1px solid rgba(255, 255, 255, 0.16); font-size: 12.5px;
+    }
+    .hero-clocks .lbl { color: rgba(226, 232, 240, 0.72); margin-right: 6px; }
+    .hero-meta-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+    .hero-chip {
+      padding: 5px 11px; border-radius: 999px; font-size: 12px;
+      background: rgba(16, 12, 10, 0.62); border: 1px solid rgba(255, 255, 255, 0.16); color: rgba(248, 250, 252, 0.92);
+    }
+    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+    .hero-btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 8px 8px 18px;
+      border-radius: 999px; font-size: 13.5px; font-weight: 700; white-space: nowrap;
+    }
+    .hero-btn--primary { background: #F8FAFC; color: #0F172A; }
+    .hero-btn--primary:hover { background: #E2E8F0; }
+    .hero-btn--glass { background: rgba(16, 12, 10, 0.68); border: 1px solid rgba(255, 255, 255, 0.24); color: #F8FAFC; }
+    .hero-btn--glass:hover { background: rgba(38, 28, 24, 0.85); }
+    .hero-btn-circle { width: 28px; height: 28px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; }
+    .hero-btn--primary .hero-btn-circle { background: rgba(15, 23, 42, 0.09); }
+    .hero-btn--glass .hero-btn-circle { background: rgba(255, 255, 255, 0.14); }
+
+    /* Docked Telemetry + Route Map Bar */
+    .telemetry-dock {
+      border-radius: 20px; background: rgba(18, 14, 12, 0.82);
+      backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.15); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.42); overflow: hidden;
+    }
+    .telemetry-main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
+    .tele-pane { padding: 16px 20px; }
+    .tele-pane + .tele-pane { border-left: 1px solid rgba(255, 255, 255, 0.11); }
+    .tele-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+    .tele-title { font-size: 12px; font-weight: 700; color: rgba(241, 245, 249, 0.88); display: inline-flex; align-items: center; gap: 7px; }
+    .live-dot { width: 7px; height: 7px; border-radius: 999px; background: #38BDF8; }
+    .tele-actions { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .hud-chip-btn {
+      padding: 4px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15);
+      color: rgba(241, 245, 249, 0.86); display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;
+    }
+    .hud-chip-btn.active { background: rgba(251, 146, 60, 0.25); border-color: rgba(251, 146, 60, 0.55); color: #FED7AA; }
+    .weather-big-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .weather-big-num { font-family: var(--font-mono); font-size: 32px; font-weight: 700; line-height: 1; }
+    .weather-sub { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: rgba(226, 232, 240, 0.86); }
+    .ice-alert-bar {
+      margin-top: 10px; padding: 8px 11px; border-radius: 10px; font-size: 12px;
+      background: rgba(251, 191, 36, 0.15); border: 1px solid rgba(251, 191, 36, 0.36); color: #FDE68A;
+      display: flex; align-items: center; gap: 7px; line-height: 1.45;
+    }
+    .ice-alert-bar.is-ok { background: rgba(56, 189, 248, 0.13); border-color: rgba(56, 189, 248, 0.30); color: #BAE6FD; }
+
+    /* Interactive Mini Map */
+    .mini-map-box { background: rgba(255, 248, 242, 0.94); border-radius: 12px; padding: 4px; color: #0F172A; }
+    .mini-map-box svg { width: 100%; height: auto; display: block; max-height: 185px; }
+    .map-st { fill: #EFE3D6; stroke: #D1B8A3; stroke-width: 1.4; }
+    .map-st.on { fill: #E9CEB7; }
+    .map-sn { font-size: 16px; fill: #9D7963; font-weight: 700; }
+    .map-rt { fill: none; stroke: #C2410C; stroke-width: 4.5; stroke-linejoin: round; stroke-linecap: round; }
+    .map-stop { cursor: pointer; }
+    .map-dot { fill: #FFFFFF; stroke: #C2410C; stroke-width: 3; transition: transform 160ms var(--ease-out); transform-origin: center; }
+    .map-stop:hover .map-dot { fill: #FFEDD5; }
+    .map-num { font-size: 13px; font-weight: 900; fill: #C2410C; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    .map-lb { font-size: 14px; font-weight: 700; fill: #1E293B; paint-order: stroke; stroke: #FFF8F2; stroke-width: 4px; }
+
+    /* Expandable 9-day Weather Drawer */
+    .tele-drawer-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 20px; background: rgba(255, 255, 255, 0.04);
+      border-top: 1px solid rgba(255, 255, 255, 0.10); font-size: 12.5px; flex-wrap: wrap;
+    }
+    .tele-drawer-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 280ms var(--ease-drawer); }
+    .telemetry-dock.is-expanded .tele-drawer-body { grid-template-rows: 1fr; }
+    .tele-drawer-inner { overflow: hidden; }
+    .wx-matrix {
+      padding: 14px 20px 18px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 7px; overflow-x: auto;
+    }
+    .wx-day-card {
+      padding: 9px 8px; border-radius: 10px; background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.10); text-align: left; min-width: 96px; color: #F8FAFC;
+    }
+    .wx-day-card:hover { background: rgba(255, 255, 255, 0.11); }
+    .wx-day-card.is-snow { background: rgba(251, 191, 36, 0.14); border-color: rgba(251, 191, 36, 0.42); }
+    .wx-day-dt { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #FED7AA; }
+    .wx-day-city { font-size: 11.5px; font-weight: 700; margin-top: 2px; }
+    .wx-day-temp { font-family: var(--font-mono); font-size: 11px; color: #E2E8F0; margin-top: 3px; }
+    .wx-day-cond { font-size: 10.5px; color: rgba(203, 213, 225, 0.85); margin-top: 2px; }
+
+    /* Sections */
+    .ed-section { padding: 72px 0; }
+    .ed-section + .ed-section { border-top: 1px solid var(--border-hairline); }
+    .ed-head { margin-bottom: 26px; max-width: 780px; }
+    .ed-title { margin: 0; font-size: clamp(1.75rem, 3vw, 2.45rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1.15; }
+    .ed-desc { margin: 10px 0 0; color: var(--text-body); font-size: 15px; line-height: 1.7; }
+    .card { background: var(--bg-surface); border: 1px solid var(--border-hairline); border-radius: 18px; box-shadow: var(--shadow-card); }
+
+    /* Tags */
+    .tag {
+      display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 700; white-space: nowrap;
+    }
+    .tag-canyon { background: var(--accent-canyon-bg); color: var(--accent-canyon); border: 1px solid var(--accent-canyon-bd); }
+    .tag-river { background: var(--accent-river-bg); color: var(--accent-river); border: 1px solid var(--accent-river-bd); }
+    .tag-pine { background: var(--accent-pine-bg); color: var(--accent-pine); border: 1px solid var(--accent-pine-bd); }
+    .tag-amber { background: var(--accent-amber-bg); color: var(--accent-amber); border: 1px solid var(--accent-amber-bd); }
+    .tag-rose { background: var(--accent-rose-bg); color: var(--accent-rose); border: 1px solid var(--accent-rose-bd); }
+    .tag-glass { background: rgba(16, 12, 10, 0.62); color: #F8FAFC; border: 1px solid rgba(255, 255, 255, 0.24); }
+
+    /* Sticky 9-Day Tabs */
+    .day-tabs-sticky {
+      position: sticky; top: 72px; z-index: 30; margin-bottom: 22px; padding: 7px;
+      border-radius: 18px; background: rgba(247, 246, 242, 0.90);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-strong); box-shadow: var(--shadow-card); overflow-x: auto; scrollbar-width: none;
+    }
+    .day-tabs-sticky::-webkit-scrollbar { display: none; }
+    html[data-theme="dark"] .day-tabs-sticky { background: rgba(9, 13, 20, 0.90); }
+    .day-tabs-grid { display: grid; grid-template-columns: repeat(9, minmax(120px, 1fr)); gap: 6px; }
+    .dtab {
+      display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 12px; text-align: left;
+      background: var(--bg-surface); border: 1px solid var(--border-hairline); min-width: 0;
+    }
+    .dtab:hover { border-color: var(--accent-canyon-bd); }
+    .dtab.active { background: var(--text-main); color: var(--bg-page); border-color: var(--text-main); }
+    html[data-theme="dark"] .dtab.active { background: #1E293B; color: #F8FAFC; border-color: var(--accent-canyon); }
+    .dtab-thumb { width: 34px; height: 34px; border-radius: 8px; object-fit: cover; flex-shrink: 0; }
+    .dtab-text { min-width: 0; flex: 1; }
+    .dtab-top { font-family: var(--font-mono); font-size: 10px; font-weight: 700; opacity: 0.72; }
+    .dtab.active .dtab-top { color: #FB923C; opacity: 1; }
+    .dtab-date { font-size: 11.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .dtab-theme { font-size: 10.5px; opacity: 0.72; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Day Cover */
+    .day-cover-card { overflow: hidden; margin-bottom: 22px; }
+    .day-cover-media { position: relative; height: 270px; overflow: hidden; background: #140D0B; }
+    .day-cover-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 550ms var(--ease-out); }
+    .day-cover-card:hover .day-cover-media img { transform: scale(1.02); }
+    .day-cover-overlay {
+      position: absolute; inset: 0; padding: 22px 26px; display: flex; flex-direction: column; justify-content: space-between;
+      background: linear-gradient(180deg, rgba(16, 10, 8, 0.25) 0%, rgba(16, 10, 8, 0.44) 48%, rgba(16, 10, 8, 0.90) 100%);
+      color: #F8FAFC;
+    }
+    .day-cover-title { margin: 6px 0 4px; font-size: clamp(1.3rem, 2.3vw, 1.9rem); font-weight: 800; line-height: 1.2; }
+    .day-cover-footer { padding: 16px 22px 20px; }
+    .day-forecast-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+      padding: 12px 14px; border-radius: 12px; background: var(--bg-inset);
+      border: 1px solid var(--border-hairline); margin-bottom: 12px;
+    }
+    .df-cell span { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+    .df-cell strong { font-family: var(--font-mono); font-size: 12.5px; color: var(--text-main); }
+    .day-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .pill-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 600; background: var(--bg-inset); border: 1px solid var(--border-strong); color: var(--text-main); white-space: nowrap;
+    }
+    .pill-btn:hover { background: var(--bg-subtle); }
+    .pill-btn--river { background: var(--accent-river-bg); border-color: var(--accent-river-bd); color: var(--accent-river); }
+    .pill-btn--download { margin-left: auto; background: var(--accent-canyon); border-color: var(--accent-canyon); color: #FFFFFF; }
+    html[data-theme="dark"] .pill-btn--download { color: #090D14; }
+    .pill-btn--download:hover { filter: brightness(1.06); }
+
+    /* Segmented Route Quick Nav */
+    .route-stops-wrap { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border-hairline); }
+    .route-stops-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 9px; font-size: 12.5px; }
+    .route-stops-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 9px; }
+    .route-stop-card {
+      border-radius: 12px; padding: 10px 11px; background: var(--bg-inset); border: 1px solid var(--border-hairline);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+    }
+    .route-stop-card--ev { border-color: var(--accent-river-bd); background: var(--accent-river-bg); }
+    .route-stop-card--hl { border-color: var(--accent-canyon-bd); background: var(--accent-canyon-bg); }
+    .route-stop-card--alt { border-style: dashed; border-color: var(--accent-amber-bd); }
+    .route-stop-meta { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; }
+    .route-stop-step { color: var(--accent-canyon); }
+    .route-stop-card--ev .route-stop-step { color: var(--accent-river); }
+    .route-stop-card--alt .route-stop-step { color: var(--accent-amber); }
+    .route-stop-leg { padding: 1px 6px; border-radius: 999px; background: var(--bg-surface); border: 1px solid var(--border-hairline); color: var(--text-muted); }
+    .route-stop-title { font-size: 13px; font-weight: 700; color: var(--text-main); line-height: 1.25; }
+    .route-stop-note { font-size: 11.5px; color: var(--text-muted); line-height: 1.35; }
+    .route-stop-actions { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+
+    /* Day Split: Checklist + Timeline */
+    .day-split { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 24px; align-items: start; }
+    .notebook-card { position: sticky; top: 152px; padding: 18px; }
+    .check-stack { display: flex; flex-direction: column; gap: 8px; }
+    .chk-row {
+      display: flex; align-items: flex-start; gap: 9px; padding: 9px 11px; border-radius: 12px;
+      background: var(--bg-inset); border: 1px solid var(--border-hairline);
+    }
+    .chk-row.is-done { opacity: 0.58; }
+    .chk-box {
+      width: 18px; height: 18px; margin-top: 2px; border-radius: 5px; border: 1.5px solid var(--border-strong);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .chk-row.is-done .chk-box { background: var(--accent-canyon); border-color: var(--accent-canyon); color: #FFFFFF; }
+    html[data-theme="dark"] .chk-row.is-done .chk-box { color: #090D14; }
+    .chk-text { font-size: 13px; color: var(--text-main); line-height: 1.5; cursor: pointer; display: block; }
+    .chk-row.is-done .chk-text { text-decoration: line-through; color: var(--text-muted); }
+
+    .timeline { position: relative; padding-left: 28px; display: flex; flex-direction: column; gap: 16px; }
+    .timeline::before {
+      content: ""; position: absolute; left: 8px; top: 18px; bottom: 18px; width: 2px;
+      background: linear-gradient(180deg, var(--accent-canyon), var(--accent-river), var(--border-hairline)); opacity: 0.45;
+    }
+    .tl-node { position: relative; }
+    .tl-dot {
+      position: absolute; left: -26px; top: 22px; width: 14px; height: 14px; border-radius: 999px;
+      background: var(--bg-surface); border: 3px solid var(--accent-river); box-shadow: 0 0 0 4px var(--bg-page); z-index: 2;
+    }
+    .tl-node--peak .tl-dot { border-color: var(--accent-canyon); }
+    .tl-node--warn .tl-dot { border-color: var(--accent-amber); }
+    .tl-node--red .tl-dot { border-color: var(--accent-rose); }
+    .tl-head { width: 100%; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 16px 20px; text-align: left; }
+    .tl-time {
+      font-family: var(--font-mono); font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 7px;
+      background: var(--accent-canyon-bg); color: var(--accent-canyon); border: 1px solid var(--accent-canyon-bd);
+    }
+    .tl-title { margin: 7px 0 0; font-size: 16.5px; font-weight: 800; line-height: 1.3; }
+    .tl-chevron {
+      width: 28px; height: 28px; border-radius: 999px; background: var(--bg-subtle);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--text-muted);
+      transition: transform 240ms var(--ease-out);
+    }
+    .tl-node.is-open .tl-chevron { transform: rotate(180deg); color: var(--text-main); }
+    .tl-collapse { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 280ms var(--ease-drawer); }
+    .tl-node.is-open .tl-collapse { grid-template-rows: 1fr; }
+    .tl-collapse-inner { overflow: hidden; }
+    .tl-body { padding: 0 20px 20px; border-top: 1px solid var(--border-hairline); }
+    .tl-summary { margin: 13px 0 0; font-size: 14.5px; color: var(--text-body); line-height: 1.7; }
+    .tl-bullets { margin: 9px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; color: var(--text-body); font-size: 13.5px; }
+    .tl-callout {
+      margin-top: 11px; padding: 10px 13px; border-radius: 11px; font-size: 13px;
+      display: flex; align-items: flex-start; gap: 8px; line-height: 1.55;
+    }
+    .tl-callout--warn { background: var(--accent-amber-bg); border: 1px solid var(--accent-amber-bd); color: var(--accent-amber); }
+    .tl-callout--red { background: var(--accent-rose-bg); border: 1px solid var(--accent-rose-bd); color: var(--accent-rose); }
+    .tl-callout--ok { background: var(--accent-pine-bg); border: 1px solid var(--accent-pine-bd); color: var(--accent-pine); }
+
+    /* Dining Mini Box */
+    .eat-box {
+      margin-top: 13px; padding: 12px 14px; border-radius: 12px;
+      background: var(--bg-inset); border: 1px solid var(--border-hairline);
+    }
+    .eat-box strong.eat-head { display: block; font-size: 13px; color: var(--text-main); margin-bottom: 6px; }
+    .eat-list { margin: 0; padding-left: 17px; font-size: 13px; color: var(--text-body); display: flex; flex-direction: column; gap: 4px; }
+
+    /* POI Cards */
+    .poi-grid { margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 12px; }
+    .poi-card { border-radius: 14px; background: var(--bg-inset); border: 1px solid var(--border-hairline); overflow: hidden; display: flex; flex-direction: column; }
+    .poi-photo-btn { position: relative; width: 100%; aspect-ratio: 16/10; overflow: hidden; background: #0F172A; }
+    .poi-photo-btn img { width: 100%; height: 100%; object-fit: cover; transition: transform 480ms var(--ease-out); }
+    .poi-photo-btn:hover img { transform: scale(1.04); }
+    .poi-photo-zoom {
+      position: absolute; right: 9px; bottom: 9px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 600;
+      background: rgba(15, 23, 42, 0.72); color: #F8FAFC; border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .poi-content { padding: 12px 13px; display: flex; flex-direction: column; justify-content: space-between; flex: 1; gap: 9px; }
+    .poi-name { font-size: 14px; font-weight: 700; color: var(--text-main); }
+    .poi-addr { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-muted); margin-top: 2px; word-break: break-word; }
+    .poi-note { font-size: 12.5px; color: var(--text-body); margin-top: 4px; }
+    .poi-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+    .nav-btn {
+      display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 700; background: var(--accent-river); color: #FFFFFF; white-space: nowrap;
+    }
+    html[data-theme="dark"] .nav-btn { color: #090D14; }
+    .nav-btn:hover { filter: brightness(1.08); }
+    .mini-act {
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 600; background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-body); white-space: nowrap;
+    }
+    .mini-act:hover { color: var(--text-main); border-color: var(--text-muted); }
+    .social-xhs { color: #BE123C; border-color: rgba(190, 18, 60, 0.26); }
+    .social-ig { color: #7E22CE; border-color: rgba(126, 34, 206, 0.24); }
+    html[data-theme="dark"] .social-xhs { color: #FDA4AF; }
+    html[data-theme="dark"] .social-ig { color: #D8B4FE; }
+
+    /* Bilingual Phrase Drawer */
+    .phrase-drawer { margin-top: 12px; border-radius: 12px; background: var(--bg-inset); border: 1px dashed var(--border-strong); overflow: hidden; }
+    .phrase-toggle {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 9px 12px; text-align: left; font-size: 12.5px; font-weight: 700; color: var(--accent-river);
+    }
+    .phrase-toggle:hover { background: var(--accent-river-bg); }
+    .phrase-collapse { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 260ms var(--ease-drawer); }
+    .phrase-drawer.is-open .phrase-collapse { grid-template-rows: 1fr; }
+    .phrase-collapse-inner { overflow: hidden; }
+    .phrase-list { padding: 0 11px 11px; border-top: 1px solid var(--border-hairline); display: flex; flex-direction: column; gap: 8px; }
+    .phrase-item { margin-top: 8px; padding: 9px 11px; border-radius: 10px; background: var(--bg-surface); border: 1px solid var(--border-hairline); }
+    .phrase-item + .phrase-item { margin-top: 0; }
+    .phrase-zh { font-size: 12px; color: var(--text-muted); }
+    .phrase-en { margin-top: 4px; font-size: 13px; font-weight: 600; color: var(--text-main); }
+
+    /* Urgent Booking & CSR Grid */
+    .csr-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .csr-card { padding: 18px; }
+    .csr-big { font-size: 26px; font-weight: 900; color: var(--accent-canyon); margin: 4px 0 6px; line-height: 1.1; }
+    .urgent-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .urgent-card { padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+    .field-label { display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px; }
+    .txt-input {
+      width: 100%; padding: 7px 10px; border-radius: 8px; background: var(--bg-inset);
+      border: 1px solid var(--border-strong); color: var(--text-main); font-family: var(--font-mono); font-size: 12.5px; outline: none;
+    }
+    .txt-input:focus { border-color: var(--accent-canyon); }
+    .txt-input::placeholder { color: var(--text-muted); opacity: 0.78; }
+
+    /* EV Supercharger Section */
+    .ev-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .ev-card { padding: 15px; display: flex; flex-direction: column; gap: 7px; }
+    .ev-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .ev-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--accent-river); font-weight: 700; }
+    .ev-tips-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+    /* Ledger Table */
+    .ledger-summary-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .ledger-stat { padding: 15px 16px; border-radius: 16px; background: var(--bg-surface); border: 1px solid var(--border-hairline); box-shadow: var(--shadow-card); }
+    .ledger-stat--hl { background: var(--accent-canyon-bg); border-color: var(--accent-canyon-bd); }
+    .ledger-stat-lbl { font-size: 11.5px; font-weight: 700; color: var(--text-muted); }
+    .ledger-stat-val { font-family: var(--font-mono); font-size: 22px; font-weight: 800; color: var(--text-main); margin: 4px 0; }
+    .ledger-stat--hl .ledger-stat-val { color: var(--accent-canyon); }
+    .ledger-stat-sub { font-size: 11.5px; color: var(--text-body); }
+    .split-toggle { display: inline-flex; gap: 5px; align-items: center; flex-wrap: wrap; }
+    .split-btn { padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--bg-inset); border: 1px solid var(--border-strong); color: var(--text-body); }
+    .split-btn.active { background: var(--text-main); color: var(--bg-page); border-color: var(--text-main); }
+    .bookings-table-wrap { overflow-x: auto; }
+    .bookings-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .bookings-table th { text-align: left; padding: 12px 14px; font-size: 11.5px; color: var(--text-muted); border-bottom: 1px solid var(--border-strong); font-weight: 700; }
+    .bookings-table td { padding: 12px 14px; vertical-align: top; border-bottom: 1px solid var(--border-hairline); color: var(--text-body); }
+    .bookings-table tr:last-child td { border-bottom: 0; }
+    .cost-input-wrap {
+      display: inline-flex; align-items: center; gap: 3px; padding: 4px 8px; border-radius: 8px;
+      background: var(--bg-inset); border: 1px solid var(--border-strong);
+    }
+    .cost-input { width: 76px; border: 0; background: transparent; color: var(--text-main); font-family: var(--font-mono); font-size: 12.5px; font-weight: 700; outline: none; }
+    .bookings-mobile { display: none; flex-direction: column; gap: 11px; padding: 12px; }
+    .status-toggle { padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+
+    /* Survival & Drone Tabs */
+    .guide-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .guide-tab {
+      padding: 8px 16px; border-radius: 999px; font-size: 13.5px; font-weight: 700;
+      background: var(--bg-surface); border: 1px solid var(--border-strong); color: var(--text-body);
+    }
+    .guide-tab.active { background: var(--text-main); color: var(--bg-page); border-color: var(--text-main); }
+    html[data-theme="dark"] .guide-tab.active { background: #1E293B; color: #FB923C; border-color: var(--accent-canyon); }
+    .drone-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .gear-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .progress-track { height: 8px; border-radius: 999px; background: var(--bg-subtle); overflow: hidden; margin-top: 8px; }
+    .progress-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--accent-canyon), var(--accent-river)); transition: width 280ms var(--ease-out); }
+
+    /* Modals & Toast */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60; background: rgba(9, 13, 20, 0.78);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.is-open { display: flex; }
+    .modal-box { width: 100%; max-width: 720px; max-height: 86dvh; overflow-y: auto; padding: 22px; }
+    .phone-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 13px; border-radius: 12px; background: var(--bg-inset); border: 1px solid var(--border-hairline); }
+    .tel-pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px; border-radius: 999px;
+      font-family: var(--font-mono); font-size: 12px; font-weight: 700;
+      background: var(--accent-river-bg); color: var(--accent-river); border: 1px solid var(--accent-river-bd); white-space: nowrap;
+    }
+    .lightbox-box { width: 100%; max-width: 980px; background: #0D131F; color: #F8FAFC; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 20px; overflow: hidden; }
+    .lightbox-box img { width: 100%; max-height: 70dvh; object-fit: contain; background: #06090F; }
+    .lightbox-meta { padding: 15px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translate(-50%, 14px); z-index: 80;
+      padding: 10px 18px; border-radius: 999px; background: #0F172A; color: #F8FAFC; font-size: 13px; font-weight: 600;
+      border: 1px solid rgba(251, 146, 60, 0.45); opacity: 0; pointer-events: none;
+      transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); max-width: calc(100vw - 32px); text-align: center;
+    }
+    .toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+    .footer { border-top: 1px solid var(--border-hairline); padding: 34px 0 56px; font-size: 13px; color: var(--text-muted); }
+
+    @media (max-width: 1120px) {
+      .hero-grid, .telemetry-main, .day-split { grid-template-columns: 1fr; }
+      .hero-aside, .hero-meta-row, .hero-cta-row { align-items: flex-start; justify-content: flex-start; }
+      .tele-pane + .tele-pane { border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.11); }
+      .notebook-card { position: static; }
+      .csr-grid, .ledger-summary-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .urgent-grid, .ev-grid, .drone-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 768px) {
+      .container { padding: 0 16px; }
+      .ed-section { padding: 48px 0; }
+      .top-nav-wrap { top: 10px; padding: 0 10px; }
+      .top-nav { height: 48px; padding: 5px 8px; gap: 5px; }
+      .nav-brand, .hide-xs { display: none; }
+      .nav-link { padding: 5px 7px; font-size: 12px; }
+      .nav-pill-btn { padding: 6px 8px; font-size: 12px; }
+      .hero { padding-top: 74px; }
+      .day-tabs-sticky { top: 64px; }
+      .day-tabs-grid { display: flex; width: max-content; }
+      .dtab { min-width: 148px; }
+      .day-cover-media { height: 210px; }
+      .day-cover-overlay { padding: 16px; }
+      .day-forecast-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pill-btn--download { margin-left: 0; width: 100%; justify-content: center; }
+      .csr-grid, .urgent-grid, .ev-grid, .ev-tips-grid, .drone-grid, .gear-grid, .ledger-summary-bar { grid-template-columns: 1fr; }
+      .bookings-table-wrap { display: none; }
+      .bookings-mobile { display: flex; }
+      .timeline { padding-left: 22px; }
+      .timeline::before { left: 7px; }
+      .tl-dot { left: -21px; width: 12px; height: 12px; }
+      .tl-head { padding: 14px 15px; }
+      .tl-body { padding: 0 15px 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .top-nav, .telemetry-dock, .day-tabs-sticky, .modal-backdrop { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-nav-wrap">
+    <nav class="top-nav" aria-label="主导航">
+      <a href="#hero" class="nav-brand">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        <span>GRAND CIRCLE 2026</span>
+      </a>
+      <div class="nav-links">
+        <a href="#itinerary" class="nav-link">9日<span class="hide-xs">行程</span></a>
+        <a href="#urgent" class="nav-link">待订<span class="hide-xs">&amp;CSR</span> <span class="nav-count" id="navPendingCount">8</span></a>
+        <a href="#ev" class="nav-link">Model Y<span class="hide-xs">超充</span></a>
+        <a href="#bookings" class="nav-link"><span class="hide-xs">费用</span>账本</a>
+        <a href="#survival" class="nav-link">避坑<span class="hide-xs">&amp;航拍</span></a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="nav-pill-btn btn-press" id="themeToggleBtn" title="切换日间 / 夜间模式">
+          <span data-icon="moon"></span><span class="hide-xs" id="themeLabel">夜间</span>
+        </button>
+        <button type="button" class="nav-pill-btn btn-press" id="openPhoneBtn">
+          <span data-icon="phone"></span><span class="hide-xs">电话簿</span>
+        </button>
+        <button type="button" class="nav-pill-btn nav-pill-btn--river btn-press" id="downloadFullBtnTop">
+          <span data-icon="download"></span><span class="hide-xs">离线全行程</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <header id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="assets/southwest/hero-monument-valley.jpg" alt="纪念碑谷红岩日落全景" />
+    </div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span class="kicker-pill" id="tripCountdownPill">计算出发倒计时...</span>
+          </div>
+          <h1 class="hero-h1">美西大环线<br />圣诞自驾执行手册</h1>
+          <p class="hero-lead">
+            2026 圣诞 9 天 8 晚（12.22 – 12.30），尔湾往返约 1,500 英里。已针对冬至短日照、锡安/塞多纳圣诞接驳车、大峡谷东门关塔、12/29 降雪预警及 Kanab 325kW V4 超充完成全线优化。
+          </p>
+          <div class="hero-cta-row" style="justify-content:flex-start; margin-top:16px;">
+            <a href="#itinerary" class="hero-btn hero-btn--primary btn-press">
+              <span>查看 9 日作战时间轴</span>
+              <span class="hero-btn-circle" data-icon="arrowDown"></span>
+            </a>
+            <button type="button" class="hero-btn hero-btn--glass btn-press" id="downloadFullBtnHero">
+              <span>下载全行程离线包</span>
+              <span class="hero-btn-circle" data-icon="download"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-aside">
+          <div class="hero-clocks" aria-label="双时区实时时钟">
+            <div><span class="lbl">加州 / 内华达 PST</span><strong class="mono" id="clockPST">--:--:--</strong></div>
+            <div><span class="lbl">犹他 / 亚利桑那 MST (快1h)</span><strong class="mono" id="clockMST">--:--:--</strong></div>
+          </div>
+          <div class="hero-meta-row">
+            <span class="hero-chip"><strong>12.22 – 12.30</strong> · 9天8晚</span>
+            <span class="hero-chip">6 个落脚点 · 避开跨年高价</span>
+            <span class="hero-chip">借用王总 Model Y</span>
+            <span class="hero-chip">CSR 预计省约 $650</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="telemetry-dock" id="telemetryDock">
+        <div class="telemetry-main">
+          <div class="tele-pane">
+            <div class="tele-head">
+              <span class="tele-title"><span class="live-dot"></span>Open-Meteo 六站实时天气与结冰预警</span>
+              <div class="tele-actions">
+                <button type="button" class="hud-chip-btn active btn-press" data-wx-city="0">维加斯</button>
+                <button type="button" class="hud-chip-btn btn-press" data-wx-city="1">锡安</button>
+                <button type="button" class="hud-chip-btn btn-press" data-wx-city="2">佩吉</button>
+                <button type="button" class="hud-chip-btn btn-press" data-wx-city="3">纪念碑谷</button>
+                <button type="button" class="hud-chip-btn btn-press" data-wx-city="4">大峡谷</button>
+                <button type="button" class="hud-chip-btn btn-press" data-wx-city="5">塞多纳</button>
+                <button type="button" class="hud-chip-btn btn-press" id="tempUnitBtn">°C/°F</button>
+                <button type="button" class="hud-chip-btn btn-press" id="refreshWxBtn"><span data-icon="refresh"></span><span>刷新</span></button>
+              </div>
+            </div>
+            <div class="weather-big-row">
+              <div style="display:flex; align-items:baseline; gap:12px;">
+                <span class="weather-big-num" id="wxTemp">--°C</span>
+                <div>
+                  <div style="font-size:13.5px; font-weight:700;" id="wxCond">加载预报...</div>
+                  <div style="font-size:11.5px; color:rgba(203,213,225,0.78);" id="wxDateMeta">12/22 – 12/30 对应日期快照</div>
+                </div>
+              </div>
+              <div class="weather-sub">
+                <span>区间 <strong class="mono" id="wxRange">--</strong></span>
+                <span>降水概率 <strong class="mono" id="wxPop">--</strong></span>
+                <span>日出日落 <strong class="mono" id="wxSun">--</strong></span>
+              </div>
+            </div>
+            <div class="ice-alert-bar" id="iceAlertBar">
+              <span data-icon="alert" style="flex-shrink:0;"></span>
+              <span id="iceAlertText">12/29 – 12/30 大峡谷南缘与 Flagstaff 预报有小到中雪（约 -3°C ~ 5°C），下山去塞多纳前先查 az511.gov，必要时改走 I-17 → AZ-179。</span>
+            </div>
+          </div>
+
+          <div class="tele-pane">
+            <div class="tele-head" style="margin-bottom:6px;">
+              <span class="tele-title">交互式大环线路线图（点数字跳到对应天）</span>
+              <span class="mono" style="font-size:11px; color:rgba(203,213,225,0.75);">顺时针 · 约 1,500 mi</span>
+            </div>
+            <div class="mini-map-box" id="heroRouteMap"></div>
+          </div>
+        </div>
+
+        <div class="tele-drawer-bar">
+          <span style="color:#E2E8F0;" id="wxStatusHint">已内置 12/21 Open-Meteo 基准预报，联网后自动拉取最新数据（点击展开 9 日逐站窗口）</span>
+          <button type="button" class="hud-chip-btn active btn-press" id="toggleWxDrawerBtn">
+            <span id="wxDrawerLabel">展开 9 日天气 / 降雪 / 日落矩阵</span>
+            <span data-icon="chevron"></span>
+          </button>
+        </div>
+        <div class="tele-drawer-body">
+          <div class="tele-drawer-inner">
+            <div class="wx-matrix" id="wxMatrix"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 01: 9-DAY ITINERARY -->
+  <section id="itinerary" class="ed-section">
+    <div class="container">
+      <div class="ed-head">
+        <h2 class="ed-title">每日图文行程时间轴与分段导航</h2>
+        <p class="ed-desc">
+          已将 Review 全部核心优化写入主线：12/24 提前发车并先去 Walmart 囤粮 + Watchman 日落，12/26 顺路走 Canyon Overlook（零回头路），12/27 提早至 07:00 发车加阿甘点并保东门日落，12/29 集成塞多纳强制接驳车与 89A 雪天备选路线。
+        </p>
+      </div>
+
+      <div class="day-tabs-sticky" role="tablist" aria-label="9天行程切换">
+        <div class="day-tabs-grid" id="dayTabsContainer"></div>
+      </div>
+
+      <div id="activeDayContainer"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 02: URGENT BOOKINGS & CSR -->
+  <section id="urgent" class="ed-section">
+    <div class="container">
+      <div class="ed-head">
+        <h2 class="ed-title">今晚 12/21 必办订房冲刺与 CSR 额度策略</h2>
+        <p class="ed-desc">
+          以下 5 晚住宿与关键活动目前都还没订，按先后顺序今晚锁单。确认号、取消截止日与备注可直接填在卡片输入框，自动保存在当前浏览器并在导出离线 HTML 时一并打包。
+        </p>
+      </div>
+
+      <div class="csr-grid" id="csrGrid"></div>
+      <div class="urgent-grid" id="urgentGrid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: MODEL Y SUPERCHARGER -->
+  <section id="ev" class="ed-section">
+    <div class="container">
+      <div class="ed-head">
+        <h2 class="ed-title">王总 Model Y 冬季超充路网与借车全检</h2>
+        <p class="ed-desc">
+          重要更新：Kanab 超充（Honey's Marketplace，8 桩最高 325kW V4）已投运，12/26 翻越锡安东侧无续航焦虑。冬季按续航 7.5 – 8.5 折规划，全程约 450 kWh，预计充电费约 $200（记在车主账户，提前跟王总确认结算方式）。
+        </p>
+      </div>
+
+      <div class="ev-grid" id="evDayGrid"></div>
+      <div class="ev-tips-grid" id="evChecklistGrid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 04: LOCAL LEDGER -->
+  <section id="bookings" class="ed-section">
+    <div class="container">
+      <div class="ed-head">
+        <h2 class="ed-title">全局预订确认号与费用记账总表</h2>
+        <p class="ed-desc">
+          纯本地轻量记账模式（无服务端依赖，自动保存到 localStorage）。可随时切换已订/待订、录入确认号与实付美元金额，并按实际出行人数实时计算人均分摊。
+        </p>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+        <div style="display:flex; flex-wrap:wrap; gap:7px;" id="bookingFilterPills">
+          <button type="button" class="pill-btn pill-btn--river btn-press" data-filter="all">全部</button>
+          <button type="button" class="pill-btn btn-press" data-filter="pending">待预订</button>
+          <button type="button" class="pill-btn btn-press" data-filter="confirmed">已预订</button>
+        </div>
+        <div class="split-toggle">
+          <span style="font-size:12.5px; font-weight:700; color:var(--text-muted);">分摊人数：</span>
+          <button type="button" class="split-btn btn-press" data-split="2">2 人</button>
+          <button type="button" class="split-btn btn-press" data-split="3">3 人</button>
+          <button type="button" class="split-btn btn-press" data-split="4">4 人</button>
+          <button type="button" class="mini-act btn-press" id="resetLedgerBtn" style="margin-left:6px;">重置账本</button>
+        </div>
+      </div>
+
+      <div class="ledger-summary-bar" id="ledgerSummaryBar"></div>
+
+      <div class="card">
+        <div class="bookings-table-wrap">
+          <table class="bookings-table">
+            <thead>
+              <tr>
+                <th>项目模块</th>
+                <th>日期</th>
+                <th>说明与确认号（可直接输入）</th>
+                <th>预估/实付 (USD)</th>
+                <th>CSR 抵扣</th>
+                <th>状态</th>
+              </tr>
+            </thead>
+            <tbody id="bookingsTableBody"></tbody>
+          </table>
+        </div>
+        <div class="bookings-mobile" id="bookingsMobileList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 05: DRONE, WINTER RULES & PACKING -->
+  <section id="survival" class="ed-section">
+    <div class="container">
+      <div class="ed-head">
+        <h2 class="ed-title">无人机空域红线、冬季准则与随身装备清单</h2>
+        <p class="ed-desc">
+          重点修正：塞多纳的 Bell Rock 与 Courthouse Butte 属于联邦荒野保护区 Munds Mountain Wilderness，严禁起降或飞越。下羚羊谷/Canyon X 严格执行全透明袋政策，且 12/24 – 12/25 锡安餐饮营业不确定，出发前务必备粮。
+        </p>
+      </div>
+
+      <div class="guide-tabs" id="survivalTabs">
+        <button type="button" class="guide-tab active btn-press" data-stab="drone">各站无人机禁飞矩阵</button>
+        <button type="button" class="guide-tab btn-press" data-stab="rules">冬季高原驾驶与开放时间</button>
+        <button type="button" class="guide-tab btn-press" data-stab="gear">随身装备核对清单</button>
+      </div>
+
+      <div id="survivalContent"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <div>
+        <strong style="color:var(--text-main);">2026 Christmas Southwest Grand Circle</strong> · PST (UTC-8) / MST (UTC-7) 冬季时区校准 · 已设 noindex
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <a href="https://az511.gov/" target="_blank" rel="noopener" class="mini-act">AZ511 路况 ↗</a>
+        <a href="https://udottraffic.utah.gov/" target="_blank" rel="noopener" class="mini-act">UDOT 路况 ↗</a>
+        <button type="button" class="mini-act btn-press" id="openPhoneBtnFooter">紧急电话簿</button>
+        <button type="button" class="mini-act btn-press" id="downloadFullBtnFooter">导出离线全行程</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Phone Directory Modal -->
+  <div class="modal-backdrop" id="phoneModal" role="dialog" aria-modal="true" aria-labelledby="phoneModalTitle">
+    <div class="card modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:14px;">
+        <div>
+          <h3 id="phoneModalTitle" style="margin:0; font-size:20px; font-weight:800;">紧急救援与预订一键电话簿</h3>
+          <div style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">点击号码直接拨号，无信号路段建议先导出离线 HTML 备份</div>
+        </div>
+        <button type="button" class="pill-btn btn-press" id="closePhoneModalBtn">关闭 (ESC)</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:8px;" id="phoneDirectoryList"></div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-box">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="景点大图预览" />
+      <div class="lightbox-meta">
+        <div>
+          <div id="lightboxTitle" style="font-weight:700; font-size:15px;"></div>
+          <div id="lightboxDesc" style="font-size:12px; color:#94A3B8; margin-top:2px;"></div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <a id="lightboxMapBtn" href="#" target="_blank" rel="noopener" class="nav-btn btn-press">Google 导航到这里</a>
+          <button type="button" class="hud-chip-btn btn-press" id="closeLightboxBtn" style="padding:7px 13px;">关闭</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastEl" role="status" aria-live="polite"></div>
+  <script>
+    const MAP_DATA = {"W":900,"H":640,"states":[{"id":"04","name":"Arizona","d":"M394.784,625.404L396.583,622.32L405.018,623.721L413.849,621.212L413.187,617.197L419.583,610.949L420.012,603.038L414.882,589.361L409.277,588.5L406.806,589.776L402.273,587.219L401.201,588.91L396.372,582.04L398.907,575.358L399.778,561.145L394.581,556.974L397.807,550.503L395.075,545.362L401.722,544.541L411.65,530.831L414.814,528.461L413.468,523.84L414.976,512.84L417.773,511.667L417.152,504.251L414.785,497.818L415.185,492.715L417.276,492.136L416.637,486.623L414.228,484.595L424.057,473.079L424.122,466.171L426.92,463.394L434.909,460.561L438.403,456.585L444.302,454.528L444.662,452.628L453.351,446.181L453.037,441.274L449.274,435.843L444.454,433.906L433.837,423.811L429.36,423.072L430.101,417.272L421.376,393.266L413.537,386.88L411.208,379.948L405.782,374.181L406.294,359.473L408.456,349.989L405.06,347.748L412.291,343.525L412.369,336.32L409.494,318.472L407.522,311.944L403.829,307.196L402.536,301.376L404.62,297.797L404.741,287.489L401.728,283.65L402.794,279.759L400.455,276.628L401.535,271.537L399.911,265.611L401.336,260.024L404.414,257.658L401.064,254.515L397.122,244.757L398.529,240.471L396.263,232.435L404.748,229.436L407.821,226.569L409.494,227.989L413.574,225.532L419.313,225.693L419.963,228.202L428.087,226.379L432.474,226.719L438.494,233.877L437.795,236.674L444.856,241.834L452.981,240.79L461.204,222.524L462.9,221.033L463.364,198.014L462.843,170.783L463.088,127.036L529.902,127.167L604.065,126.742L708.615,125.026L741.009,124.184L794.433,122.509L796.458,123.148L874.919,120.401L928.988,118.017L936.631,287.105L937.361,310.816L937.837,313.8L942.017,406.288L944.419,467.108L945.421,481.595L945.585,492.913L958.458,777.957L935.552,778.764L863.63,781.681L817.82,783.301L756.247,785.007L627.154,739.577L551.502,713.178L515.25,699.612L385.277,651.539L387.13,644.949L385.388,643.222L385.821,637.215L388.663,635.648Z","c":[691.6287128766173,443.3371012902656]},{"id":"08","name":"Colorado","d":"M907.577,-348.659L984.216,-352.459L1032.956,-355.429L1136.416,-362.214L1157.325,-363.232L1200.648,-366.444L1277.11,-372.924L1279.303,-373.319L1347.801,-379.829L1436.751,-388.938L1479.304,-393.573L1523.409,-398.601L1536.939,-282.536L1541.688,-244.587L1546.732,-201.338L1549.297,-182.148L1564.046,-55.711L1565.964,-42.118L1578.604,66.203L1517.819,72.789L1510.458,73.092L1489.855,75.216L1422.093,82.504L1365.939,88.412L1304.71,93.908L1293.375,94.679L1193.138,102.762L1131.164,107.345L1130.437,106.491L1079.769,109.858L1003.064,114.369L928.988,118.017L926.352,59.7L926.521,56.084L923.18,-17.765L920.954,-30.603L918.622,-82.365L918.299,-104.027L909.898,-290.206L910.008,-294.837Z","c":[1235.0147700563534,-135.01011500975181]},{"id":"35","name":"New Mexico","d":"M928.988,118.017L1003.064,114.369L1079.769,109.858L1130.437,106.491L1131.164,107.345L1193.138,102.762L1293.375,94.679L1304.71,93.908L1365.939,88.412L1422.093,82.504L1489.855,75.216L1494.779,121.304L1495.711,133.184L1492.033,133.576L1494.624,154.741L1503.195,235.257L1507.453,278.486L1523.531,429.582L1525.298,452.754L1529.018,494.353L1530.595,509.193L1532.586,534.567L1545.412,655.354L1480.747,662.104L1400.816,669.723L1312.318,677.284L1195.059,686.188L1195.41,696.316L1193.052,698.289L1194.381,702.017L1198.106,704.27L1197.912,706.596L1203.736,708.197L1205.71,710.872L1129.653,715.959L1039.331,721.228L1042.15,773.72L958.458,777.957L945.585,492.913L945.421,481.595L944.419,467.108L942.017,406.288L937.837,313.8L937.361,310.816L936.631,287.105Z","c":[1224.0014026386302,402.9192674789695]},{"id":"06","name":"California","d":"M18.471,524.758L24.022,525.545L33.516,531.341L40.732,533.907L40.957,536.425L46.243,542.801L44.286,547.017L39.868,544.293L30.823,543.139L28.905,539.532L29.28,532.131L22.386,530.175ZM15.422,576.854L18.596,576.617L25.712,588.717L39.107,602.427L35.613,601.853L31.638,603.862L25.887,599.158L21.689,591.722L17.39,579.564ZM-25.704,520.864L-22.878,520.321L-22.759,524.44L-26.553,523.524ZM-58.166,456.183L-55.499,458.048L-51.609,456.876L-51.787,459.874L-57.696,459.922L-60.685,457.635ZM-77.738,542.571L-72.806,542.172L-66.034,546.096L-63.426,549.364L-68.06,550.589L-74.92,548.063ZM-104.856,447.638L-98.678,448.741L-94.324,451.228L-89.104,451.059L-82.802,455.771L-76.252,456.581L-73.589,452.834L-66.792,455.258L-70.863,459.322L-80.624,459.819L-86.704,462.547L-101.092,459.219L-101.044,453.102ZM-136.917,454.324L-129.251,454.044L-125.996,452.156L-121.553,453.257L-116.929,451.659L-117.248,456.454L-111.104,458.165L-111.073,462.983L-125.633,467.433L-130.926,463.363ZM-155.994,448.783L-150.343,447.474L-148.073,444.822L-146.243,448.462L-141.927,451.371L-149.232,451.465ZM-417.416,-507.397L-369.241,-501.876L-366.379,-502.189L-342.425,-499.654L-324.875,-499.129L-316.236,-497.476L-280.406,-494.275L-268.835,-493.714L-239.249,-490.957L-225.27,-489.233L-177.331,-484.418L-141.809,-481.22L-80.341,-476.736L-51.612,-474.994L-51.619,-474.893L-61.213,-329.505L-61.12,-326.074L-66.118,-250.293L-69.036,-210.949L-69.444,-209.668L-72.464,-163.915L-73.595,-151.726L-74.683,-125.366L-66.737,-117.108L-31.345,-81.733L3.972,-45.925L23.633,-26.569L54.642,4.958L94.107,44.677L113.816,64.212L154.407,105.388L255.983,207.861L333.379,285.678L356.774,309.525L406.294,359.473L405.782,374.181L411.208,379.948L413.537,386.88L421.376,393.266L430.101,417.272L429.36,423.072L433.837,423.811L444.454,433.906L449.274,435.843L453.037,441.274L453.351,446.181L444.662,452.628L444.302,454.528L438.403,456.585L434.909,460.561L426.92,463.394L424.122,466.171L424.057,473.079L414.228,484.595L416.637,486.623L417.276,492.136L415.185,492.715L414.785,497.818L417.152,504.251L417.773,511.667L414.976,512.84L413.468,523.84L414.814,528.461L411.65,530.831L401.722,544.541L395.075,545.362L397.807,550.503L394.581,556.974L399.778,561.145L398.907,575.358L396.372,582.04L401.201,588.91L402.273,587.219L406.806,589.776L409.277,588.5L414.882,589.361L420.012,603.038L419.583,610.949L413.187,617.197L413.849,621.212L405.018,623.721L396.583,622.32L394.784,625.404L247.94,635.105L158.075,641.14L157.379,631.287L154.438,624.961L151.696,622.853L146.679,624.97L145.874,618.321L146.496,611.226L143.84,607.013L147.237,601.027L144.693,584.789L140.627,571.9L137.687,566.372L124.47,546.499L115.99,540.036L112.713,534.787L107.637,530.864L104.489,530.93L98.276,521.14L89.48,514.839L84.673,513.121L77.971,507.104L69.683,497.9L61.527,493.608L60.609,498.276L53.199,500.226L47.01,498.522L43.657,495.851L38.475,494.993L37.275,491.123L40.57,487.879L41.13,483.596L36.853,471.753L33.364,465.162L27.732,459.863L15.621,459.136L7.963,459.533L2.231,462.836L-2.411,458.775L-12.014,456.644L-24.483,450.029L-28.621,449.593L-36.613,443.818L-41.662,429.384L-45.053,428.181L-50.603,422.537L-52,422.755L-58.504,415.845L-65.587,412.906L-67.53,410.781L-78.526,409.698L-84.187,411.748L-90.227,408.857L-97.866,409.369L-110.211,402.543L-118.124,402.016L-123.184,400.172L-138.368,399.838L-155.035,400.88L-155.159,397.76L-159.16,390.852L-164.443,387.463L-168.595,387.565L-170.424,384.221L-164.93,370.268L-168.268,364.005L-164.669,352.323L-170.095,346.511L-166.184,335.255L-164.829,321.304L-170.561,315.267L-175.282,314.218L-176.46,316.239L-185.255,310.066L-188.643,304.995L-184.26,292.175L-184.566,287.134L-187.907,281.564L-196.972,279.473L-205.355,268.591L-210.676,258.039L-218.612,254.908L-223.847,247.868L-224.896,239.652L-229.931,234.531L-232,230.65L-236.447,226.777L-237.672,216.737L-239.075,213.108L-245.581,209.665L-249.78,198.874L-257.414,188.8L-267.971,181.483L-271.286,176.681L-273.291,168.474L-272.598,164.314L-275.423,153.925L-273.967,144.807L-277.511,142.895L-273.532,135.802L-267.835,140.106L-264.57,137.37L-261.715,131.483L-257.857,117.644L-263.602,102.188L-267.233,97.558L-270.469,96.175L-273.706,98.711L-286.01,97.442L-294.733,89.84L-301.144,79.017L-305.635,76.806L-306.022,73.655L-311.126,67.162L-311.893,60.859L-309.071,48.145L-312.238,38.909L-312.428,33.663L-316.268,31.905L-317.95,28.432L-317.696,22.019L-315.798,19.478L-314.435,11.858L-315.19,-1.688L-310.324,-4.06L-304.982,-4.379L-303.223,-1.806L-301.708,7.18L-304.757,7.81L-302.09,18.811L-302.993,21.445L-294.281,24.538L-286.065,33.309L-283.375,33.043L-279.295,39.733L-275.298,39.78L-276.936,35.616L-280.739,33.374L-283.283,24.405L-284.637,13.327L-291.086,7.327L-291.337,2.679L-298.354,-0.563L-294.729,-7.68L-296.424,-14.671L-301.367,-15.015L-305.355,-22.216L-302.807,-21.08L-299.615,-23.406L-299.256,-27.397L-293.033,-26.637L-289.401,-30.236L-292.051,-37.614L-300.183,-42.771L-304.718,-40.164L-309.364,-39.984L-309.137,-35.235L-311.197,-30.796L-306.735,-25.258L-310.905,-23.124L-312.622,-18.855L-306.883,-12.698L-309.313,-11.511L-312.667,-14.735L-311.011,-7.442L-316.095,-6.298L-318.709,-10.36L-326.698,-17.237L-331.084,-16.439L-338.017,-23.832L-340.801,-29.428L-346.07,-33.25L-351.245,-34.55L-358.127,-31.892L-352.312,-44.113L-350.868,-48.806L-353.915,-58.36L-351.431,-60.134L-355.991,-67.621L-359.685,-66.973L-359.361,-73.687L-363.881,-84.801L-369.906,-90.529L-374.284,-92.876L-380.819,-99.973L-391.094,-118.738L-395.351,-122.092L-397.533,-126.446L-406.676,-136.456L-413.258,-148.831L-407.915,-156.139L-407.804,-160.362L-411.025,-173.401L-414.909,-186.21L-416.067,-196.922L-414.063,-206.698L-408.502,-219.432L-409.566,-224.789L-408.887,-231.276L-412.416,-240.93L-412.563,-251.845L-417.307,-255.98L-418.645,-261.673L-428.415,-276.145L-430.586,-276.984L-430.124,-281.277L-432.214,-285.845L-438.885,-289.8L-452.843,-306.586L-450.875,-312.735L-451.375,-319.864L-454.685,-327.71L-450.744,-337.18L-445.103,-347.576L-428.919,-372.599L-424.416,-381.717L-420.922,-393.375L-424.303,-397.483L-423.565,-407.216L-422.285,-407.279L-417.756,-416.806L-411.36,-440.809L-411.569,-453.586L-414.877,-466.904L-416.334,-476.784L-419.186,-476.689L-423.9,-482.673L-419.972,-489.741L-417.214,-500.586Z","c":[-40.52920129697699,87.91856412111555]},{"id":"49","name":"Utah","d":"M467.29,-456.265L486.372,-455.577L568.335,-457.01L628.391,-457.797L629.961,-457.315L691.261,-458.659L728.157,-459.8L729.743,-408.666L729.977,-386.625L731.082,-342.178L760.567,-342.76L802.724,-343.953L819.194,-344.815L864.502,-346.62L907.577,-348.659L910.008,-294.837L909.898,-290.206L918.299,-104.027L918.622,-82.365L920.954,-30.603L923.18,-17.765L926.521,56.084L926.352,59.7L928.988,118.017L874.919,120.401L796.458,123.148L794.433,122.509L741.009,124.184L708.615,125.026L604.065,126.742L529.902,127.167L463.088,127.036L463.581,38.916L463.918,37.816L463.74,10.569L464.166,-6.761L464.004,-36.623L464.509,-68.492L465.435,-235.121L465.839,-250.082L466.187,-313.178L466.652,-339.918Z","c":[679.6594577343716,-143.79395290613792]},{"id":"32","name":"Nevada","d":"M-51.619,-474.893L-51.612,-474.994L17.069,-470.536L61.727,-467.863L69.866,-467.74L155.199,-464.25L207.096,-462.438L264.61,-460.069L356.244,-457.894L380.955,-457.475L400.671,-457.896L418.802,-456.769L430.066,-456.852L467.29,-456.265L466.652,-339.918L466.187,-313.178L465.839,-250.082L465.435,-235.121L464.509,-68.492L464.004,-36.623L464.166,-6.761L463.74,10.569L463.918,37.816L463.581,38.916L463.088,127.036L462.843,170.783L463.364,198.014L462.9,221.033L461.204,222.524L452.981,240.79L444.856,241.834L437.795,236.674L438.494,233.877L432.474,226.719L428.087,226.379L419.963,228.202L419.313,225.693L413.574,225.532L409.494,227.989L407.821,226.569L404.748,229.436L396.263,232.435L398.529,240.471L397.122,244.757L401.064,254.515L404.414,257.658L401.336,260.024L399.911,265.611L401.535,271.537L400.455,276.628L402.794,279.759L401.728,283.65L404.741,287.489L404.62,297.797L402.536,301.376L403.829,307.196L407.522,311.944L409.494,318.472L412.369,336.32L412.291,343.525L405.06,347.748L408.456,349.989L406.294,359.473L356.774,309.525L333.379,285.678L255.983,207.861L154.407,105.388L113.816,64.212L94.107,44.677L54.642,4.958L23.633,-26.569L3.972,-45.925L-31.345,-81.733L-66.737,-117.108L-74.683,-125.366L-73.595,-151.726L-72.464,-163.915L-69.444,-209.668L-69.036,-210.949L-66.118,-250.293L-61.12,-326.074L-61.213,-329.505Z","c":[231.46592873272326,-149.69016133642282]}],"route":"M95,504.418L120.75,482.649L132.435,432.971L178.17,365.913L270.028,325.622L335.451,287.48L357.272,229.612L461.269,150.39L507.02,115.578L533.957,106.237L535.809,103.901L561.81,104.969L572.009,102.58L590.554,100.113L604.681,120.965L685.531,116.317L704.534,135.759L773.485,167.881L817.933,153.701L830,124.144L817.933,153.701L727.111,226.176L711.759,256.814L671.779,237.766L642.545,235.885L643.632,246.357L643.204,283.648L639.089,330.309L690.569,335.311L680.777,373.943L678.253,393.797L663.661,440.653L653.546,539.887L443.631,516.153L407.67,521.648L250.785,505.786L187.667,479.345L140.544,471.781L95,504.418","pts":{"irvine":[95,504.4],"vegas":[357.3,230.8],"zion":[561.8,103.8],"laverkin":[535.8,103.9],"page":[704.5,135.8],"hsb":[699.9,139.3],"mv":[830,124.1],"dv":[671.8,237.8],"gc":[642.5,235.9],"williams":[639.1,330.3],"flag":[690.6,335.3],"sedona":[680.8,373.9],"hoover":[397.6,240.7]}};
+
+    const ICONS = {
+      phone: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
+      download: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+      arrowDown: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>',
+      refresh: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
+      alert: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+      nav: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>',
+      copy: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+      chevron: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
+      check: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>',
+      expand: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="7 13 12 18 17 13"/><polyline points="7 6 12 11 17 6"/></svg>',
+      collapse: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>',
+      route: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>',
+      moon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
+      sun: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>',
+      volume: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>',
+      chat: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+      bolt: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'
+    };
+
+    const WMO_MAP = {
+      0: "晴朗", 1: "大部晴朗", 2: "局部多云", 3: "阴天",
+      45: "大雾", 48: "雾凇", 51: "小毛雨", 53: "小雨",
+      61: "小雨", 63: "中雨", 66: "冻雨", 71: "小雪",
+      73: "中雪", 75: "大雪", 85: "阵雪", 95: "雷暴"
+    };
+
+    const WX_CITIES = [
+      { name: "拉斯维加斯", lat: 36.0919, lon: -115.1761, tz: "America/Los_Angeles", tzLabel: "PST" },
+      { name: "锡安", lat: 37.1889, lon: -112.9986, tz: "America/Denver", tzLabel: "MST" },
+      { name: "佩吉", lat: 36.9147, lon: -111.4558, tz: "America/Phoenix", tzLabel: "MST" },
+      { name: "纪念碑谷", lat: 36.9980, lon: -110.0985, tz: "America/Denver", tzLabel: "MST" },
+      { name: "大峡谷南缘", lat: 36.0544, lon: -112.1401, tz: "America/Phoenix", tzLabel: "MST" },
+      { name: "塞多纳", lat: 34.8697, lon: -111.7610, tz: "America/Phoenix", tzLabel: "MST" }
+    ];
+
+    /* 2026-12-21 Open-Meteo baseline snapshot for instant first paint & offline mode */
+    const FALLBACK_WX = [
+      { "2026-12-22": { code: 3, min: -0.2, max: 9.2, pop: 2, snow: 0, sun: "06:48~16:30" }, "2026-12-23": { code: 0, min: -1.9, max: 8.4, pop: 0, snow: 0, sun: "06:48~16:31" }, "2026-12-24": { code: 3, min: 5.3, max: 8.8, pop: 0, snow: 0, sun: "06:49~16:31" }, "2026-12-25": { code: 3, min: 5.7, max: 10.2, pop: 0, snow: 0, sun: "06:49~16:32" }, "2026-12-26": { code: 1, min: 6.5, max: 11.0, pop: 1, snow: 0, sun: "06:49~16:32" }, "2026-12-27": { code: 1, min: 7.0, max: 12.5, pop: 0, snow: 0, sun: "06:50~16:33" }, "2026-12-28": { code: 3, min: 7.5, max: 12.1, pop: 5, snow: 0, sun: "06:50~16:34" }, "2026-12-29": { code: 53, min: 4.4, max: 10.1, pop: 8, snow: 0, sun: "06:50~16:34" }, "2026-12-30": { code: 51, min: 6.2, max: 9.4, pop: 20, snow: 0, sun: "06:51~16:35" } },
+      { "2026-12-22": { code: 3, min: -5.3, max: 3.3, pop: 3, snow: 0, sun: "07:42~17:19" }, "2026-12-23": { code: 0, min: -8.6, max: 1.3, pop: 1, snow: 0, sun: "07:43~17:19" }, "2026-12-24": { code: 3, min: -2.0, max: 5.4, pop: 0, snow: 0, sun: "07:43~17:20" }, "2026-12-25": { code: 3, min: 1.5, max: 7.4, pop: 1, snow: 0, sun: "07:43~17:20" }, "2026-12-26": { code: 3, min: 3.2, max: 8.8, pop: 0, snow: 0, sun: "07:44~17:21" }, "2026-12-27": { code: 3, min: 3.7, max: 8.7, pop: 1, snow: 0, sun: "07:44~17:21" }, "2026-12-28": { code: 3, min: 2.6, max: 10.0, pop: 2, snow: 0, sun: "07:44~17:22" }, "2026-12-29": { code: 53, min: 3.1, max: 8.6, pop: 13, snow: 0, sun: "07:45~17:23" }, "2026-12-30": { code: 53, min: 3.2, max: 4.7, pop: 30, snow: 0, sun: "07:45~17:24" } },
+      { "2026-12-22": { code: 3, min: -5.8, max: 4.1, pop: 6, snow: 0, sun: "07:35~17:13" }, "2026-12-23": { code: 3, min: -8.5, max: 2.3, pop: 2, snow: 0, sun: "07:36~17:14" }, "2026-12-24": { code: 3, min: -5.1, max: 3.0, pop: 0, snow: 0, sun: "07:36~17:14" }, "2026-12-25": { code: 3, min: -2.8, max: 5.7, pop: 1, snow: 0, sun: "07:37~17:15" }, "2026-12-26": { code: 3, min: -0.4, max: 8.0, pop: 0, snow: 0, sun: "07:37~17:15" }, "2026-12-27": { code: 2, min: -0.4, max: 10.6, pop: 0, snow: 0, sun: "07:37~17:16" }, "2026-12-28": { code: 2, min: -1.3, max: 7.3, pop: 0, snow: 0, sun: "07:37~17:17" }, "2026-12-29": { code: 3, min: -0.2, max: 3.9, pop: 4, snow: 0, sun: "07:38~17:17" }, "2026-12-30": { code: 45, min: 0.2, max: 4.7, pop: 8, snow: 0, sun: "07:38~17:18" } },
+      { "2026-12-22": { code: 3, min: -6.9, max: 0.6, pop: 32, snow: 0, sun: "07:30~17:07" }, "2026-12-23": { code: 3, min: -8.8, max: -2.8, pop: 1, snow: 0, sun: "07:31~17:08" }, "2026-12-24": { code: 3, min: -3.0, max: 0.6, pop: 0, snow: 0, sun: "07:31~17:08" }, "2026-12-25": { code: 3, min: -1.8, max: 1.5, pop: 1, snow: 0, sun: "07:31~17:09" }, "2026-12-26": { code: 3, min: -0.6, max: 4.1, pop: 0, snow: 0, sun: "07:32~17:10" }, "2026-12-27": { code: 2, min: 0.3, max: 7.7, pop: 0, snow: 0, sun: "07:32~17:10" }, "2026-12-28": { code: 3, min: 0.0, max: 4.4, pop: 0, snow: 0, sun: "07:32~17:11" }, "2026-12-29": { code: 3, min: -0.1, max: 3.2, pop: 4, snow: 0, sun: "07:33~17:12" }, "2026-12-30": { code: 45, min: 0.3, max: 5.6, pop: 6, snow: 0, sun: "07:33~17:12" } },
+      { "2026-12-22": { code: 3, min: -11.5, max: -2.5, pop: 5, snow: 0, sun: "07:36~17:18" }, "2026-12-23": { code: 2, min: -13.3, max: -3.0, pop: 0, snow: 0, sun: "07:36~17:19" }, "2026-12-24": { code: 3, min: -8.9, max: 3.4, pop: 0, snow: 0, sun: "07:36~17:19" }, "2026-12-25": { code: 3, min: -4.7, max: 6.4, pop: 0, snow: 0, sun: "07:37~17:20" }, "2026-12-26": { code: 3, min: -3.4, max: 6.4, pop: 0, snow: 0, sun: "07:37~17:20" }, "2026-12-27": { code: 0, min: -3.2, max: 5.3, pop: 1, snow: 0, sun: "07:38~17:21" }, "2026-12-28": { code: 1, min: -4.0, max: 5.3, pop: 1, snow: 0, sun: "07:38~17:22" }, "2026-12-29": { code: 73, min: -3.4, max: 4.9, pop: 11, snow: 0.7, sun: "07:38~17:22" }, "2026-12-30": { code: 73, min: -3.8, max: 0.7, pop: 19, snow: 1.3, sun: "07:38~17:23" } },
+      { "2026-12-22": { code: 3, min: -3.5, max: 6.3, pop: 39, snow: 0, sun: "07:31~17:20" }, "2026-12-23": { code: 0, min: -6.3, max: 2.7, pop: 0, snow: 0, sun: "07:31~17:20" }, "2026-12-24": { code: 3, min: -3.0, max: 6.2, pop: 0, snow: 0, sun: "07:32~17:21" }, "2026-12-25": { code: 3, min: -0.3, max: 9.5, pop: 0, snow: 0, sun: "07:32~17:21" }, "2026-12-26": { code: 3, min: 1.2, max: 10.6, pop: 0, snow: 0, sun: "07:33~17:22" }, "2026-12-27": { code: 1, min: 1.9, max: 11.3, pop: 0, snow: 0, sun: "07:33~17:23" }, "2026-12-28": { code: 1, min: 1.3, max: 16.5, pop: 1, snow: 0, sun: "07:33~17:23" }, "2026-12-29": { code: 51, min: 2.8, max: 9.1, pop: 10, snow: 0, sun: "07:33~17:24" }, "2026-12-30": { code: 3, min: 3.8, max: 7.2, pop: 12, snow: 0, sun: "07:34~17:25" } }
+    ];
+
+    const TRIP_DATA = {
+      days: [
+        {
+          code: "D1", dateStr: "2026-12-22", shortDate: "12/22 周二", theme: "拉斯维加斯", cityIndex: 0,
+          title: "尔湾 → 拉斯维加斯（I-15 沙漠出发）",
+          routeLabel: "约 270 mi · 4h · PST (UTC-8)",
+          baselineNote: "入住 Mandalay Bay（CSR The Edit 第 1 笔 $250 + 送 $100 餐饮额度），导航设避开收费路 Avoid Tolls。",
+          cover: "assets/southwest/vegas-strip.jpg",
+          droneStatus: "禁飞/需授权", droneTone: "rose",
+          bed: "Mandalay Bay Resort and Casino",
+          routeUrl: "https://www.google.com/maps/dir/Irvine,+CA/Barstow+Supercharger,+CA/Mandalay+Bay,+Las+Vegas,+NV",
+          routeStops: [
+            { step: "1 · 出发", leg: "起点", title: "Irvine 出发（90% 电量）", note: "设置 Avoid Tolls 防 73/133/241/261 收费", mapQuery: "Irvine, CA" },
+            { step: "2 · 超充", leg: "~110 mi", ev: true, title: "Barstow 或 Baker 超充", note: "圣诞周高峰可能排队，先在 Tesla App 看空位", mapQuery: "Tesla Supercharger, Baker, CA", fromQuery: "Irvine, CA" },
+            { step: "3 · 酒店", leg: "~160 mi", hl: true, title: "Mandalay Bay", note: "自助停车 $20/天（MGM Pearl 可免费）", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", fromQuery: "Tesla Supercharger, Baker, CA" }
+          ],
+          checklist: [
+            { id: "d1-c1", tag: "借车", tone: "canyon", text: "出发前完成王总 Tesla 手机钥匙配对 + 随身带 1 张实体卡片钥匙备用" },
+            { id: "d1-c2", tag: "避收费", tone: "river", text: "车载导航开启 Avoid Tolls，避免橙县 73/133/241/261 收费账单寄给王总" },
+            { id: "d1-c3", tag: "入住", tone: "amber", text: "Mandalay Bay 前台确认 The Edit $100 餐饮额度可记房账餐厅名单与早餐权益" },
+            { id: "d1-c4", tag: "停车", tone: "pine", text: "如有合作酒店高卡，先去 MGM Rewards 柜台 Match Pearl 卡免两晚 $40 停车费" }
+          ],
+          timeline: [
+            {
+              id: "d1-n1", time: "09:00 PST", badge: "出发 & 补电", tone: "default",
+              title: "尔湾 90% 满电出发 → Barstow / Baker 超充",
+              summary: "全程约 270 英里，走 I-15 北上。冬季去往维加斯的车流较大，中途停一次 Barstow 或 Baker 超充即可，务必使用车机导航去超充以触发电池预热。",
+              bullets: ["建议留足 15% 余电进站；充到 80% 即可走人，速度最快", "橙县段关闭收费路段选项；如走过收费路及时告知王总线上缴费"],
+              phrases: [
+                { tag: "租借/车辆", zh: "我需要检查下胎压。", en: "I need to check the tire pressure before heading into the desert." }
+              ]
+            },
+            {
+              id: "d1-n2", time: "15:00 PST", badge: "酒店入住", tone: "peak",
+              title: "Mandalay Bay 入住 + 逛 Strip 与百乐宫喷泉",
+              summary: "Mandalay Bay、Luxor 和 Excalibur 之间有免费轻轨连接；去百乐宫音乐喷泉打车约 10 分钟。自助停车约 $20/24h（含 MGM 其他物业进出权限，The Edit $100 不抵停车与度假村费）。",
+              pois: [
+                {
+                  name: "Mandalay Bay Resort and Casino", photo: "assets/southwest/vegas-strip.jpg",
+                  address: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", phone: "(702) 632-7777",
+                  note: "代客泊车处有 1 个 Tesla 慢充，主行程建议次日晚间找市区超充补到 90%",
+                  mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", xhs: "拉斯维加斯 Mandalay Bay", ig: "mandalaybay"
+                }
+              ],
+              eat: [
+                "<b>Noodle Shop</b>（Mandalay Bay 内，粤式面食，人均 ~$25，周日到周四 11:00 至半夜）<span class='tag tag-river' style='margin-left:4px;'>The Edit $100</span>",
+                "酒店内还可问清 <b>KUMI</b>（日料）、<b>Border Grill</b>（墨餐）、<b>StripSteak</b>（牛排）哪些支持记房账抵扣 $100",
+                "备选：<b>Din Tai Fung</b>（ARIA 内，打车约 10 分钟，晚餐 16:00–22:00，不接受订位，不可用额度）"
+              ],
+              phrases: [
+                { tag: "The Edit", zh: "我通过 The Edit 预订，请问 $100 餐饮额度适用哪些餐厅？", en: "I booked through The Edit by Chase Travel. Which restaurants qualify for the $100 property credit when charged to the room?" },
+                { tag: "停车", zh: "请问 MGM Pearl 会员是否免自助停车费？", en: "Does MGM Rewards Pearl status waive the daily self-parking fee for this stay?" }
+              ]
+            }
+          ]
+        },
+        {
+          code: "D2", dateStr: "2026-12-23", shortDate: "12/23 周三", theme: "胡佛水坝与秀", cityIndex: 0,
+          title: "拉斯维加斯（胡佛水坝 + 演出夜）",
+          routeLabel: "不赶路 · PST (UTC-8)",
+          baselineNote: "白天轻逛胡佛水坝（单程 45 分钟），晚上用 CSR StubHub $150 额度看秀，睡前超充补至 90%。",
+          cover: "assets/southwest/hoover-dam.jpg",
+          droneStatus: "禁飞/需授权", droneTone: "rose",
+          bed: "Mandalay Bay（第 2 晚）",
+          routeUrl: "https://www.google.com/maps/dir/Mandalay+Bay,+Las+Vegas,+NV/Hoover+Dam+Overlook/Mandalay+Bay,+Las+Vegas,+NV",
+          routeStops: [
+            { step: "1 · 酒店", leg: "起点", title: "Mandalay Bay 出发", note: "白天往返约 70 mi，无续航压力", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "2 · 景点", leg: "~45 min", hl: true, title: "胡佛水坝 / 跨河大桥步道", note: "推荐先走 Mike O'Callaghan–Pat Tillman Bridge 观景", mapQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "3 · 超充", leg: "睡前", ev: true, title: "维加斯市区 V3 超充", note: "充到 90% 停回酒店，明早直接上路", mapQuery: "Tesla Supercharger, Las Vegas, NV", fromQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV" }
+          ],
+          checklist: [
+            { id: "d2-c1", tag: "CSR 羊毛", tone: "canyon", text: "买演出票前务必先在 Chase Benefits / Offers 点击激活 StubHub $150 额度！" },
+            { id: "d2-c2", tag: "CSR 餐饮", tone: "amber", text: "先查 12/12 Ocean 48 账单是否已抵扣下半年 $150 Exclusive Tables 餐饮额度" },
+            { id: "d2-c3", tag: "超充", tone: "river", text: "今晚在市区超充补到 90%，明天平安夜出发少排一次队" }
+          ],
+          timeline: [
+            {
+              id: "d2-n1", time: "10:00 PST", badge: "日间短途", tone: "default",
+              title: "胡佛水坝与跨河大桥观景台",
+              summary: "单程约 45 分钟，冬季气温约 2°C – 8°C，桥面风大记得带防风外套。胡佛水坝本身及周边联邦设施禁飞无人机。",
+              pois: [
+                {
+                  name: "Hoover Dam & Memorial Bridge", photo: "assets/southwest/hoover-dam.jpg",
+                  address: "US-93, Boulder City, NV 89005",
+                  note: "大桥人行步道俯瞰大坝机位最佳，停车免费（坝顶停车场收费 $10）",
+                  mapQuery: "Mike O'Callaghan–Pat Tillman Memorial Bridge, NV", xhs: "胡佛水坝 拍照", ig: "hooverdam"
+                }
+              ]
+            },
+            {
+              id: "d2-n2", time: "17:30 PST", badge: "晚餐 & 演出", tone: "peak",
+              title: "晚饭 + StubHub $150 维加斯演出",
+              summary: "圣诞前一周 Strip 人流量大，演出票与晚餐都提前锁好，开演前 45 分钟出发避免堵车。演出结束顺路去市区 V3 超充补到 90%。",
+              eat: [
+                "<b>Lotus of Siam（Flamingo 店）</b>泰北菜，人均 ~$30，午餐 11:30–16:00、晚餐 16:00–21:45，距 Strip 约 10 分钟车程 <span class='tag tag-river' style='margin-left:4px;'>CSR 餐饮额度</span>",
+                "<b>StripSteak / KUMI</b>（Mandalay Bay 内，把第一晚没用完的 $100 餐饮额度花完）<span class='tag tag-canyon' style='margin-left:4px;'>The Edit $100</span>",
+                "<b>Carbone</b>（ARIA 内，意式，人均 ~$100，晚餐 17:00–22:00，需在 MGM 官网订位）"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D3", dateStr: "2026-12-24", shortDate: "12/24 平安夜", theme: "锡安 Watchman", cityIndex: 1,
+          title: "维加斯 → 锡安（优化版：囤粮 + Watchman 日落）",
+          routeLabel: "约 160 mi · 2.5–3h · 进犹他快 1h (MST)",
+          baselineNote: "已优化：取消原计划赶东门 Canyon Overlook（避免走两遍回头路），改在 18:00 关门前囤好两天饮食，傍晚轻松看 Watchman 日落。",
+          cover: "assets/southwest/zion-canyon.jpg",
+          droneStatus: "严格禁飞", droneTone: "rose",
+          bed: "Holiday Inn La Verkin - Zion Park",
+          routeUrl: "https://www.google.com/maps/dir/Mandalay+Bay,+Las+Vegas,+NV/1835+S+Convention+Center+Dr,+St+George,+UT/Walmart+Supercenter,+Hurricane,+UT/Holiday+Inn+La+Verkin+-+Zion+Park/Watchman+Trailhead,+Zion+National+Park",
+          routeStops: [
+            { step: "1 · 出发", leg: "08:30 PST", title: "Mandalay Bay 满电出发", note: "进犹他州时钟拨快 1 小时，预留时间余量", mapQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "2 · 超充", leg: "~120 mi", ev: true, title: "St. George 超充 (250kW)", note: "Convention Center Dr 最快，可先去 Mesquite 备选", mapQuery: "1835 S Convention Center Dr, St George, UT 84790", fromQuery: "3950 S Las Vegas Blvd, Las Vegas, NV 89119" },
+            { step: "3 · 补给", leg: "~18 mi", hl: true, title: "Hurricane Walmart 囤粮", note: "平安夜 18:00 关门，圣诞当天全天不开！", mapQuery: "Walmart Supercenter, Hurricane, UT", fromQuery: "1835 S Convention Center Dr, St George, UT 84790" },
+            { step: "4 · 酒店", leg: "~5 mi", title: "Holiday Inn La Verkin", note: "酒店有 4 个 Tesla 慢充位，连续两晚插着过夜", mapQuery: "186 E 500 N, La Verkin, UT 84745", fromQuery: "Walmart Supercenter, Hurricane, UT" },
+            { step: "5 · 日落", leg: "~22 mi", hl: true, title: "Watchman Trail 日落", note: "游客中心旁好停车，17:20 MST 日落俯瞰峡谷红光", mapQuery: "Watchman Trailhead, Springdale, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" }
+          ],
+          checklist: [
+            { id: "d3-c1", tag: "年卡精算", tone: "canyon", text: "进锡安门口出示美国驾照/绿卡/护照买 $80 居民年卡（比非居民 $250 省一大笔），通刷大峡谷+塞多纳" },
+            { id: "d3-c2", tag: "关键关门", tone: "rose", text: "Hurricane Walmart 平安夜 18:00 关门、12/25 不开，务必买齐 12/24 晚 – 12/25 全天早午晚餐与饮用水" },
+            { id: "d3-c3", tag: "时差", tone: "river", text: "进犹他后比加州快 1 小时（MST UTC-7），今晚酒店 4 个 Tesla 慢充位尽早占位充电" },
+            { id: "d3-c4", tag: "餐饮电话", tone: "amber", text: "Springdale 餐馆均未公布平安夜时间，出门前致电确认营业" }
+          ],
+          timeline: [
+            {
+              id: "d3-n1", time: "08:30 PST", badge: "跨州 & 超充", tone: "default",
+              title: "维加斯出发 → St. George 250kW 超充 → Walmart 囤粮",
+              summary: "走 I-15 东北上穿 Virgin River Gorge 峡谷景观路进入犹他（时间跳快 1 小时为 MST）。St. George Convention Center Dr 有 250kW 超充，顺路在 Hurricane 的 Walmart 一次买齐圣诞两天食物、热饮与零食。",
+              callout: { tone: "warn", text: "平安夜 Walmart 18:00 准时关门，圣诞当天全关！不要先去锡安再折返买菜。" }
+            },
+            {
+              id: "d3-n2", time: "14:30 MST", badge: "入住 & 日落", tone: "peak",
+              title: "入住 La Verkin → Watchman Trail 峡谷日落",
+              summary: "放好行李顺便把车插上酒店 Tesla 慢充位（若满位可晚间再挪）。随后驱车 25–30 分钟到游客中心，走轻松好停车的 Watchman Trail（约 3.3 mi 往返，也可走到一半观景台折返）看 17:20 MST 的 Watchman 峰金光。Canyon Overlook 已挪至 12/26 上午顺路走，省下约 1.5 小时回头路！",
+              pois: [
+                {
+                  name: "The Watchman & Zion Canyon", photo: "assets/southwest/zion-canyon.jpg",
+                  address: "1 Zion Park Blvd, Springdale, UT 84767",
+                  note: "12/24–25 无园区班车，可私家车直开峡谷观景路，下午游客中心停车位宽裕",
+                  mapQuery: "Watchman Trailhead, Springdale, UT", xhs: "锡安 Watchman 日落", ig: "zionnps"
+                }
+              ],
+              eat: [
+                "<span style='color:var(--accent-amber); font-weight:700;'>平安夜营业时间需提前致电确认（下面为平时时间）：</span>",
+                "<b>Zion Canyon Brew Pub</b>（公园南门，美式啤酒馆，人均 ~$30，平时 11:30–22:00）",
+                "<b>Thai Sapa</b>（Springdale，泰式，平时 11:30–20:30）",
+                "<b>Bit & Spur</b>（Springdale，墨/西南菜，平时 16:00–21:00，历年偶有 12 月停业）",
+                "<b>Stagecoach Grille</b>（La Verkin 离酒店最近，美式，平时周四 8:00–21:00）"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D4", dateStr: "2026-12-25", shortDate: "12/25 圣诞", theme: "锡安主峡谷", cityIndex: 1,
+          title: "锡安国家公园（私家车最后一天窗口）",
+          routeLabel: "酒店到园 30min · 自己开车进峡谷 · MST",
+          baselineNote: "卡位神时机：12/26–1/2 锡安恢复强制班车并禁私家车入主峡谷，今天是圣诞前最后一天可自驾直达 The Narrows 入口。",
+          cover: "assets/southwest/zion-narrows.jpg",
+          droneStatus: "严格禁飞", droneTone: "rose",
+          bed: "Holiday Inn La Verkin（第 2 晚）",
+          routeUrl: "https://www.google.com/maps/dir/186+E+500+N,+La+Verkin,+UT/Temple+of+Sinawava,+Zion+National+Park/Zion+Lodge,+UT",
+          routeStops: [
+            { step: "1 · 酒店", leg: "07:20 MST", title: "Holiday Inn La Verkin 出发", note: "务必早进园，避免停车场满后临时封路", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
+            { step: "2 · 终点", leg: "~35 min", hl: true, title: "Temple of Sinawava / Riverside Walk", note: "沿河走到底即为 The Narrows 入口", mapQuery: "Temple of Sinawava, Springdale, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" },
+            { step: "3 · 园内餐", leg: "~10 min", hl: true, title: "Zion Lodge Red Rock Grill", note: "圣诞当天唯一稳定营业（11:00–20:00 三道式）", mapQuery: "Zion Lodge, Springdale, UT", fromQuery: "Temple of Sinawava, Springdale, UT" }
+          ],
+          checklist: [
+            { id: "d4-c1", tag: "抢车位", tone: "rose", text: "08:00 前驶过 Canyon Junction！车位满时 NPS 会临时关闭观景路入口" },
+            { id: "d4-c2", tag: "圣诞晚餐", tone: "canyon", text: "先打 833-778-9290 预订 Zion Lodge Red Rock Grill 圣诞三道式晚餐（11:00–20:00）" },
+            { id: "d4-c3", tag: "防滑", tone: "river", text: "带冰爪鞋套走 Emerald Pools；不租干式防水服勿贸然下水 The Narrows" },
+            { id: "d4-c4", tag: "充电", tone: "pine", text: "Springdale / La Verkin 无超充，今晚务必在酒店慢充补满到 95%–100%" }
+          ],
+          timeline: [
+            {
+              id: "d4-n1", time: "07:20 MST", badge: "黄金窗口", tone: "peak",
+              title: "早进园自驾 Scenic Drive → Riverside Walk / Emerald Pools",
+              summary: "12/25 当天主峡谷无强制班车，私家车可直接开到最深处 Temple of Sinawava。沿平缓的 Riverside Walk 走进 The Narrows 入口；冬季溪水刺骨，如不下水在岸边拍照折返即可，再挑一条 Emerald Pools 轻松步道。",
+              pois: [
+                {
+                  name: "Riverside Walk & The Narrows", photo: "assets/southwest/zion-narrows.jpg",
+                  address: "Zion Canyon Scenic Dr, Springdale, UT 84767",
+                  note: "若走 Angels Landing 必须提前抽签拿许可，不走可忽略",
+                  mapQuery: "Temple of Sinawava, Springdale, UT", xhs: "锡安国家公园 冬天 Narrows", ig: "thenarrowszion"
+                }
+              ],
+              callout: { tone: "ok", text: "今晚从 12/25 晚上起插好酒店慢充到 95%–100%，不过哪怕被占满，明天 Kanab 也已开通 325kW V4 超充！" }
+            },
+            {
+              id: "d4-n2", time: "12:00 / 17:00 MST", badge: "圣诞餐饮", tone: "warn",
+              title: "园内 Zion Lodge 圣诞大餐 + Walmart 备粮兜底",
+              summary: "圣诞当天春田镇大部分独立餐厅歇业，唯有园内 Zion Lodge 的 Red Rock Grill 传统开放节日三道式菜单（11:00–20:00）。务必提前订位并用 12/24 买的零食/熟食兜底。",
+              eat: [
+                "<b>Red Rock Grill（Zion Lodge 园内）</b>传统圣诞日 11:00–20:00 供应三道式大餐（Prime Rib / 烤猪肉 / 火腿），建议致电 <b>833-778-9290</b> 或 zionlodge.com 核实订位",
+                "<b>Zion Canyon Brew Pub / Thai Sapa / Stagecoach Grille</b>：均需出发前致电确认圣诞是否开门"
+              ],
+              phrases: [
+                { tag: "订位", zh: "请问圣诞节当天有 17:00 的位子吗？", en: "Do you still have a table available for Christmas Day dinner around 5 PM?" }
+              ]
+            }
+          ]
+        },
+        {
+          code: "D5", dateStr: "2026-12-26", shortDate: "12/26 周六", theme: "佩吉双绝", cityIndex: 2,
+          title: "锡安东门顺路 Canyon Overlook → 佩吉",
+          routeLabel: "约 120 mi · 2.5h · 全程统一 MST",
+          baselineNote: "已优化：退房翻越锡安–卡梅尔公路与隧道，顺路走 Canyon Overlook（零回头路！），午后羚羊谷 + 马蹄湾日落。",
+          cover: "assets/southwest/antelope-canyon.jpg",
+          droneStatus: "严格禁飞", droneTone: "rose",
+          bed: "Best Western View of Lake Powell 或 Lake Powell Resort",
+          routeUrl: "https://www.google.com/maps/dir/186+E+500+N,+La+Verkin,+UT/Canyon+Overlook+Trailhead,+UT/352+S+250+E,+Kanab,+UT/Lower+Antelope+Canyon,+Page,+AZ/Horseshoe+Bend,+Page,+AZ",
+          routeStops: [
+            { step: "1 · 退房", leg: "07:30 MST", title: "La Verkin 满电出发", note: "翻东侧山路谨慎使用 Autopilot/FSD", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
+            { step: "2 · 顺路", leg: "~38 min", hl: true, title: "Canyon Overlook Trail", note: "出隧道即到，1 mi 往返看松树弯道，零回头路！", mapQuery: "Canyon Overlook Trailhead, Mount Carmel Junction, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" },
+            { step: "3 · V4备充", leg: "~38 mi", ev: true, title: "Kanab 超充（325kW V4 新站）", note: "Honey's Marketplace 8 桩，若酒店没充饱随时补电", mapQuery: "352 S 250 E, Kanab, UT 84741", fromQuery: "Canyon Overlook Trailhead, Mount Carmel Junction, UT" },
+            { step: "4 · 羚羊谷", leg: "~73 mi", hl: true, title: "下羚羊谷 / Canyon X", note: "提前 30–45 分钟签到，严禁非透明背包", mapQuery: "Indian Route 222, Page, AZ 86040", fromQuery: "352 S 250 E, Kanab, UT 84741" },
+            { step: "5 · 日落", leg: "~10 min", hl: true, title: "马蹄湾 Horseshoe Bend", note: "市政停车 $10（年卡不免），17:15 MST 日落", mapQuery: "Horseshoe Bend, Page, AZ 86040", fromQuery: "Indian Route 222, Page, AZ 86040" },
+            { step: "6 · 过夜超充", leg: "~5 mi", ev: true, title: "Page Courtyard 超充 (150kW)", note: "晚间充到 90%–95%，迎接明天最长 280 mi", mapQuery: "600 Clubhouse Dr, Page, AZ 86040", fromQuery: "Horseshoe Bend, Page, AZ 86040" }
+          ],
+          checklist: [
+            { id: "d5-c1", tag: "透明袋", tone: "rose", text: "羚羊谷严格执行 Clear Bag Policy：双肩包/相机包/三脚架/水袋包一律留车里！" },
+            { id: "d5-c2", tag: "停车费", tone: "amber", text: "马蹄湾停车 $10/车，国家公园年卡不适用；来回徒步约 1.5 英里注意保暖" },
+            { id: "d5-c3", tag: "超充", tone: "river", text: "今晚务必在 Page Courtyard（8 桩 150kW）充到 90%–95%，明天 07:00 准时走" }
+          ],
+          timeline: [
+            {
+              id: "d5-n1", time: "08:15 MST", badge: "动线去重亮点", tone: "peak",
+              title: "穿隧道顺路走 Canyon Overlook Trail",
+              summary: "退房后走 US-9 东出锡安隧道，隧道口右手边小停车场即 Canyon Overlook。往返约 1 英里、耗时 45 分钟，晨光照在 Pine Creek 弯道红岩上非常立体，且比原方案 12/24 专门跑两遍省力得多。下山后若电量偏低，可在刚开通的 Kanab V4 超充（8 桩 325kW）快速补 10 分钟。",
+              pois: [
+                {
+                  name: "Canyon Overlook Trail", photo: "assets/southwest/canyon-overlook.jpg",
+                  address: "Zion-Mount Carmel Hwy, UT",
+                  note: "小停车场早到好停；冬季背阴石阶可能结暗冰，套上防滑冰爪更稳",
+                  mapQuery: "Canyon Overlook Trailhead, Mount Carmel Junction, UT", xhs: "锡安 Canyon Overlook", ig: "canyonoverlook"
+                }
+              ]
+            },
+            {
+              id: "d5-n2", time: "12:00 – 17:15 MST", badge: "核心景点", tone: "peak",
+              title: "下羚羊谷 / Canyon X → 马蹄湾日落",
+              summary: "冬季太阳高度角低，上羚羊谷无标志性正午光束；更推荐层次丰富、价格更友好的下羚羊谷（Ken's / Dixie's）或人更少的 Canyon X，选 11:30–13:30 场次光线柔和且相对暖和。下午顺路去 Glen Canyon 大坝观景台，16:15 前抵达马蹄湾看 17:15 MST 日落。",
+              pois: [
+                {
+                  name: "Lower Antelope Canyon (Ken's / Dixie's)", photo: "assets/southwest/antelope-canyon.jpg",
+                  address: "Indian Route 222, Page, AZ 86040", phone: "(928) 645-6997",
+                  note: "冬季团期 08:45–15:30 左右，提前 30–45 min 签到；只准带透明袋或口袋随身物",
+                  mapQuery: "Ken's Tours Lower Antelope Canyon, Page, AZ", xhs: "下羚羊谷 冬天", ig: "lowerantelopecanyon"
+                },
+                {
+                  name: "Horseshoe Bend 马蹄湾", photo: "assets/southwest/horseshoe-bend.jpg",
+                  address: "US-89, Page, AZ 86040",
+                  note: "停车费 $10；严禁飞无人机（Glen Canyon NRA 与纳瓦霍土地均禁飞）",
+                  mapQuery: "Horseshoe Bend, Page, AZ 86040", xhs: "马蹄湾 日落 冬天", ig: "horseshoebend"
+                }
+              ],
+              eat: [
+                "<b>Big John's Texas BBQ</b>（烧烤，人均 $20–30，周三到周日 11:00–20:00，不接受订位）",
+                "<b>Blue Buddha Sushi Lounge</b>（寿司，周二到周六 17:00–21:00）",
+                "<b>El Tapatio</b>（墨西哥菜，周六 10:00–23:00）",
+                "<b>Mandarin Gourmet</b>（中餐，平时每天 11:00–21:30）"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D6", dateStr: "2026-12-27", shortDate: "12/27 周日", theme: "纪念碑谷+东门", cityIndex: 3,
+          title: "佩吉 → 阿甘点 → 纪念碑谷 → 大峡谷东门日落",
+          routeLabel: "约 280 mi · 6h · 全程最长一天 · MST",
+          baselineNote: "重大重构：原 08:00 发车 + Goulding's 堂食 + 死磕 90% 充电必错过东门关塔！现改为 07:00 发车 + 补阿甘点 + Kayenta 充至 85% 赶 15:30 登塔看日落。",
+          cover: "assets/southwest/forrest-gump.jpg",
+          droneStatus: "严格禁飞", droneTone: "rose",
+          bed: "大峡谷园内 Yavapai Lodge",
+          routeUrl: "https://www.google.com/maps/dir/Page,+AZ/Forrest+Gump+Point,+UT/Monument+Valley+Visitor+Center/Kayenta+Supercharger,+AZ/Cameron+Trading+Post,+AZ/Desert+View+Watchtower,+AZ/Yavapai+Lodge,+Grand+Canyon+Village,+AZ",
+          routeStops: [
+            { step: "1 · 早发车", leg: "07:00 MST", hl: true, title: "佩吉 90%+ 准时发车", note: "取消坐下来吃早饭，打包快餐在车上吃", mapQuery: "Page, AZ" },
+            { step: "2 · 补漏点", leg: "~125 mi", hl: true, title: "Forrest Gump Point 阿甘点", note: "US-163 MM13，09:10 顺光机位！拍照留足安全距离", mapQuery: "Forrest Gump Point, Mexican Hat, UT", fromQuery: "Page, AZ" },
+            { step: "3 · 导览团", leg: "~14 mi", hl: true, title: "纪念碑谷游客中心", note: "冬季 08:00–17:00（14:30 停进），报 1.5–2h 纳瓦霍导览团", mapQuery: "Monument Valley Navajo Tribal Park Visitor Center", fromQuery: "Forrest Gump Point, Mexican Hat, UT" },
+            { step: "4 · 快充", leg: "~24 mi", ev: true, title: "Kayenta 超充 (250kW)", note: "充至 85% 约 25–30 min 即走，勿死磕 95% 涓流", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
+            { step: "5 · 顺路餐", leg: "~76 mi", title: "Cameron Trading Post", note: "快手 Navajo Taco；Desert View 冬天无餐饮", mapQuery: "Cameron Trading Post, Cameron, AZ", fromQuery: "Tesla Supercharger, Kayenta, AZ" },
+            { step: "6 · 登塔日落", leg: "~31 mi", hl: true, title: "东门 Desert View 瞭望塔", note: "15:30 前到！15:40 发末批免费限流票，16:00 关楼上", mapQuery: "Desert View Watchtower, Grand Canyon, AZ", fromQuery: "Cameron Trading Post, Cameron, AZ" },
+            { step: "7 · 酒店/超充", leg: "~25 mi", ev: true, title: "Yavapai Lodge / Tusayan 超充", note: "天黑注意路边鹿群；Tusayan 有 12 桩超充", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" }
+          ],
+          checklist: [
+            { id: "d6-c1", tag: "P0 时间线", tone: "rose", text: "07:00 必须出发！Desert View 瞭望塔约 15:40 发完最后限流票、16:00 关楼上、17:00 关商店" },
+            { id: "d6-c2", tag: "保护借车", tone: "canyon", text: "纪念碑谷 17 英里谷底为搓板坑洼土路，绝不开王总的 Model Y 下谷，改报纳瓦霍导游团" },
+            { id: "d6-c3", tag: "高效充电", tone: "river", text: "Kayenta（8 桩 250kW）充到 85% 即走（到东门+Yavapai 约 152 mi 够用且省 15–20 min）" },
+            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "Desert View 开往 Yavapai Lodge（约 25 mi）日落后无路灯，减速防鹿群与麋鹿蹿出" }
+          ],
+          timeline: [
+            {
+              id: "d6-n1", time: "07:00 – 12:00 MST", badge: "补阿甘点 + 谷底团", tone: "peak",
+              title: "07:00 出发 → 阿甘点打卡 → 纪念碑谷纳瓦霍导览团",
+              summary: "早上 06:30 佩吉打包早餐（如 Ranch House Grille 外带或酒店早餐），07:00 准点发车。约 09:10 到阿甘正传拍摄点（US-163 Mile Marker 13，原路书漏掉的经典公路机位），09:45 到游客中心报 1.5–2 小时纳瓦霍导游团进谷（门票约 $8/人，年卡不免）。",
+              pois: [
+                {
+                  name: "Forrest Gump Point (US-163)", photo: "assets/southwest/forrest-gump.jpg",
+                  address: "US-163 Scenic, Mile Marker 13, UT",
+                  note: "路边停稳再下车拍照，切勿站在快车道中央长时间滞留",
+                  mapQuery: "Forrest Gump Point, Mexican Hat, UT", xhs: "阿甘正传点 纪念碑谷", ig: "forrestgumppoint"
+                }
+              ]
+            },
+            {
+              id: "d6-n2", time: "12:30 – 17:30 MST", badge: "关键赶点", tone: "warn",
+              title: "Kayenta 快充 85% → Cameron 简餐 → 东门 Desert View 日落",
+              summary: "取消绕路去 Goulding's 坐下来吃午饭。12:30 在 Kayenta 超充（8 桩 250kW）充到 85% 同步快餐解决，经 Tuba City、Cameron 一路爬升至海拔 7,000 ft 以上（中间无超充）。务必争取 15:30 前到达 Desert View 抢登塔免费限流票，静等 17:21 MST 日落，然后慢速开 35 分钟去 Yavapai Lodge 入住。",
+              pois: [
+                {
+                  name: "Desert View Watchtower", photo: "assets/southwest/desert-view.jpg",
+                  address: "Desert View Dr, Grand Canyon, AZ",
+                  note: "冬季商店 09:00–17:00，上层观景台 09:00–16:00（同时限流 25 人）",
+                  mapQuery: "Desert View Watchtower, Grand Canyon, AZ", xhs: "大峡谷 东门 Desert View 日落", ig: "desertviewwatchtower"
+                }
+              ],
+              callout: { tone: "warn", text: "Desert View 餐厅与小超市冬季全关！路上务必在 Cameron Trading Post（07:00–21:00）吃或打包热食。" },
+              eat: [
+                "早饭：<b>Ranch House Grille</b> 打包外带（佩吉，每天 06:00–14:00）或酒店免费早",
+                "午饭：<b>Kayenta 快餐</b> 或顺路 <b>Cameron Trading Post</b>（纳瓦霍炸饼塔可，冬季 07:00–21:00）",
+                "晚饭：去 Tusayan（距园内约 15 分钟）吃 <b>Plaza Bonita</b>（墨餐）或 <b>Big E Steakhouse</b>（15:00–22:00），顺路在 Tusayan 12 桩超充补电"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D7", dateStr: "2026-12-28", shortDate: "12/28 周一", theme: "大峡谷南缘", cityIndex: 4,
+          title: "大峡谷南缘深度日（晴好窗口）",
+          routeLabel: "园内短途 · 海拔约 7,000 ft · MST",
+          baselineNote: "天气极佳（大部晴朗，-4°C ~ 5°C）。冬季 Hermit Road 对私家车开放，Arizona Steakhouse 与 Yavapai 主餐厅冬季关闭。",
+          cover: "assets/southwest/grand-canyon-rim.jpg",
+          droneStatus: "严格禁飞", droneTone: "rose",
+          bed: "Yavapai Lodge（第 2 晚）",
+          routeUrl: "https://www.google.com/maps/dir/11+Yavapai+Lodge+Rd,+Grand+Canyon+Village,+AZ/Mather+Point,+Grand+Canyon,+AZ/Hopi+Point,+Grand+Canyon,+AZ/El+Tovar+Hotel,+Grand+Canyon,+AZ",
+          routeStops: [
+            { step: "1 · 日出", leg: "~5 min", hl: true, title: "Mather Point 日出", note: "07:38 MST 日出，提前 25 min 到；气温约 -4°C", mapQuery: "Mather Point, Grand Canyon Village, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
+            { step: "2 · 步道路线", leg: "步行", title: "Rim Trail → Yavapai 地质博物馆", note: "平缓无雪易走，博物馆室内暖和视野绝佳", mapQuery: "Yavapai Geology Museum, Grand Canyon, AZ", fromQuery: "Mather Point, Grand Canyon Village, AZ" },
+            { step: "3 · 日落", leg: "~15 min", hl: true, title: "Hermit Road → Hopi Point", note: "冬季私家车开放（限 22 ft 以下），17:22 MST 日落", mapQuery: "Hopi Point, Grand Canyon, AZ", fromQuery: "Yavapai Geology Museum, Grand Canyon, AZ" },
+            { step: "4 · 晚饭/超充", leg: "~15 min", ev: true, title: "El Tovar 晚饭 / Tusayan 超充", note: "明早去塞多纳前今晚先补到 80%+", mapQuery: "Tesla Supercharger, Tusayan, AZ", fromQuery: "Hopi Point, Grand Canyon, AZ" }
+          ],
+          checklist: [
+            { id: "d7-c1", tag: "保暖", tone: "canyon", text: "清晨 Mather Point 约 -4°C 且风大，戴齐抓绒帽、手套、防风羽绒与暖宝宝" },
+            { id: "d7-c2", tag: "晚餐订位", tone: "amber", text: "今晚核心用餐 El Tovar Dining Room（16:30–21:00），如未订上改去 Harvey House Café" },
+            { id: "d7-c3", tag: "备战明日雪", tone: "rose", text: "睡前查 az511.gov 确认明天 Flagstaff / AZ-89A 是否降雪结冰（12/29 预报有小到中雪）" },
+            { id: "d7-c4", tag: "充电", tone: "river", text: "去 Tusayan（12 桩）或 Williams 补电，明早出发电量不低于 60%" }
+          ],
+          timeline: [
+            {
+              id: "d7-n1", time: "07:10 – 17:30 MST", badge: "全景日出日落", tone: "peak",
+              title: "Mather Point 日出 → South Kaibab 轻徒步 → Hermit Road 日落",
+              summary: "早上 07:10 到 Mather Point 看 07:38 MST 日出。想体验下谷步行，可搭免费蓝/橙线去 South Kaibab 走到 Ooh Aah Point（约 1.8 mi 往返，冬季上段台阶容易结冰，套冰爪极稳；注：谷底 Phantom Ranch 饮水维修关闭）。下午自驾 Hermit Road 到 Hopi Point 看 17:22 日落。",
+              pois: [
+                {
+                  name: "Hopi Point & Mather Point", photo: "assets/southwest/grand-canyon-rim.jpg",
+                  address: "Grand Canyon Village, AZ 86023",
+                  note: "园区路面冬季撒煤渣不撒盐，留意前车碎石保持车距",
+                  mapQuery: "Hopi Point, Grand Canyon, AZ", xhs: "大峡谷南缘 冬天 日出 Hopi Point", ig: "grandcanyonnps"
+                }
+              ]
+            },
+            {
+              id: "d7-n2", time: "18:00 MST", badge: "园内餐饮", tone: "default",
+              title: "El Tovar / Harvey House Café 晚餐",
+              summary: "Arizona Steakhouse 与 Yavapai 主餐厅冬季均关门（Yavapai 仅留咖啡 07:00–12:00 和 Tavern 酒吧 16:00–20:00）。园内正餐首选 El Tovar（需订位）或 Harvey House Café（不用订）。",
+              eat: [
+                "<b>El Tovar Dining Room</b>（园内最佳，人均 $50–70，晚餐 16:30–21:00，电话 (928) 638-2631 ext.6432）",
+                "<b>Harvey House Café</b>（Bright Angel Lodge，人均 ~$20，早餐 06:30–10:00，午晚 11:00–20:00，免订位）",
+                "<b>Maswik Food Court</b>（07:00–20:00，Pizza Pub 16:00–21:00）"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D8", dateStr: "2026-12-29", shortDate: "12/29 周二", theme: "塞多纳航拍", cityIndex: 5,
+          title: "大峡谷 → 塞多纳（雪天 Plan B + 圣诞接驳车）",
+          routeLabel: "约 115 mi · 2.5h · 统一 MST",
+          baselineNote: "双重预警：1) 预报南缘/Flagstaff 降雪，若 89A 结冰立即切换 I-17 → AZ-179；2) 圣诞周 Cathedral Rock 停车场关闭，须停 Park & Ride 坐 15 路接驳车。",
+          cover: "assets/southwest/sedona-cathedral.jpg",
+          droneStatus: "部分可飞", droneTone: "pine",
+          bed: "Oak Creek Terrace Resort",
+          routeUrl: "https://www.google.com/maps/dir/11+Yavapai+Lodge+Rd,+Grand+Canyon+Village,+AZ/Courtyard+Flagstaff+Supercharger,+AZ/1294+State+Route+179,+Sedona,+AZ/4548+N+State+Route+89A,+Sedona,+AZ",
+          routeStops: [
+            { step: "1 · 出发/查雪", leg: "08:30 MST", title: "查 az511.gov 决定路线", note: "无冰雪走 89A 峡谷；下雪结冰走 I-17 → AZ-179", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
+            { step: "2 · 超充", leg: "~78 mi", ev: true, title: "Flagstaff Courtyard (150kW)", note: "12 桩，在这里把电充够再下塞多纳！", mapQuery: "Tesla Supercharger, Flagstaff, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
+            { step: "3 · 接驳车", leg: "~30 mi", hl: true, title: "North SR 179 Park & Ride", note: "圣诞周 Cathedral Rock 封停车场，坐 15 路免费车", mapQuery: "1294 State Route 179, Sedona, AZ 86336", fromQuery: "Tesla Supercharger, Flagstaff, AZ" },
+            { step: "4 · Plan B", leg: "雪天推荐", alt: true, title: "AZ-179 红岩景观大道", note: "从 I-17 南下转 179 北上，迎面正对 Bell Rock 极稳", mapQuery: "Bell Rock Trailhead, Sedona, AZ" },
+            { step: "5 · 晚间慢充", leg: "~8 mi", ev: true, title: "The Collective Sedona (72kW)", note: "14 桩但较慢，晚饭前后补至 90% 备战回家", mapQuery: "7000 AZ-179, Sedona, AZ 86351", fromQuery: "1294 State Route 179, Sedona, AZ 86336" },
+            { step: "6 · 酒店", leg: "~10 mi", title: "Oak Creek Terrace Resort", note: "注意峡谷段冬季湿滑，慢行入住", mapQuery: "4548 N State Route 89A, Sedona, AZ 86336", fromQuery: "7000 AZ-179, Sedona, AZ 86351" }
+          ],
+          checklist: [
+            { id: "d8-c1", tag: "P0 雪天备选", tone: "rose", text: "12/29 预报南缘与 Flagstaff 有小到中雪！89A 发卡弯结冰时禁开 FSD，直接改走 I-17 → AZ-179" },
+            { id: "d8-c2", tag: "P0 接驳车", tone: "amber", text: "12/17–1/3 每天 07:00–17:30 运行 Sedona Shuttle，Cathedral Rock 需停 1294 SR 179 换乘 15 路" },
+            { id: "d8-c3", tag: "P0 航拍红线", tone: "rose", text: "Bell Rock / Courthouse Butte 属联邦荒野区 Munds Mountain Wilderness，严禁起降或飞越！" },
+            { id: "d8-c4", tag: "超充策略", tone: "river", text: "塞多纳超充只有 72kW 较慢，先在 Flagstaff（150kW）充到 85%+ 更省时间" }
+          ],
+          timeline: [
+            {
+              id: "d8-n1", time: "08:30 – 12:00 MST", badge: "路线决策", tone: "warn",
+              title: "大峡谷 → Flagstaff 超充 → AZ-89A（或雪天 I-17/AZ-179）",
+              summary: "Open-Meteo 显示 12/29 大峡谷南缘与高海拔 Flagstaff 存在降雪窗口（-3.4°C ~ 4.9°C），塞多纳市区为小雨。出发前打开 az511.gov：若 89A Oak Creek Canyon 无积雪冰冻可走经典盘山景观路；若结冰降雪，立刻切换 Plan B（I-17 南下 → AZ-179 北上红岩景观大道），路面宽阔安全且视觉震撼。",
+              callout: { tone: "warn", text: "塞多纳 72kW 慢桩效率低，离开 Flagstaff 前尽量把电补到 85% 以上！" }
+            },
+            {
+              id: "d8-n2", time: "13:00 – 17:30 MST", badge: "接驳 + 合法航拍", tone: "peak",
+              title: "Cathedral Rock（接驳车）+ 非荒野国家森林航拍 + Airport Mesa 日落",
+              summary: "圣诞周期间 Cathedral Rock 步道停车场封闭，免费停在 North SR 179 Park & Ride（1294 SR 179）坐 15 路免费接驳车（每 15 分钟一班）。若天气允许飞无人机，请避开 Bell Rock 所在的 Munds Mountain Wilderness、市区公园及 Airport Mesa（紧邻 KSEZ 机场），改至西侧 Dry Creek Rd 外围非荒野国家森林区域，用 Air Control/B4UFLY 确认 LAANC 限高。",
+              pois: [
+                {
+                  name: "Cathedral Rock（需换乘 15 路）", photo: "assets/southwest/sedona-cathedral.jpg",
+                  address: "1294 State Route 179, Sedona, AZ 86336（Park & Ride）", phone: "(928) 203-5152",
+                  note: "接驳车免费且免预约，最后回程约 17:00–17:30，看好时间",
+                  mapQuery: "1294 State Route 179, Sedona, AZ 86336", xhs: "塞多纳 Cathedral Rock 接驳车", ig: "cathedralrocksedona"
+                },
+                {
+                  name: "Bell Rock / Red Rock Scenic Byway (AZ-179)", photo: "assets/southwest/sedona-bell-rock.jpg",
+                  address: "Bell Rock Blvd, Sedona, AZ 86351",
+                  note: "属于 Munds Mountain Wilderness，严禁飞无人机！用国家森林年卡免费停车",
+                  mapQuery: "Bell Rock Trailhead, Sedona, AZ", xhs: "塞多纳 Bell Rock 日落", ig: "bellrocksedona"
+                }
+              ],
+              eat: [
+                "午饭：<b>Hideaway House</b>（意式露台看红岩，人均 $25–35，周二 11:00–20:30，可网订）",
+                "晚饭：<b>Elote Cafe</b>（网红墨餐，人均 $40–60，周二到周六 17:00 起，仅接受订位 (928) 203-0105）",
+                "备选：<b>Mariposa</b>（拉美烧烤风景绝佳，人均 $50+，周二午 11:00–14:00 / 晚 16:00–21:00）",
+                "亚洲菜：<b>Thai Spices</b>（泰式，周一到周六午晚餐）"
+              ]
+            }
+          ]
+        },
+        {
+          code: "D9", dateStr: "2026-12-30", shortDate: "12/30 周三", theme: "回尔湾与中餐", cityIndex: 5,
+          title: "塞多纳 → 北凤凰城亚洲餐 → Quartzsite → 尔湾",
+          routeLabel: "约 390 mi · 6h · 回加州赚 1h (PST)",
+          baselineNote: "已优化：取消原荒漠简餐方案，改沿 I-17 转 Loop 101 西绕城（避开凤凰城市中心拥堵），顺路在北凤凰城或傍晚罗兰岗吃热乎中餐！",
+          cover: "assets/southwest/sonoran-sunset.jpg",
+          droneStatus: "无需航拍", droneTone: "river",
+          bed: "回家 · 尔湾",
+          routeUrl: "https://www.google.com/maps/dir/4548+N+State+Route+89A,+Sedona,+AZ/Loop+101+Phoenix+AZ/350+Main+Event+Ln,+Quartzsite,+AZ/Irvine,+CA",
+          routeStops: [
+            { step: "1 · 出发", leg: "08:30 MST", title: "塞多纳出发沿 I-17 南下", note: "昨晚已补电，早出发趁白天过山路", mapQuery: "4548 N State Route 89A, Sedona, AZ 86336" },
+            { step: "2 · 午饭+超充", leg: "~115 mi", ev: true, hl: true, title: "北凤凰城 / Loop 101 西绕城", note: "避开市中心堵车！吃热乎中餐/日料/面食 + 快充", mapQuery: "Tesla Supercharger, Glendale, AZ", fromQuery: "4548 N State Route 89A, Sedona, AZ 86336" },
+            { step: "3 · 二次补电", leg: "~125 mi", ev: true, title: "Quartzsite 超充 (250kW)", note: "Main Event Ln 新站最快（亦可在 Indio 补电）", mapQuery: "350 Main Event Ln, Quartzsite, AZ 85346", fromQuery: "Tesla Supercharger, Glendale, AZ" },
+            { step: "4 · 晚饭中餐", leg: "~130 mi", hl: true, title: "Rowland Heights / Diamond Bar", note: "进加州赚回 1 小时！吃顿中餐再回尔湾", mapQuery: "Rowland Heights, CA", fromQuery: "350 Main Event Ln, Quartzsite, AZ 85346" },
+            { step: "5 · 到家", leg: "~28 mi", title: "Irvine 到家休息", note: "避开跨年夜房价高峰，12/31 安心跨年", mapQuery: "Irvine, CA", fromQuery: "Rowland Heights, CA" }
+          ],
+          checklist: [
+            { id: "d9-c1", tag: "还车收尾", tone: "canyon", text: "记下总里程/超充账单截图，与王总核对充电费用及洗车/清洁安排" },
+            { id: "d9-c2", tag: "避收费", tone: "river", text: "进加州橙县段再次确认 Avoid Tolls 已开启，避免误上 241/261/133/73" },
+            { id: "d9-c3", tag: "时差赚回", tone: "pine", text: "过科罗拉多河进加州拨慢 1 小时（PST），傍晚时间充裕" }
+          ],
+          timeline: [
+            {
+              id: "d9-n1", time: "08:30 MST – 18:30 PST", badge: "返程舒适节奏", tone: "peak",
+              title: "北凤凰城 / Loop 101 中餐补电 → Quartzsite V3 → 罗兰岗收官",
+              summary: "全程约 390 英里，按车机导航停两次超充。中午正好到北凤凰城 / Loop 101 沿线（走西绕城 Loop 101 转 I-10 West 可完美避开市区高峰），顺路吃顿热乎亚洲菜；下午在 Quartzsite Main Event Ln（250kW）或 Indio 补电。进加州时钟赚回 1 小时，可经 CA-60 在罗兰岗吃晚饭再回尔湾！",
+              pois: [
+                {
+                  name: "Quartzsite Main Event Ln Supercharger", photo: "assets/southwest/sonoran-sunset.jpg",
+                  address: "350 Main Event Ln, Quartzsite, AZ 85346",
+                  note: "高功率 V3/V4 大站；比 West Main St 老站更快",
+                  mapQuery: "350 Main Event Ln, Quartzsite, AZ 85346", xhs: "Quartzsite 超充", ig: "sonorandesert"
+                }
+              ],
+              eat: [
+                "午饭（北凤凰城 / Loop 101）：<b>George & Son's Asian Cuisine</b>、<b>Pei Wei</b> 或沿 Scottsdale Rd/Desert Ridge 选日料拉面",
+                "晚饭（回加州）：<b>Rowland Heights / Diamond Bar</b> 任意中餐火锅收官，离尔湾仅 30–35 分钟"
+              ]
+            }
+          ]
+        }
+      ],
+      csrCredits: [
+        { title: "The Edit $250 × 2", big: "用 1 笔", text: "给维加斯 Mandalay Bay 12/22–24（Chase Travel 筛 The Edit 选 Pay now 预付），送 $100 餐饮额度（不含小费/停车/度假村费）及双早。第 2 笔本趟用不上。" },
+        { title: "2026 IHG 酒店 $250", big: "给锡安", text: "Holiday Inn La Verkin - Zion Park 12/24–26 两晚，在 Chase Travel 预付且确认页面显示可用 $250 指定品牌额度，预计抵后自付约 $30。" },
+        { title: "StubHub $150", big: "买演出票", text: "必须先在 Chase Benefits / Offers 点击激活 Activate！12/31 前在 StubHub 或 viagogo 直购 12/23 维加斯演出票才算下半年额度。" },
+        { title: "餐饮 $150", big: "先查账单", text: "仅限 OpenTable Exclusive Tables（维加斯有 Lotus of Siam、Sparrow+Wolf 等 6 家）。12/12 在 Ocean 48 若已刷掉 CSR 则下半年额度已用尽。" }
+      ],
+      urgentItems: [
+        { id: "bk-vegas", order: "1", title: "Mandalay Bay 12/22–24", sub: "Chase Travel · The Edit 预付 · 估 $184 → 自付 ~$0", note: "Google 无免费取消价；如有酒店高卡先 Match MGM Pearl 免 $40 停车", map: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", phone: "(702) 632-7777" },
+        { id: "bk-zion", order: "2", title: "Holiday Inn La Verkin 12/24–26", sub: "Chase Travel · IHG $250 预付 · 估 $280 → 自付 ~$30", note: "酒店配 4 个 Tesla 慢充位；订前确认页面标明触发 $250 额度", map: "186 E 500 N, La Verkin, UT 84745", phone: "(435) 359-4881" },
+        { id: "bk-page", order: "3", title: "佩吉住宿 12/26（1 晚）", sub: "Best Western $148（含早）或 Lake Powell Resort $150", note: "Best Western 官网 $178 可免费取消到 12/23；Courtyard 约 $162（超充就在楼下）", map: "716 Rimview Dr, Page, AZ 86040", phone: "(928) 645-8868" },
+        { id: "bk-gc", order: "4", title: "大峡谷 Yavapai Lodge 12/27–28", sub: "Super.com 含税约 $369（不可退）/ 官网 $333/晚（12/25前可退）", note: "园内离 Mather Point 仅 5 分钟，无餐饮主餐厅（留咖啡和酒吧）", map: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", phone: "(928) 638-4001" },
+        { id: "bk-sedona", order: "5", title: "塞多纳 Oak Creek Terrace 12/29", sub: "Booking.com 含税约 $176（免费取消到 12/25）", note: "在 89A 溪谷边，若遇降雪注意从南面经 AZ-179 慢速上行", map: "4548 N State Route 89A, Sedona, AZ 86336", phone: "(928) 282-3562" },
+        { id: "bk-antelope", order: "6", title: "下羚羊谷 / Canyon X 导览 12/26", sub: "优先 Ken's / Dixie's 11:30–13:30 场次", note: "冬季圣诞周极易售罄；严守 Clear Bag 全透明袋规定", map: "Indian Route 222, Page, AZ 86040", phone: "(928) 645-6997" },
+        { id: "bk-dining", order: "7", title: "三顿关键圣诞正餐锁位", sub: "12/25 Zion Lodge · 12/28 El Tovar · 12/29 Elote/Mariposa", note: "圣诞当天锡安仅有 Red Rock Grill 稳定营业；Elote Cafe 仅限订位", map: "1 El Tovar Rd, Grand Canyon Village, AZ 86023", phone: "(833) 778-9290" },
+        { id: "bk-show", order: "8", title: "维加斯演出票（12/23 晚）", sub: "先激活 Chase Offer 再上 StubHub 买", note: "12/31 前入账触发下半年 $150 返现；顺手备好 $80 国家公园居民年卡预算", map: "Las Vegas Strip, NV", phone: "" }
+      ],
+      evLegs: [
+        { day: "12/22 D1", leg: "尔湾 → 维加斯 · 270 mi", station: "Barstow / Baker 大站", tip: "90% 出发，停 1 次；圣诞高峰先在 App 看空位", map: "Tesla Supercharger, Baker, CA" },
+        { day: "12/23 D2", leg: "维加斯市内 · 短途", station: "Mandalay 代客慢充 / 市区 V3", tip: "睡前去市区超充补到 90%，次日直接上路", map: "Tesla Supercharger, Las Vegas, NV" },
+        { day: "12/24 D3", leg: "维加斯 → 锡安 · 160 mi", station: "St. George (250kW) + 酒店慢充", tip: "Convention Center Dr 最快，顺路去 Hurricane Walmart", map: "1835 S Convention Center Dr, St George, UT 84790" },
+        { day: "12/25 D4", leg: "锡安主峡谷 · 短途", station: "Holiday Inn La Verkin（4 慢充）", tip: "周边无超充，今晚务必插着补满到 95%+", map: "186 E 500 N, La Verkin, UT 84745" },
+        { day: "12/26 D5", leg: "锡安 → 佩吉 · 120 mi", station: "Kanab 新站 (325kW V4) + Page (150kW)", tip: "Kanab Honey's Marketplace 已投运！佩吉当晚充到 90%+", map: "352 S 250 E, Kanab, UT 84741" },
+        { day: "12/27 D6", leg: "佩吉 → 纪念碑谷 → 大峡谷 · 280 mi", station: "Kayenta (250kW) + Tusayan (12桩)", tip: "Kayenta 充到 85% 即可（省 15–20 min 保东门日落）", map: "Tesla Supercharger, Kayenta, AZ" },
+        { day: "12/28 D7", leg: "大峡谷南缘 · 短途", station: "Tusayan (12桩) 或 Williams (12桩)", tip: "晚上补足，明早出发别低于 60%", map: "Tesla Supercharger, Tusayan, AZ" },
+        { day: "12/29 D8", leg: "大峡谷 → 塞多纳 · 115 mi", station: "Flagstaff (150kW) → 塞多纳 (72kW)", tip: "Flagstaff 先充够！塞多纳 14 桩但仅 72kW 较慢", map: "Tesla Supercharger, Flagstaff, AZ" },
+        { day: "12/30 D9", leg: "塞多纳 → 尔湾 · 390 mi", station: "北凤凰城 + Quartzsite (250kW)", tip: "Main Event Ln 新站最快，也可在 Indio 二次快充", map: "350 Main Event Ln, Quartzsite, AZ 85346" }
+      ],
+      evChecklists: [
+        { title: "出发前跟王总确认（6 项）", items: [
+          "车辆年份与标称续航；2025+ 新款档位在屏幕上滑（备用档位在车顶双闪旁，需踩刹车按）",
+          "四驱还是后驱，轮胎花纹与胎侧 M+S / 雪山标志（犹他雪天管制：四驱需 M+S，后驱需雪地胎或链子）",
+          "车险是否覆盖借车司机及出险联系流程",
+          "超充费用按车主账怎么结算；是否带随车充和 J1772 转接头",
+          "是否有 FSD 订阅或试用；行车记录仪 U 盘在不在",
+          "有没有装 FasTrak（橙县 73/133/241/261 为收费路，导航设 Avoid Tolls）"
+        ]},
+        { title: "上车先配对与驾驶习惯", items: [
+          "接受邀请后在 Tesla App 设手机钥匙，用卡片钥匙在中控台刷卡配对",
+          "借 1 张实体卡片钥匙随身放钱包，防手机低温关机/没电",
+          "新建自己的司机档案保存座椅、方向盘和后视镜；先试开锁、远程暖气、前后备箱",
+          "低温动能回收变弱（蓝色雪花图标），提前多踩刹车；雨雪/急弯（锡安东侧、89A）禁用 FSD",
+          "去超充一定用车机导航以预热电池；出发前 30–45 min App 开暖气",
+          "每降温 6°C 胎压约掉 1 psi，亮灯及时补气；充完马上挪车防占位费"
+        ]}
+      ],
+      ledgerInit: [
+        { id: "lg-vegas", module: "维加斯 Mandalay Bay (2晚)", date: "12/22–24", gross: 184, credit: 184, status: "pending", note: "The Edit 第 1 笔 $250 抵完余量作废；另送 $100 餐饮" },
+        { id: "lg-zion", module: "锡安 Holiday Inn La Verkin (2晚)", date: "12/24–26", gross: 280, credit: 250, status: "pending", note: "IHG 指定品牌 $250 额度，预估自付约 $30" },
+        { id: "lg-page", module: "佩吉住宿 (1晚)", date: "12/26", gross: 148, credit: 0, status: "pending", note: "Best Western $148 含早 / Lake Powell $150" },
+        { id: "lg-gc", module: "大峡谷 Yavapai Lodge (2晚)", date: "12/27–28", gross: 369, credit: 0, status: "pending", note: "Super.com 不可退 $369 / 官网可退 $333/晚" },
+        { id: "lg-sedona", module: "塞多纳 Oak Creek Terrace (1晚)", date: "12/29", gross: 176, credit: 0, status: "pending", note: "Booking.com 免费取消至 12/25" },
+        { id: "lg-park", module: "国家公园年卡 + 马蹄湾停车", date: "12/24–26", gross: 90, credit: 0, status: "pending", note: "居民年卡 $80（免锡安+大峡谷+塞多纳）+ 马蹄湾 $10" },
+        { id: "lg-show", module: "维加斯演出票 (StubHub)", date: "12/23", gross: 150, credit: 150, status: "pending", note: "先在 Chase Offers 激活再下单，上限 $150" },
+        { id: "lg-antelope", module: "下羚羊谷 / Canyon X 导览", date: "12/26", gross: 180, credit: 0, status: "pending", note: "按实际人数填写含纳瓦霍税费总价" },
+        { id: "lg-mv", module: "纪念碑谷门票 + 导览团", date: "12/27", gross: 220, credit: 0, status: "pending", note: "纳瓦霍门票 $8/人 + 导览团，年卡不免" },
+        { id: "lg-parking", module: "Mandalay 自助停车 (2晚)", date: "12/22–24", gross: 40, credit: 0, status: "pending", note: "MGM Pearl 会员可免为 $0" },
+        { id: "lg-ev", module: "Model Y 全程超充 (~450 kWh)", date: "全程", gross: 200, credit: 0, status: "pending", note: "冬季按 $0.42–0.50/kWh 估算，结算给王总" }
+      ],
+      droneMatrix: [
+        { stop: "拉斯维加斯 Strip", ok: false, badge: "需申请空域授权", text: "紧邻 LAS 哈里·里德机场 Class B 空域，必须在 Air Control/B4UFLY 查 LAANC 限高授权；人群上方禁飞。" },
+        { stop: "胡佛水坝", ok: false, badge: "严禁飞行", text: "联邦关键水利基础设施，坝区及周边禁止起降无人机。" },
+        { stop: "锡安国家公园", ok: false, badge: "严禁飞行", text: "全美国国家公园统一禁飞，包含园内道路、步道及隧道口。" },
+        { stop: "马蹄湾 / 羚羊谷", ok: false, badge: "严禁飞行", text: "Glen Canyon NRA 与纳瓦霍部落土地均明令禁飞。" },
+        { stop: "纪念碑谷 / 大峡谷", ok: false, badge: "严禁飞行", text: "纳瓦霍部落公园与大峡谷国家公园全域禁飞（含 Desert View 与 Hopi Point）。" },
+        { stop: "塞多纳（关键红线）", ok: true, badge: "仅非荒野森林可飞", text: "Bell Rock 与 Courthouse Butte 属 Munds Mountain Wilderness 严禁起降/飞越！Airport Mesa 及市区公园也禁飞。仅可去 Dry Creek Rd 西侧非荒野国家森林空旷处，避让观光直升机。" }
+      ],
+      winterRules: [
+        { title: "时区统一规则（冬令时）", text: "加州与内华达州为 PST (UTC-8)。12 月冬季犹他州、亚利桑那州及纳瓦霍部落全部统一为 MST (UTC-7)，比加州快 1 小时。即 12/24 进犹他拨快 1 小时，12/30 回加州拨慢 1 小时，中间 6 天完全无需再换算！" },
+        { title: "圣诞假期特殊开放表", text: "锡安：12/24–25 可自驾进主峡谷，12/26–1/2 恢复强制班车。羚羊谷 & 纪念碑谷：12/25 与 1/1 闭园，其余日正常开放（纪念碑谷冬季 14:30 停入谷）。塞多纳接驳车：12/17–1/3 每天 07:00–17:30（仅 12/25 停运）。" },
+        { title: "12/29 降雪与高原黑冰应对", text: "大峡谷南缘与 Flagstaff 海拔达 7,000 ft，12/29–30 预报有小到中雪。大峡谷冬季撒煤渣不撒盐，跟车拉大距离防崩玻璃；出发前查 az511.gov 与 udottraffic.utah.gov，89A 结冰立即切 I-17 → AZ-179。" },
+        { title: "2026 国家公园年卡政策", text: "America the Beautiful 年卡分美国居民 $80（美国驾照/绿卡/护照）与非居民 $250。只要同车有 1 名居民购入 $80 年卡，即可免锡安($35)+大峡谷($35)+塞多纳停车($5)+鲍威尔湖($30)。马蹄湾($10)与纪念碑谷($8/人)不适用。" }
+      ],
+      gearCats: [
+        { title: "证件、卡片与车辆必需", items: [
+          { id: "g1", text: "美国驾照 / 绿卡或护照（买 $80 居民年卡用）" },
+          { id: "g2", text: "Chase Sapphire Reserve 实体卡（刷餐厅/酒店）" },
+          { id: "g3", text: "王总 Tesla 实体卡片钥匙 + 随车充/J1772 转接头" },
+          { id: "g4", text: "下载离线地图包（Google Maps 犹他/亚利桑那北）" },
+          { id: "g5", text: "导出本页「离线全行程 HTML」存到手机文件 App" }
+        ]},
+        { title: "防滑与高原保暖穿衣", items: [
+          { id: "g6", text: "简易冰爪 / 防滑鞋套（走 Canyon Overlook / 南缘超管用）" },
+          { id: "g7", text: "抓绒/羽绒防风外套（南缘清晨约 -4°C 且风大）" },
+          { id: "g8", text: "毛线帽、触屏手套、保温水杯" },
+          { id: "g9", text: "墨镜 + 高倍防晒霜 + 润唇膏（高原紫外线与干燥极强）" }
+        ]},
+        { title: "摄影、无人机与羚羊谷", items: [
+          { id: "g10", text: "全透明收纳袋 / Clear Bag（羚羊谷强制要求）" },
+          { id: "g11", text: "无人机电池保温 + 提前装好 B4UFLY / Air Control 查空域" },
+          { id: "g12", text: "相机备用电池（低温耗电极快）+ 车载多口快充线" }
+        ]},
+        { title: "车载应急与圣诞备粮", items: [
+          { id: "g13", text: "2 箱饮用水 + 能量棒（12/24 Walmart 补足两天量）" },
+          { id: "g14", text: "急救包、暖宝宝、湿巾、垃圾袋" },
+          { id: "g15", text: "提前在手机装好 AZ511 / UDOT / Tesla / PlugShare App" }
+        ]}
+      ],
+      phoneDirectory: [
+        { name: "美国紧急救援 (Police / EMS / Fire)", note: "危及生命第一时间拨打", display: "911", tel: "911" },
+        { name: "Tesla 美国道路救援 (24/7)", note: "爆胎/无法充电/故障（借车提前通知王总）", display: "1-877-798-3752", tel: "+18777983752" },
+        { name: "AZ 511 / UT 511 实时路况", note: "冰雪封路查询（或直接开网页）", display: "511", tel: "511" },
+        { name: "Mandalay Bay 维加斯", note: "3950 S Las Vegas Blvd · 12/22–24", display: "(702) 632-7777", tel: "+17026327777" },
+        { name: "Holiday Inn La Verkin - Zion", note: "186 E 500 N · 12/24–26 · 确认慢充位", display: "(435) 359-4881", tel: "+14353594881" },
+        { name: "Zion Lodge / Red Rock Grill", note: "12/25 圣诞三道式大餐订位", display: "(833) 778-9290", tel: "+18337789290" },
+        { name: "Best Western View of Lake Powell", note: "716 Rimview Dr, Page · 12/26", display: "(928) 645-8868", tel: "+19286458868" },
+        { name: "Ken's Tours 下羚羊谷", note: "Indian Route 222, Page · 12/26", display: "(928) 645-6997", tel: "+19286456997" },
+        { name: "Dixie's Lower Antelope Canyon", note: "下羚羊谷备选运营商", display: "(928) 640-1761", tel: "+19286401761" },
+        { name: "Monument Valley 游客中心", note: "12/27 冬季 08:00–17:00 路况确认", display: "(435) 727-5870", tel: "+14357275870" },
+        { name: "Yavapai Lodge 大峡谷园内", note: "11 Yavapai Lodge Rd · 12/27–28", display: "(928) 638-4001", tel: "+19286384001" },
+        { name: "El Tovar Dining Room 订位", note: "1 El Tovar Rd · 12/28 晚餐", display: "(928) 638-2631", tel: "+19286382631" },
+        { name: "Sedona Shuttle 接驳车", note: "12/29 North SR 179 Park & Ride", display: "(928) 203-5152", tel: "+19282035152" },
+        { name: "Oak Creek Terrace Resort 塞多纳", note: "4548 N SR 89A · 12/29", display: "(928) 282-3562", tel: "+19282823562" },
+        { name: "Elote Cafe / Mariposa 塞多纳", note: "12/29 晚餐（先打 Elote）", display: "(928) 203-0105", tel: "+19282030105" },
+        { name: "Mariposa Sedona", note: "700 W AZ-89A · 风景拉美烤肉", display: "(928) 862-4444", tel: "+19288624444" }
+      ]
+    };
+
+    /* ============================================================================
+       STATE & HELPERS
+    ============================================================================ */
+    const STORAGE_KEY = "sw26_state_v1";
+    let appState = {
+      theme: "light",
+      checks: {},
+      collapsedNodes: {},
+      urgentCodes: {},
+      urgentNotes: {},
+      ledger: {},
+      partySize: 2
+    };
+    let activeDayIdx = 0;
+    let activeWxCity = 0;
+    let useFahrenheit = false;
+    let bookingFilter = "all";
+    let activeSurvivalTab = "drone";
+    let wxData = FALLBACK_WX.map(d => ({ ...d }));
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState = { ...appState, ...parsed };
+        }
+      } catch (e) {}
+    }
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+    }
+    function esc(s) {
+      return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function mapsUrl(q) { return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q); }
+    function legUrl(o, d) { return "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(o) + "&destination=" + encodeURIComponent(d); }
+    function xhsUrl(q) { return "https://www.xiaohongshu.com/search_result?keyword=" + encodeURIComponent(q); }
+    function igUrl(t) { return "https://www.instagram.com/explore/tags/" + encodeURIComponent(t.replace(/[^a-zA-Z0-9_]/g, "")) + "/"; }
+    function fmtTemp(c) {
+      if (c == null || Number.isNaN(c)) return "--";
+      return useFahrenheit ? Math.round(c * 9 / 5 + 32) + "°F" : (Math.round(c * 10) / 10) + "°C";
+    }
+    function fmtUsd(v) {
+      if (v == null || Number.isNaN(v)) return "--";
+      return "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: v % 1 === 0 ? 0 : 2, maximumFractionDigits: 2 });
+    }
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toastEl");
+      el.textContent = msg;
+      el.classList.add("is-visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2400);
+    }
+    function copyText(txt, label) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(txt).then(() => showToast("已复制" + (label ? "：" + label : ""))).catch(() => fallbackCopy(txt, label));
+      } else fallbackCopy(txt, label);
+    }
+    function fallbackCopy(txt, label) {
+      const ta = document.createElement("textarea");
+      ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); showToast("已复制" + (label ? "：" + label : "")); } catch (e) { showToast("复制失败，请手动选中"); }
+      document.body.removeChild(ta);
+    }
+    function speakEn(txt) {
+      if (!("speechSynthesis" in window)) { showToast("当前浏览器不支持朗读"); return; }
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(txt);
+        u.lang = "en-US"; u.rate = 0.94;
+        window.speechSynthesis.speak(u);
+      } catch (e) { showToast("语音播报失败"); }
+    }
+    function injectIcons() {
+      document.querySelectorAll("[data-icon]").forEach(el => {
+        const k = el.getAttribute("data-icon");
+        if (ICONS[k]) el.innerHTML = ICONS[k];
+      });
+    }
+    function applyTheme(t) {
+      const theme = t === "dark" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", theme);
+      appState.theme = theme;
+      const lbl = document.getElementById("themeLabel");
+      if (lbl) lbl.textContent = theme === "dark" ? "日间" : "夜间";
+      const iconWrap = document.querySelector("#themeToggleBtn [data-icon]");
+      if (iconWrap) iconWrap.innerHTML = theme === "dark" ? ICONS.sun : ICONS.moon;
+    }
+
+    /* ============================================================================
+       CLOCKS & COUNTDOWN
+    ============================================================================ */
+    function updateClocks() {
+      const now = new Date();
+      const fmt = (tz) => new Intl.DateTimeFormat("zh-CN", { timeZone: tz, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(now);
+      document.getElementById("clockPST").textContent = fmt("America/Los_Angeles");
+      document.getElementById("clockMST").textContent = fmt("America/Phoenix");
+
+      const departMs = Date.parse("2026-12-22T09:00:00-08:00");
+      const endMs = Date.parse("2026-12-30T21:00:00-08:00");
+      const diff = departMs - now.getTime();
+      const pill = document.getElementById("tripCountdownPill");
+      if (diff > 0) {
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        pill.textContent = d > 0 ? `距 12/22 出发剩 ${d} 天 ${h} 小时` : `明天出发 · 倒计时 ${h} 时 ${m} 分`;
+      } else if (now.getTime() <= endMs) {
+        const todayAZ = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Phoenix" }).format(now);
+        const idx = TRIP_DATA.days.findIndex(x => x.dateStr === todayAZ);
+        pill.textContent = idx >= 0 ? `行程进行中 · D${idx + 1} ${TRIP_DATA.days[idx].theme}` : "美西自驾进行中";
+      } else {
+        pill.textContent = "2026 圣诞美西大环线归档";
+      }
+    }
+
+    /* ============================================================================
+       INTERACTIVE ROUTE MAP (FROM ORIGINAL VECTOR GEOMETRY)
+    ============================================================================ */
+    function renderRouteMap() {
+      const M = MAP_DATA;
+      const P = M.pts;
+      const stops = [
+        ["irvine", "尔湾", -8, 22, "start", 0, ""],
+        ["vegas", "维加斯", 12, -8, "start", 0, "1"],
+        ["laverkin", "锡安", -26, -14, "end", 2, "2"],
+        ["page", "佩吉", 10, -10, "start", 4, "3"],
+        ["mv", "纪念碑谷", -8, -16, "end", 5, "4"],
+        ["gc", "大峡谷", -14, -10, "end", 6, "5"],
+        ["sedona", "塞多纳", 12, 6, "start", 7, "6"]
+      ];
+      const on = ["32", "49", "04", "06"];
+      const sn = { Nevada: "内华达", Utah: "犹他", Arizona: "亚利桑那", California: "加州", Colorado: "科州", "New Mexico": "新墨" };
+      const lab = { Nevada: [250, 120], Utah: [640, 44], Arizona: [520, 470], California: [150, 330], Colorado: [865, 44], "New Mexico": [870, 560] };
+      let svg = `<svg viewBox="0 0 ${M.W} ${M.H}" role="img" aria-label="美西大环线交互路线图"><defs><clipPath id="swCl"><rect width="${M.W}" height="${M.H}" rx="10"/></clipPath></defs><g clip-path="url(#swCl)">`;
+      svg += M.states.map(t => `<path class="map-st${on.includes(t.id) ? " on" : ""}" d="${t.d}"/>`).join("");
+      svg += Object.entries(lab).map(([k, [x, y]]) => `<text class="map-sn" x="${x}" y="${y}">${sn[k]}</text>`).join("");
+      svg += `<path class="map-rt" d="${M.route}"/>`;
+      svg += stops.map(([k, n, dx, dy, a, dIdx, num]) => {
+        const [x, y] = P[k];
+        return `<g class="map-stop" data-map-day="${dIdx}" role="button" tabindex="0" aria-label="跳转 ${n}"><circle class="map-dot" cx="${x}" cy="${y}" r="${num ? 13 : 8}"/>${num ? `<text class="map-num" x="${x}" y="${y}">${num}</text>` : ""}<text class="map-lb" x="${x + dx}" y="${y + dy}" text-anchor="${a}">${n}</text></g>`;
+      }).join("");
+      svg += `</g></svg>`;
+      const el = document.getElementById("heroRouteMap");
+      el.innerHTML = svg;
+      el.querySelectorAll("[data-map-day]").forEach(node => {
+        node.addEventListener("click", () => selectDay(Number(node.getAttribute("data-map-day")), true));
+      });
+    }
+
+    /* ============================================================================
+       WEATHER TELEMETRY (OPEN-METEO + BASELINE FALLBACK)
+    ============================================================================ */
+    async function fetchLiveWeather(forceToast = false) {
+      const btn = document.getElementById("refreshWxBtn");
+      if (btn) btn.style.opacity = "0.55";
+      try {
+        const reqs = WX_CITIES.map(c => {
+          const u = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunrise,sunset&timezone=${encodeURIComponent(c.tz)}&start_date=2026-12-22&end_date=2026-12-30`;
+          return fetch(u).then(r => r.json());
+        });
+        const res = await Promise.allSettled(reqs);
+        let okCount = 0;
+        res.forEach((r, idx) => {
+          if (r.status === "fulfilled" && r.value?.daily?.time) {
+            const d = r.value.daily;
+            const next = {};
+            d.time.forEach((dt, i) => {
+              next[dt] = {
+                code: d.weather_code[i],
+                min: d.temperature_2m_min[i],
+                max: d.temperature_2m_max[i],
+                pop: d.precipitation_probability_max[i] ?? 0,
+                snow: d.snowfall_sum[i] ?? 0,
+                sun: `${(d.sunrise[i] || "").slice(-5)}~${(d.sunset[i] || "").slice(-5)}`
+              };
+            });
+            wxData[idx] = next;
+            okCount++;
+          }
+        });
+        if (okCount > 0) {
+          document.getElementById("wxStatusHint").textContent = `已同步 ${okCount}/6 站 Open-Meteo 最新预报（点击展开 9 日逐站窗口）`;
+          if (forceToast) showToast(`已刷新 ${okCount}/6 站最新天气预报`);
+        }
+      } catch (e) {
+        if (forceToast) showToast("网络离线，使用 12/21 内置基准预报");
+      } finally {
+        if (btn) btn.style.opacity = "1";
+        renderWeatherPane();
+        renderWxMatrix();
+        renderActiveDayForecast();
+      }
+    }
+
+    function getBestDateForCity(cityIdx) {
+      const map = { 0: "2026-12-22", 1: "2026-12-25", 2: "2026-12-26", 3: "2026-12-27", 4: "2026-12-29", 5: "2026-12-29" };
+      return map[cityIdx] || "2026-12-22";
+    }
+
+    function renderWeatherPane() {
+      document.querySelectorAll("[data-wx-city]").forEach(b => b.classList.toggle("active", Number(b.getAttribute("data-wx-city")) === activeWxCity));
+      const dt = getBestDateForCity(activeWxCity);
+      const city = WX_CITIES[activeWxCity];
+      const info = wxData[activeWxCity]?.[dt];
+      if (!info) return;
+      document.getElementById("wxTemp").textContent = fmtTemp(info.max);
+      document.getElementById("wxCond").textContent = `${city.name} · ${WMO_MAP[info.code] || "多云"}` + (info.snow > 0 ? ` (雪 ${info.snow}cm)` : "");
+      document.getElementById("wxDateMeta").textContent = `对应行程日 ${dt.slice(5)} (${city.tzLabel})`;
+      document.getElementById("wxRange").textContent = `${fmtTemp(info.min)} ~ ${fmtTemp(info.max)}`;
+      document.getElementById("wxPop").textContent = `${info.pop}%`;
+      document.getElementById("wxSun").textContent = info.sun;
+
+      const alertBar = document.getElementById("iceAlertBar");
+      const alertTxt = document.getElementById("iceAlertText");
+      const gc29 = wxData[4]?.["2026-12-29"];
+      const gc30 = wxData[4]?.["2026-12-30"];
+      const hasSnow = (gc29 && (gc29.snow > 0 || gc29.code >= 71)) || (gc30 && (gc30.snow > 0 || gc30.code >= 71));
+      if (hasSnow) {
+        alertBar.classList.remove("is-ok");
+        alertTxt.textContent = `降雪预警：12/29–30 大峡谷南缘预报有降雪（${fmtTemp(gc29?.min)} ~ ${fmtTemp(gc29?.max)}），下塞多纳前查 az511.gov，89A 结冰立刻改走 I-17 → AZ-179。`;
+      } else if (info.min <= 0) {
+        alertBar.classList.remove("is-ok");
+        alertTxt.textContent = `${city.name} ${dt.slice(5)} 最低 ${fmtTemp(info.min)}，早晚易结暗冰，建议备防滑冰爪并提前 30 分钟用 Tesla App 预热车厢。`;
+      } else {
+        alertBar.classList.add("is-ok");
+        alertTxt.textContent = `${city.name} ${dt.slice(5)} 路面干爽，无显著降雪风险，正常按计划出发。`;
+      }
+    }
+
+    function renderWxMatrix() {
+      const box = document.getElementById("wxMatrix");
+      box.innerHTML = TRIP_DATA.days.map((d, i) => {
+        const w = wxData[d.cityIndex]?.[d.dateStr] || {};
+        const snow = (w.snow || 0) > 0 || (w.code || 0) >= 71;
+        return `
+          <button type="button" class="wx-day-card btn-press ${snow ? "is-snow" : ""}" data-wx-jump="${i}">
+            <div class="wx-day-dt">${d.code} · ${d.dateStr.slice(5)}</div>
+            <div class="wx-day-city">${esc(WX_CITIES[d.cityIndex].name)}</div>
+            <div class="wx-day-temp">${fmtTemp(w.min)} / ${fmtTemp(w.max)}</div>
+            <div class="wx-day-cond">${esc(WMO_MAP[w.code] || "晴多云")}${snow ? " ⚠雪" : ""}</div>
+            <div class="wx-day-cond mono" style="opacity:.7;">落 ${esc((w.sun || "").split("~")[1] || "")}</div>
+          </button>
+        `;
+      }).join("");
+      box.querySelectorAll("[data-wx-jump]").forEach(b => {
+        b.addEventListener("click", () => selectDay(Number(b.getAttribute("data-wx-jump")), true));
+      });
+    }
+
+    /* ============================================================================
+       SECTION 01: 9-DAY TABS & TIMELINE
+    ============================================================================ */
+    function renderDayTabs() {
+      const el = document.getElementById("dayTabsContainer");
+      el.innerHTML = TRIP_DATA.days.map((d, i) => `
+        <button type="button" role="tab" aria-selected="${i === activeDayIdx}" class="dtab btn-press ${i === activeDayIdx ? "active" : ""}" data-day-tab="${i}">
+          <img class="dtab-thumb" src="${d.cover}" alt="${esc(d.theme)}" loading="lazy" />
+          <div class="dtab-text">
+            <div class="dtab-top">${d.code}</div>
+            <div class="dtab-date">${esc(d.shortDate)}</div>
+            <div class="dtab-theme">${esc(d.theme)}</div>
+          </div>
+        </button>
+      `).join("");
+      el.querySelectorAll("[data-day-tab]").forEach(b => {
+        b.addEventListener("click", () => selectDay(Number(b.getAttribute("data-day-tab")), false));
+      });
+    }
+
+    function selectDay(idx, scroll = false) {
+      activeDayIdx = idx;
+      if (history.replaceState) history.replaceState(null, "", "#day-" + (idx + 1));
+      renderDayTabs();
+      renderActiveDay();
+      if (scroll) document.getElementById("itinerary").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderActiveDayForecast() {
+      const d = TRIP_DATA.days[activeDayIdx];
+      const w = wxData[d.cityIndex]?.[d.dateStr];
+      if (!w) return;
+      const tEl = document.getElementById("dfTemp");
+      const cEl = document.getElementById("dfCond");
+      const sEl = document.getElementById("dfSun");
+      if (tEl) tEl.textContent = `${fmtTemp(w.min)} ~ ${fmtTemp(w.max)}`;
+      if (cEl) cEl.textContent = `${WMO_MAP[w.code] || "多云"} · 降水 ${w.pop}%` + (w.snow > 0 ? ` · 雪${w.snow}cm` : "");
+      if (sEl) sEl.textContent = `${w.sun} ${WX_CITIES[d.cityIndex].tzLabel}`;
+    }
+
+    function renderActiveDay() {
+      const d = TRIP_DATA.days[activeDayIdx];
+      const w = wxData[d.cityIndex]?.[d.dateStr] || {};
+      const root = document.getElementById("activeDayContainer");
+      const doneCnt = d.checklist.filter(c => appState.checks[c.id]).length;
+
+      const stopsHtml = d.routeStops.map(st => {
+        const cls = st.ev ? "route-stop-card--ev" : st.hl ? "route-stop-card--hl" : st.alt ? "route-stop-card--alt" : "";
+        return `
+          <div class="route-stop-card ${cls}">
+            <div>
+              <div class="route-stop-meta"><span class="route-stop-step">${esc(st.step)}</span><span class="route-stop-leg">${esc(st.leg)}</span></div>
+              <div class="route-stop-title">${esc(st.title)}</div>
+              <div class="route-stop-note">${esc(st.note)}</div>
+            </div>
+            <div class="route-stop-actions">
+              <a href="${mapsUrl(st.mapQuery)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>导航</span></a>
+              ${st.fromQuery ? `<a href="${legUrl(st.fromQuery, st.mapQuery)}" target="_blank" rel="noopener" class="mini-act btn-press">${ICONS.route}<span>段路线</span></a>` : ""}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const checksHtml = d.checklist.map(c => {
+        const done = !!appState.checks[c.id];
+        return `
+          <div class="chk-row ${done ? "is-done" : ""}">
+            <button type="button" class="chk-box btn-press" data-toggle-chk="${c.id}" aria-label="勾选">${done ? ICONS.check : ""}</button>
+            <div style="flex:1; min-width:0;">
+              <span class="chk-text" data-toggle-chk="${c.id}">${esc(c.text)}</span>
+              <span class="tag tag-${c.tone}" style="margin-top:5px;">${esc(c.tag)}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const tlHtml = d.timeline.map(n => {
+        const open = appState.collapsedNodes[n.id] !== true;
+        const nCls = n.tone === "peak" ? "tl-node--peak" : n.tone === "warn" ? "tl-node--warn" : n.tone === "red" ? "tl-node--red" : "";
+        const poisHtml = n.pois && n.pois.length ? `<div class="poi-grid">${n.pois.map(p => `
+          <div class="poi-card">
+            <button type="button" class="poi-photo-btn" data-lb-img="${esc(p.photo)}" data-lb-title="${esc(p.name)}" data-lb-desc="${esc(p.address)}" data-lb-map="${esc(mapsUrl(p.mapQuery))}">
+              <img src="${p.photo}" alt="${esc(p.name)}" loading="lazy" />
+              <span class="poi-photo-zoom">查看大图</span>
+            </button>
+            <div class="poi-content">
+              <div>
+                <div class="poi-name">${esc(p.name)}</div>
+                <div class="poi-addr">${esc(p.address)}</div>
+                <div class="poi-note">${esc(p.note)}</div>
+              </div>
+              <div class="poi-actions">
+                <a href="${mapsUrl(p.mapQuery)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>导航</span></a>
+                <button type="button" class="mini-act btn-press" data-copy="${esc(p.address)}" data-copy-lbl="${esc(p.name)}地址">${ICONS.copy}<span>复制地址</span></button>
+                ${p.phone ? `<a href="tel:${p.phone.replace(/[^\d+]/g, "")}" class="mini-act btn-press">${ICONS.phone}<span>${esc(p.phone)}</span></a>` : ""}
+                ${p.xhs ? `<a href="${xhsUrl(p.xhs)}" target="_blank" rel="noopener" class="mini-act social-xhs btn-press">小红书</a>` : ""}
+                ${p.ig ? `<a href="${igUrl(p.ig)}" target="_blank" rel="noopener" class="mini-act social-ig btn-press">IG</a>` : ""}
+              </div>
+            </div>
+          </div>`).join("")}</div>` : "";
+
+        const eatHtml = n.eat && n.eat.length ? `<div class="eat-box"><strong class="eat-head">餐饮安排</strong><ul class="eat-list">${n.eat.map(e => `<li>${e}</li>`).join("")}</ul></div>` : "";
+
+        const phraseHtml = n.phrases && n.phrases.length ? `
+          <div class="phrase-drawer" id="pd-${n.id}">
+            <button type="button" class="phrase-toggle" data-toggle-pd="pd-${n.id}">
+              <span style="display:inline-flex; align-items:center; gap:6px;">${ICONS.chat}<span>常用中英沟通句（${n.phrases.length} 句）</span></span>
+              <span>${ICONS.chevron}</span>
+            </button>
+            <div class="phrase-collapse"><div class="phrase-collapse-inner"><div class="phrase-list">
+              ${n.phrases.map(ph => `
+                <div class="phrase-item">
+                  <div class="phrase-zh"><strong>[${esc(ph.tag)}]</strong> ${esc(ph.zh)}</div>
+                  <div class="phrase-en">${esc(ph.en)}</div>
+                  <div style="display:flex; gap:6px; margin-top:6px;">
+                    <button type="button" class="mini-act btn-press" data-copy="${esc(ph.en)}" data-copy-lbl="英文问句">${ICONS.copy}<span>复制</span></button>
+                    <button type="button" class="mini-act btn-press" data-speak="${esc(ph.en)}">${ICONS.volume}<span>朗读</span></button>
+                  </div>
+                </div>`).join("")}
+            </div></div></div>
+          </div>` : "";
+
+        return `
+          <article class="tl-node ${nCls} ${open ? "is-open" : ""}" data-nid="${n.id}">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="card">
+              <button type="button" class="tl-head" data-toggle-node="${n.id}" aria-expanded="${open}">
+                <div>
+                  <div style="display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
+                    <span class="tl-time">${esc(n.time)}</span>
+                    <span class="tag tag-${n.tone === "warn" ? "amber" : n.tone === "red" ? "rose" : n.tone === "peak" ? "canyon" : "river"}">${esc(n.badge)}</span>
+                  </div>
+                  <h4 class="tl-title">${esc(n.title)}</h4>
+                </div>
+                <span class="tl-chevron">${ICONS.chevron}</span>
+              </button>
+              <div class="tl-collapse"><div class="tl-collapse-inner"><div class="tl-body">
+                <p class="tl-summary">${esc(n.summary)}</p>
+                ${n.bullets ? `<ul class="tl-bullets">${n.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
+                ${n.callout ? `<div class="tl-callout tl-callout--${n.callout.tone}">${ICONS.alert}<span>${esc(n.callout.text)}</span></div>` : ""}
+                ${poisHtml}
+                ${eatHtml}
+                ${phraseHtml}
+              </div></div></div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      root.innerHTML = `
+        <div class="card day-cover-card">
+          <div class="day-cover-media">
+            <img src="${d.cover}" alt="${esc(d.title)}" />
+            <div class="day-cover-overlay">
+              <div style="display:flex; flex-wrap:wrap; gap:7px;">
+                <span class="tag tag-glass mono">${d.dateStr} · ${esc(d.shortDate)}</span>
+                <span class="tag tag-glass">${esc(d.routeLabel)}</span>
+              </div>
+              <div>
+                <h3 class="day-cover-title">${esc(d.title)}</h3>
+                <div style="font-size:13.5px; color:rgba(248,250,252,0.92);">${esc(d.baselineNote)}</div>
+              </div>
+            </div>
+          </div>
+          <div class="day-cover-footer">
+            <div class="day-forecast-grid">
+              <div class="df-cell"><span>温度区间 (${esc(WX_CITIES[d.cityIndex].name)})</span><strong id="dfTemp">${fmtTemp(w.min)} ~ ${fmtTemp(w.max)}</strong></div>
+              <div class="df-cell"><span>天气 / 降水风险</span><strong id="dfCond">${esc(WMO_MAP[w.code] || "多云")} · ${w.pop ?? 0}%${(w.snow || 0) > 0 ? ` · 雪${w.snow}cm` : ""}</strong></div>
+              <div class="df-cell"><span>日出日落窗口</span><strong id="dfSun">${esc(w.sun || "--")} ${WX_CITIES[d.cityIndex].tzLabel}</strong></div>
+              <div class="df-cell"><span>住宿 / 无人机状态</span><strong>${esc(d.droneStatus)}</strong></div>
+            </div>
+            <div class="day-toolbar">
+              <button type="button" class="pill-btn btn-press" id="expandDayBtn">${ICONS.expand}<span>展开节点</span></button>
+              <button type="button" class="pill-btn btn-press" id="collapseDayBtn">${ICONS.collapse}<span>收起节点</span></button>
+              <a href="${d.routeUrl}" target="_blank" rel="noopener" class="pill-btn pill-btn--river btn-press">${ICONS.route}<span>一键整日导航</span></a>
+              <button type="button" class="pill-btn pill-btn--download btn-press" id="downloadDayBtn">${ICONS.download}<span>下载当日离线 HTML</span></button>
+            </div>
+            <div class="route-stops-wrap">
+              <div class="route-stops-head">
+                <strong>分段导航快捷卡（含超充与备选点）</strong>
+                <span style="color:var(--text-muted); font-size:11.5px;">住：${esc(d.bed)}</span>
+              </div>
+              <div class="route-stops-grid">${stopsHtml}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="day-split">
+          <aside class="card notebook-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <h4 style="margin:0; font-size:15px; font-weight:800;">当日重要事项 &amp; 红线</h4>
+              <span class="mono" style="font-size:12px; font-weight:700; color:var(--accent-canyon);">${doneCnt}/${d.checklist.length}</span>
+            </div>
+            <div class="check-stack">${checksHtml}</div>
+          </aside>
+          <div class="timeline">${tlHtml}</div>
+        </div>
+      `;
+
+      root.querySelectorAll("[data-toggle-chk]").forEach(el => {
+        el.addEventListener("click", () => {
+          const id = el.getAttribute("data-toggle-chk");
+          appState.checks[id] = !appState.checks[id];
+          saveState();
+          renderActiveDay();
+        });
+      });
+      root.querySelectorAll("[data-toggle-node]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-toggle-node");
+          const card = root.querySelector(`[data-nid="${id}"]`);
+          const next = !card.classList.contains("is-open");
+          card.classList.toggle("is-open", next);
+          btn.setAttribute("aria-expanded", String(next));
+          if (next) delete appState.collapsedNodes[id];
+          else appState.collapsedNodes[id] = true;
+          saveState();
+        });
+      });
+      root.querySelectorAll("[data-toggle-pd]").forEach(btn => {
+        btn.addEventListener("click", () => document.getElementById(btn.getAttribute("data-toggle-pd"))?.classList.toggle("is-open"));
+      });
+      root.querySelectorAll("[data-copy]").forEach(btn => {
+        btn.addEventListener("click", () => copyText(btn.getAttribute("data-copy"), btn.getAttribute("data-copy-lbl")));
+      });
+      root.querySelectorAll("[data-speak]").forEach(btn => {
+        btn.addEventListener("click", () => speakEn(btn.getAttribute("data-speak")));
+      });
+      root.querySelectorAll("[data-lb-img]").forEach(btn => {
+        btn.addEventListener("click", () => openLightbox(btn.dataset.lbImg, btn.dataset.lbTitle, btn.dataset.lbDesc, btn.dataset.lbMap));
+      });
+      document.getElementById("expandDayBtn").addEventListener("click", () => {
+        d.timeline.forEach(n => delete appState.collapsedNodes[n.id]);
+        saveState(); renderActiveDay();
+      });
+      document.getElementById("collapseDayBtn").addEventListener("click", () => {
+        d.timeline.forEach(n => { appState.collapsedNodes[n.id] = true; });
+        saveState(); renderActiveDay();
+      });
+      document.getElementById("downloadDayBtn").addEventListener("click", () => downloadOffline([d], `美西自驾_${d.code}_${d.dateStr}.html`, false));
+    }
+
+    /* ============================================================================
+       SECTION 02: URGENT BOOKINGS & CSR
+    ============================================================================ */
+    function renderUrgent() {
+      document.getElementById("csrGrid").innerHTML = TRIP_DATA.csrCredits.map(c => `
+        <div class="card csr-card">
+          <div style="font-size:12.5px; font-weight:700; color:var(--text-muted);">${esc(c.title)}</div>
+          <div class="csr-big">${esc(c.big)}</div>
+          <div style="font-size:13px; color:var(--text-body); line-height:1.6;">${esc(c.text)}</div>
+        </div>
+      `).join("");
+
+      const grid = document.getElementById("urgentGrid");
+      grid.innerHTML = TRIP_DATA.urgentItems.map(u => {
+        const code = appState.urgentCodes[u.id] || "";
+        const note = appState.urgentNotes[u.id] || "";
+        const saved = code.trim().length > 0;
+        return `
+          <div class="card urgent-card">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+              <div>
+                <span class="tag ${saved ? "tag-pine" : "tag-amber"}">${saved ? "已录确认号" : "顺位 " + u.order + " · 待订"}</span>
+                <h3 style="margin:6px 0 3px; font-size:15.5px; font-weight:800;">${esc(u.title)}</h3>
+                <div style="font-size:12.5px; color:var(--accent-canyon); font-weight:600;">${esc(u.sub)}</div>
+              </div>
+            </div>
+            <div style="font-size:12.5px; color:var(--text-body); line-height:1.55;">${esc(u.note)}</div>
+            <div>
+              <label class="field-label" for="uc-${u.id}">确认号 / 订单号</label>
+              <input id="uc-${u.id}" class="txt-input" data-ucode="${u.id}" value="${esc(code)}" placeholder="订好后填在此处（本地保存）" />
+            </div>
+            <div>
+              <label class="field-label" for="un-${u.id}">取消截止 / 房型 / 场次备注</label>
+              <input id="un-${u.id}" class="txt-input" data-unote="${u.id}" value="${esc(note)}" placeholder="如：12/25前免费退 / 11:30场" />
+            </div>
+            <div class="poi-actions">
+              <a href="${mapsUrl(u.map)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>导航</span></a>
+              ${u.phone ? `<a href="tel:${u.phone.replace(/[^\d+]/g, "")}" class="mini-act btn-press">${ICONS.phone}<span>${esc(u.phone)}</span></a>` : ""}
+              ${code ? `<button type="button" class="mini-act btn-press" data-copy="${esc(code)}" data-copy-lbl="确认号">${ICONS.copy}<span>复制</span></button>` : ""}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-ucode]").forEach(inp => {
+        inp.addEventListener("input", () => {
+          appState.urgentCodes[inp.getAttribute("data-ucode")] = inp.value;
+          saveState();
+          updatePendingCount();
+        });
+      });
+      grid.querySelectorAll("[data-unote]").forEach(inp => {
+        inp.addEventListener("input", () => {
+          appState.urgentNotes[inp.getAttribute("data-unote")] = inp.value;
+          saveState();
+        });
+      });
+      grid.querySelectorAll("[data-copy]").forEach(btn => {
+        btn.addEventListener("click", () => copyText(btn.getAttribute("data-copy"), btn.getAttribute("data-copy-lbl")));
+      });
+    }
+
+    /* ============================================================================
+       SECTION 03: MODEL Y EV
+    ============================================================================ */
+    function renderEV() {
+      document.getElementById("evDayGrid").innerHTML = TRIP_DATA.evLegs.map(e => `
+        <div class="card ev-card">
+          <div class="ev-head">
+            <span class="tag tag-river">${ICONS.bolt}<span>${esc(e.day)}</span></span>
+            <a href="${mapsUrl(e.map)}" target="_blank" rel="noopener" class="nav-btn btn-press">${ICONS.nav}<span>导航桩</span></a>
+          </div>
+          <div style="font-size:13.5px; font-weight:800;">${esc(e.leg)}</div>
+          <div class="ev-meta">${esc(e.station)}</div>
+          <div style="font-size:12.5px; color:var(--text-body); line-height:1.5;">${esc(e.tip)}</div>
+        </div>
+      `).join("");
+
+      document.getElementById("evChecklistGrid").innerHTML = TRIP_DATA.evChecklists.map((g, gi) => `
+        <div class="card" style="padding:18px;">
+          <h3 style="margin:0 0 10px; font-size:16px; font-weight:800;">${esc(g.title)}</h3>
+          <div class="check-stack">
+            ${g.items.map((txt, ii) => {
+              const id = `ev-${gi}-${ii}`;
+              const done = !!appState.checks[id];
+              return `<div class="chk-row ${done ? "is-done" : ""}"><button type="button" class="chk-box btn-press" data-ev-chk="${id}">${done ? ICONS.check : ""}</button><span class="chk-text" data-ev-chk="${id}">${esc(txt)}</span></div>`;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      document.querySelectorAll("[data-ev-chk]").forEach(el => {
+        el.addEventListener("click", () => {
+          const id = el.getAttribute("data-ev-chk");
+          appState.checks[id] = !appState.checks[id];
+          saveState(); renderEV();
+        });
+      });
+    }
+
+    /* ============================================================================
+       SECTION 04: LOCAL LEDGER
+    ============================================================================ */
+    function getLedgerItem(base) {
+      const ov = appState.ledger[base.id] || {};
+      return {
+        ...base,
+        gross: ov.gross !== undefined ? Number(ov.gross) : base.gross,
+        credit: ov.credit !== undefined ? Number(ov.credit) : base.credit,
+        status: ov.status || base.status,
+        code: ov.code || ""
+      };
+    }
+    function updatePendingCount() {
+      const pend = TRIP_DATA.ledgerInit.filter(b => getLedgerItem(b).status !== "confirmed").length;
+      document.getElementById("navPendingCount").textContent = String(pend);
+    }
+    function computeTotals() {
+      let gross = 0, credit = 0, confirmed = 0;
+      TRIP_DATA.ledgerInit.forEach(b => {
+        const it = getLedgerItem(b);
+        gross += Number.isFinite(it.gross) ? it.gross : 0;
+        credit += Number.isFinite(it.credit) ? it.credit : 0;
+        if (it.status === "confirmed") confirmed++;
+      });
+      const net = Math.max(0, gross - credit);
+      return { gross, credit, net, perPerson: net / (appState.partySize || 2), confirmed, total: TRIP_DATA.ledgerInit.length };
+    }
+    function renderLedgerSummary() {
+      const s = computeTotals();
+      document.querySelectorAll("[data-split]").forEach(b => b.classList.toggle("active", Number(b.getAttribute("data-split")) === appState.partySize));
+      document.getElementById("ledgerSummaryBar").innerHTML = `
+        <div class="ledger-stat">
+          <div class="ledger-stat-lbl">总账面预估 / 实付</div>
+          <div class="ledger-stat-val">${fmtUsd(s.gross)}</div>
+          <div class="ledger-stat-sub">含住宿、门票、演出、停车及超充</div>
+        </div>
+        <div class="ledger-stat">
+          <div class="ledger-stat-lbl">CSR 额度抵扣合计</div>
+          <div class="ledger-stat-val" style="color:var(--accent-pine);">-${fmtUsd(s.credit)}</div>
+          <div class="ledger-stat-sub">另附 Mandalay $100 餐饮额度</div>
+        </div>
+        <div class="ledger-stat ledger-stat--hl">
+          <div class="ledger-stat-lbl">净自付 &amp; ${appState.partySize} 人人均</div>
+          <div class="ledger-stat-val">${fmtUsd(s.net)}</div>
+          <div class="ledger-stat-sub">人均约 <strong>${fmtUsd(s.perPerson)}</strong>（不含正餐与零花）</div>
+        </div>
+        <div class="ledger-stat">
+          <div class="ledger-stat-lbl">预订完成进度</div>
+          <div class="ledger-stat-val">${s.confirmed} / ${s.total}</div>
+          <div class="ledger-stat-sub">点表中状态按钮可一键切换已订/待订</div>
+        </div>
+      `;
+      updatePendingCount();
+    }
+    function renderLedger() {
+      const items = TRIP_DATA.ledgerInit.map(getLedgerItem).filter(it => bookingFilter === "all" ? true : it.status === bookingFilter);
+      document.querySelectorAll("#bookingFilterPills [data-filter]").forEach(b => {
+        const active = b.getAttribute("data-filter") === bookingFilter;
+        b.classList.toggle("pill-btn--river", active);
+      });
+
+      document.getElementById("bookingsTableBody").innerHTML = items.map(it => `
+        <tr>
+          <td style="font-weight:700; color:var(--text-main);">${esc(it.module)}<div style="font-size:11.5px; color:var(--text-muted); font-weight:400; margin-top:2px;">${esc(it.note)}</div></td>
+          <td class="mono" style="font-size:12px; white-space:nowrap;">${esc(it.date)}</td>
+          <td><input type="text" class="txt-input" style="min-width:150px;" data-lg-code="${it.id}" value="${esc(it.code)}" placeholder="输入确认号" /></td>
+          <td><div class="cost-input-wrap"><span>$</span><input type="number" step="1" min="0" class="cost-input" data-lg-gross="${it.id}" value="${it.gross}" /></div></td>
+          <td><div class="cost-input-wrap"><span>-$</span><input type="number" step="1" min="0" class="cost-input" style="width:58px;" data-lg-credit="${it.id}" value="${it.credit}" /></div></td>
+          <td><button type="button" class="status-toggle tag ${it.status === "confirmed" ? "tag-pine" : "tag-amber"}" data-lg-toggle="${it.id}">${it.status === "confirmed" ? "已预订" : "待预订"}</button></td>
+        </tr>
+      `).join("");
+
+      document.getElementById("bookingsMobileList").innerHTML = items.map(it => `
+        <div class="card" style="padding:13px; background:var(--bg-inset); box-shadow:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:5px;">
+            <strong style="font-size:13.5px;">${esc(it.module)}</strong>
+            <button type="button" class="status-toggle tag ${it.status === "confirmed" ? "tag-pine" : "tag-amber"}" data-lg-toggle="${it.id}">${it.status === "confirmed" ? "已预订" : "待预订"}</button>
+          </div>
+          <div class="mono" style="font-size:11.5px; color:var(--accent-river); margin-bottom:6px;">${esc(it.date)}</div>
+          <div style="font-size:12px; color:var(--text-muted); margin-bottom:8px;">${esc(it.note)}</div>
+          <input type="text" class="txt-input" style="margin-bottom:8px;" data-lg-code="${it.id}" value="${esc(it.code)}" placeholder="输入确认号" />
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <label style="font-size:11.5px; color:var(--text-muted);">账面 $<input type="number" class="txt-input" style="width:82px; margin-left:4px; display:inline-block;" data-lg-gross="${it.id}" value="${it.gross}" /></label>
+            <label style="font-size:11.5px; color:var(--text-muted);">抵扣 -$<input type="number" class="txt-input" style="width:72px; margin-left:4px; display:inline-block;" data-lg-credit="${it.id}" value="${it.credit}" /></label>
+          </div>
+        </div>
+      `).join("");
+
+      const bindField = (sel, key) => {
+        document.querySelectorAll(sel).forEach(inp => {
+          inp.addEventListener("input", () => {
+            const id = inp.getAttribute(sel.replace(/[\[\]]/g, ""));
+            appState.ledger[id] = { ...(appState.ledger[id] || {}), [key]: key === "code" ? inp.value : Number(inp.value || 0) };
+            saveState();
+            renderLedgerSummary();
+          });
+        });
+      };
+      bindField("[data-lg-code]", "code");
+      bindField("[data-lg-gross]", "gross");
+      bindField("[data-lg-credit]", "credit");
+      document.querySelectorAll("[data-lg-toggle]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-lg-toggle");
+          const cur = getLedgerItem(TRIP_DATA.ledgerInit.find(x => x.id === id)).status;
+          appState.ledger[id] = { ...(appState.ledger[id] || {}), status: cur === "confirmed" ? "pending" : "confirmed" };
+          saveState();
+          renderLedger();
+        });
+      });
+      renderLedgerSummary();
+    }
+
+    /* ============================================================================
+       SECTION 05: DRONE / WINTER RULES / PACKING GEAR
+    ============================================================================ */
+    function renderSurvival() {
+      document.querySelectorAll("[data-stab]").forEach(b => b.classList.toggle("active", b.getAttribute("data-stab") === activeSurvivalTab));
+      const box = document.getElementById("survivalContent");
+      if (activeSurvivalTab === "drone") {
+        box.innerHTML = `<div class="drone-grid">${TRIP_DATA.droneMatrix.map(d => `
+          <div class="card" style="padding:18px;">
+            <span class="tag ${d.ok ? "tag-pine" : "tag-rose"}">${esc(d.badge)}</span>
+            <h3 style="margin:8px 0 6px; font-size:16px; font-weight:800;">${esc(d.stop)}</h3>
+            <p style="margin:0; font-size:13px; color:var(--text-body); line-height:1.6;">${esc(d.text)}</p>
+          </div>
+        `).join("")}</div>`;
+      } else if (activeSurvivalTab === "rules") {
+        box.innerHTML = `<div class="gear-grid">${TRIP_DATA.winterRules.map(r => `
+          <div class="card" style="padding:20px;">
+            <h3 style="margin:0 0 7px; font-size:16px; font-weight:800;">${esc(r.title)}</h3>
+            <p style="margin:0; font-size:13.5px; color:var(--text-body); line-height:1.68;">${esc(r.text)}</p>
+          </div>
+        `).join("")}</div>`;
+      } else {
+        let total = 0, done = 0;
+        TRIP_DATA.gearCats.forEach(c => c.items.forEach(it => { total++; if (appState.checks[it.id]) done++; }));
+        const pct = Math.round((done / total) * 100);
+        box.innerHTML = `
+          <div class="card" style="padding:16px 20px; margin-bottom:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+              <strong>随身装备核对进度：${done} / ${total} (${pct}%)</strong>
+              <button type="button" class="mini-act btn-press" id="resetGearBtn">重置清单</button>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+          </div>
+          <div class="gear-grid">${TRIP_DATA.gearCats.map(c => `
+            <div class="card" style="padding:18px;">
+              <h3 style="margin:0 0 10px; font-size:15.5px; font-weight:800;">${esc(c.title)}</h3>
+              <div class="check-stack">${c.items.map(it => {
+                const ck = !!appState.checks[it.id];
+                return `<div class="chk-row ${ck ? "is-done" : ""}"><button type="button" class="chk-box btn-press" data-gchk="${it.id}">${ck ? ICONS.check : ""}</button><span class="chk-text" data-gchk="${it.id}">${esc(it.text)}</span></div>`;
+              }).join("")}</div>
+            </div>
+          `).join("")}</div>
+        `;
+        box.querySelectorAll("[data-gchk]").forEach(el => {
+          el.addEventListener("click", () => {
+            const id = el.getAttribute("data-gchk");
+            appState.checks[id] = !appState.checks[id];
+            saveState(); renderSurvival();
+          });
+        });
+        document.getElementById("resetGearBtn").addEventListener("click", () => {
+          TRIP_DATA.gearCats.forEach(c => c.items.forEach(it => delete appState.checks[it.id]));
+          saveState(); renderSurvival();
+        });
+      }
+    }
+
+    /* ============================================================================
+       MODALS & ZERO-DEPENDENCY OFFLINE HTML EXPORTER
+    ============================================================================ */
+    function renderPhonebook() {
+      document.getElementById("phoneDirectoryList").innerHTML = TRIP_DATA.phoneDirectory.map(p => `
+        <div class="phone-row">
+          <div>
+            <div style="font-weight:700; font-size:13.5px;">${esc(p.name)}</div>
+            <div style="font-size:12px; color:var(--text-muted);">${esc(p.note)}</div>
+          </div>
+          <a href="tel:${p.tel}" class="tel-pill btn-press">${ICONS.phone}<span>${esc(p.display)}</span></a>
+        </div>
+      `).join("");
+    }
+    function openLightbox(img, title, desc, map) {
+      document.getElementById("lightboxImg").src = img;
+      document.getElementById("lightboxTitle").textContent = title;
+      document.getElementById("lightboxDesc").textContent = desc;
+      const btn = document.getElementById("lightboxMapBtn");
+      btn.href = map || "#";
+      document.getElementById("lightboxModal").classList.add("is-open");
+    }
+    function downloadOffline(daysSubset, filename, isFull) {
+      const totals = computeTotals();
+      const ledgerRows = TRIP_DATA.ledgerInit.map(b => {
+        const it = getLedgerItem(b);
+        return `<tr><td>${esc(it.module)}</td><td>${esc(it.date)}</td><td style="font-family:monospace;">${esc(it.code || appState.urgentCodes[b.id.replace("lg-", "bk-")] || "待录入")}</td><td>${fmtUsd(it.gross - it.credit)}</td><td>${it.status === "confirmed" ? "已订" : "待订"}</td></tr>`;
+      }).join("");
+      const dayBlocks = daysSubset.map(d => {
+        const w = wxData[d.cityIndex]?.[d.dateStr] || {};
+        return `<section style="background:#fff;border:1px solid #ddd;border-radius:14px;padding:16px;margin-bottom:14px;">
+          <div style="font-size:12px;color:#c2410c;font-weight:700;">${esc(d.code)} · ${esc(d.dateStr)} (${esc(d.shortDate)}) · ${esc(d.routeLabel)}</div>
+          <h2 style="margin:6px 0;">${esc(d.title)}</h2>
+          <p style="font-size:13px;color:#475569;">天气快照：${fmtTemp(w.min)}~${fmtTemp(w.max)} · ${esc(WMO_MAP[w.code] || "")} · 日照 ${esc(w.sun || "")} · 住：${esc(d.bed)}</p>
+          <p style="font-size:13px;">${esc(d.baselineNote)}</p>
+          <h4 style="margin:10px 0 6px;">分段导航</h4>
+          <ul>${d.routeStops.map(s => `<li><strong>${esc(s.step)} ${esc(s.title)}</strong> (${esc(s.leg)}) · <a href="${mapsUrl(s.mapQuery)}">Google导航</a> · ${esc(s.note)}</li>`).join("")}</ul>
+          <h4 style="margin:10px 0 6px;">重点时间轴</h4>
+          ${d.timeline.map(n => `<div style="padding:8px 10px;background:#f7f6f2;border-radius:10px;margin-bottom:8px;"><strong>${esc(n.time)} · ${esc(n.title)}</strong><p style="margin:4px 0;font-size:13px;">${esc(n.summary)}</p>${n.eat ? `<ul style="font-size:12.5px;">${n.eat.map(e => `<li>${e}</li>`).join("")}</ul>` : ""}</div>`).join("")}
+        </section>`;
+      }).join("");
+      const phones = TRIP_DATA.phoneDirectory.map(p => `<li><strong>${esc(p.name)}</strong>: <a href="tel:${p.tel}">${esc(p.display)}</a> (${esc(p.note)})</li>`).join("");
+      const html = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(isFull ? "2026 美西大环线全行程离线包" : daysSubset[0].title)}</title><style>body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:#f7f6f2;color:#0f172a;margin:0;padding:16px;line-height:1.6}a{color:#0e7490}table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{border-bottom:1px solid #e2e8f0;padding:6px;text-align:left}</style></head><body><div style="max-width:860px;margin:0 auto"><div style="background:#140d0b;color:#fff;padding:16px;border-radius:14px;margin-bottom:14px"><h1 style="margin:0 0 6px;font-size:20px">${esc(isFull ? "2026 圣诞美西大环线 · 离线执行包" : daysSubset[0].code + " · " + daysSubset[0].title)}</h1><div style="font-size:12px;color:#fed7aa">净预算约 ${fmtUsd(totals.net)}（${appState.partySize}人人均 ${fmtUsd(totals.perPerson)}） · 导出自 pages.chenge.ink/southwest.html</div></div>${dayBlocks}<section style="background:#fff;border:1px solid #ddd;border-radius:14px;padding:16px;margin-bottom:14px"><h3>预订确认号与费用快照</h3><div style="overflow-x:auto"><table><thead><tr><th>项目</th><th>日期</th><th>确认号</th><th>净额</th><th>状态</th></tr></thead><tbody>${ledgerRows}</tbody></table></div></section><section style="background:#fff;border:1px solid #ddd;border-radius:14px;padding:16px"><h3>紧急与预订电话</h3><ul style="font-size:13px">${phones}</ul></section></div></body></html>`;
+      const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+      showToast("已下载离线 HTML：" + filename);
+    }
+
+    function init() {
+      loadState();
+      applyTheme(appState.theme);
+      injectIcons();
+
+      const mHash = location.hash.match(/^#day-(\d+)$/);
+      if (mHash) {
+        const idx = Number(mHash[1]) - 1;
+        if (idx >= 0 && idx < TRIP_DATA.days.length) activeDayIdx = idx;
+      } else {
+        const todayAZ = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Phoenix" }).format(new Date());
+        const idx = TRIP_DATA.days.findIndex(d => d.dateStr === todayAZ);
+        activeDayIdx = idx >= 0 ? idx : 0;
+      }
+
+      updateClocks();
+      setInterval(updateClocks, 1000);
+      renderRouteMap();
+      renderWeatherPane();
+      renderWxMatrix();
+      renderDayTabs();
+      renderActiveDay();
+      renderUrgent();
+      renderEV();
+      renderLedger();
+      renderSurvival();
+      renderPhonebook();
+      fetchLiveWeather(false);
+
+      document.getElementById("themeToggleBtn").addEventListener("click", () => { applyTheme(appState.theme === "dark" ? "light" : "dark"); saveState(); });
+      document.getElementById("tempUnitBtn").addEventListener("click", () => { useFahrenheit = !useFahrenheit; renderWeatherPane(); renderWxMatrix(); renderActiveDayForecast(); });
+      document.getElementById("refreshWxBtn").addEventListener("click", () => fetchLiveWeather(true));
+      document.getElementById("toggleWxDrawerBtn").addEventListener("click", () => {
+        const dock = document.getElementById("telemetryDock");
+        dock.classList.toggle("is-expanded");
+        document.getElementById("wxDrawerLabel").textContent = dock.classList.contains("is-expanded") ? "收起 9 日天气矩阵" : "展开 9 日天气 / 降雪 / 日落矩阵";
+      });
+      document.querySelectorAll("[data-wx-city]").forEach(b => b.addEventListener("click", () => { activeWxCity = Number(b.getAttribute("data-wx-city")); renderWeatherPane(); }));
+      document.querySelectorAll("#bookingFilterPills [data-filter]").forEach(b => b.addEventListener("click", () => { bookingFilter = b.getAttribute("data-filter"); renderLedger(); }));
+      document.querySelectorAll("[data-split]").forEach(b => b.addEventListener("click", () => { appState.partySize = Number(b.getAttribute("data-split")); saveState(); renderLedgerSummary(); }));
+      document.getElementById("resetLedgerBtn").addEventListener("click", () => { appState.ledger = {}; saveState(); renderLedger(); showToast("已重置账本为初始预估值"); });
+      document.querySelectorAll("[data-stab]").forEach(b => b.addEventListener("click", () => { activeSurvivalTab = b.getAttribute("data-stab"); renderSurvival(); }));
+
+      const exportFull = () => downloadOffline(TRIP_DATA.days, "2026_美西大环线_全行程离线包.html", true);
+      document.getElementById("downloadFullBtnTop").addEventListener("click", exportFull);
+      document.getElementById("downloadFullBtnHero").addEventListener("click", exportFull);
+      document.getElementById("downloadFullBtnFooter").addEventListener("click", exportFull);
+
+      const openPhone = () => document.getElementById("phoneModal").classList.add("is-open");
+      document.getElementById("openPhoneBtn").addEventListener("click", openPhone);
+      document.getElementById("openPhoneBtnFooter").addEventListener("click", openPhone);
+      document.getElementById("closePhoneModalBtn").addEventListener("click", () => document.getElementById("phoneModal").classList.remove("is-open"));
+      document.getElementById("closeLightboxBtn").addEventListener("click", () => document.getElementById("lightboxModal").classList.remove("is-open"));
+      ["phoneModal", "lightboxModal"].forEach(id => {
+        document.getElementById(id).addEventListener("click", (e) => { if (e.target.id === id) e.target.classList.remove("is-open"); });
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") ["phoneModal", "lightboxModal"].forEach(id => document.getElementById(id).classList.remove("is-open"));
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>
