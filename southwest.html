@@ -636,7 +636,7 @@
           </div>
           <h1 class="hero-h1">美西大环线<br />圣诞自驾执行手册</h1>
           <p class="hero-lead">
-            2026 圣诞 9 天 8 晚（12.22 – 12.30），尔湾往返约 1,500 英里。已针对冬至短日照、锡安/塞多纳圣诞接驳车、大峡谷东门关塔、12/29 降雪预警及 Kanab 325kW V4 超充完成全线优化。
+            2026 圣诞 9 天 8 晚（12.22 – 12.30），尔湾往返约 1,500 英里。已针对冬至短日照、锡安/塞多纳圣诞接驳车、大峡谷东门关塔、12/29 降雪预警完成全线优化。
           </p>
           <div class="hero-cta-row" style="justify-content:flex-start; margin-top:16px;">
             <a href="#itinerary" class="hero-btn hero-btn--primary btn-press">
@@ -764,7 +764,7 @@
       <div class="ed-head">
         <h2 class="ed-title">王总 Model Y 冬季超充路网与借车全检</h2>
         <p class="ed-desc">
-          重要更新：Kanab 超充（Honey's Marketplace，8 桩最高 325kW V4）已投运，12/26 翻越锡安东侧无续航焦虑。冬季按续航 7.5 – 8.5 折规划，全程约 450 kWh，预计充电费约 $200（记在车主账户，提前跟王总确认结算方式）。
+          提醒：Kanab 超充（Honey's Marketplace）在 Tesla 官网还查不到，出发前在 Tesla App 确认是否已开放；12/26 以 La Verkin 酒店充满、到佩吉再补电为准。冬季按续航 7.5 – 8.5 折规划，全程约 450 kWh，预计充电费约 $200（记在车主账户，提前跟王总确认结算方式）。
         </p>
       </div>
 
@@ -1100,11 +1100,11 @@
           routeStops: [
             { step: "1 · 酒店", leg: "07:20 MST", title: "Holiday Inn La Verkin 出发", note: "务必早进园，避免停车场满后临时封路", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
             { step: "2 · 终点", leg: "~35 min", hl: true, title: "Temple of Sinawava / Riverside Walk", note: "沿河走到底即为 The Narrows 入口", mapQuery: "Temple of Sinawava, Springdale, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" },
-            { step: "3 · 园内餐", leg: "~10 min", hl: true, title: "Zion Lodge Red Rock Grill", note: "圣诞当天唯一稳定营业（11:00–20:00 三道式）", mapQuery: "Zion Lodge, Springdale, UT", fromQuery: "Temple of Sinawava, Springdale, UT" }
+            { step: "3 · 园内餐", leg: "~10 min", hl: true, title: "Zion Lodge Red Rock Grill", note: "园内全年营业；圣诞当天营业时间官网没公布，先打电话确认", mapQuery: "Zion Lodge, Springdale, UT", fromQuery: "Temple of Sinawava, Springdale, UT" }
           ],
           checklist: [
             { id: "d4-c1", tag: "抢车位", tone: "rose", text: "08:00 前驶过 Canyon Junction！车位满时 NPS 会临时关闭观景路入口" },
-            { id: "d4-c2", tag: "圣诞晚餐", tone: "canyon", text: "先打 833-778-9290 预订 Zion Lodge Red Rock Grill 圣诞三道式晚餐（11:00–20:00）" },
+            { id: "d4-c2", tag: "圣诞晚餐", tone: "canyon", text: "先打 833-778-9290 问 Zion Lodge Red Rock Grill 圣诞当天营业时间并订位" },
             { id: "d4-c3", tag: "防滑", tone: "river", text: "带冰爪鞋套走 Emerald Pools；不租干式防水服勿贸然下水 The Narrows" },
             { id: "d4-c4", tag: "充电", tone: "pine", text: "Springdale / La Verkin 无超充，今晚务必在酒店慢充补满到 95%–100%" }
           ],
@@ -1121,14 +1121,14 @@
                   mapQuery: "Temple of Sinawava, Springdale, UT", xhs: "锡安国家公园 冬天 Narrows", ig: "thenarrowszion"
                 }
               ],
-              callout: { tone: "ok", text: "今晚从 12/25 晚上起插好酒店慢充到 95%–100%，不过哪怕被占满，明天 Kanab 也已开通 325kW V4 超充！" }
+              callout: { tone: "ok", text: "今晚从 12/25 晚上起插好酒店慢充到 95%–100%，如果被占满，12/26 路上先在 Tesla App 看 Kanab 超充是否已开放，到佩吉再补电。" }
             },
             {
               id: "d4-n2", time: "12:00 / 17:00 MST", badge: "圣诞餐饮", tone: "warn",
               title: "园内 Zion Lodge 圣诞大餐 + Walmart 备粮兜底",
-              summary: "圣诞当天春田镇大部分独立餐厅歇业，唯有园内 Zion Lodge 的 Red Rock Grill 传统开放节日三道式菜单（11:00–20:00）。务必提前订位并用 12/24 买的零食/熟食兜底。",
+              summary: "圣诞当天春田镇大部分独立餐厅歇业，园内 Zion Lodge 的 Red Rock Grill 全年营业，但圣诞当天营业时间和菜单官网没公布。务必提前订位并用 12/24 买的零食/熟食兜底。",
               eat: [
-                "<b>Red Rock Grill（Zion Lodge 园内）</b>传统圣诞日 11:00–20:00 供应三道式大餐（Prime Rib / 烤猪肉 / 火腿），建议致电 <b>833-778-9290</b> 或 zionlodge.com 核实订位",
+                "<b>Red Rock Grill（Zion Lodge 园内）</b>圣诞当天营业时间和菜单官网没公布，建议致电 <b>833-778-9290</b> 或 zionlodge.com 核实订位",
                 "<b>Zion Canyon Brew Pub / Thai Sapa / Stagecoach Grille</b>：均需出发前致电确认圣诞是否开门"
               ],
               phrases: [
@@ -1149,7 +1149,7 @@
           routeStops: [
             { step: "1 · 退房", leg: "07:30 MST", title: "La Verkin 满电出发", note: "翻东侧山路谨慎使用 Autopilot/FSD", mapQuery: "186 E 500 N, La Verkin, UT 84745" },
             { step: "2 · 顺路", leg: "~38 min", hl: true, title: "Canyon Overlook Trail", note: "出隧道即到，1 mi 往返看松树弯道，零回头路！", mapQuery: "Canyon Overlook Trailhead, Mount Carmel Junction, UT", fromQuery: "186 E 500 N, La Verkin, UT 84745" },
-            { step: "3 · V4备充", leg: "~38 mi", ev: true, title: "Kanab 超充（325kW V4 新站）", note: "Honey's Marketplace 8 桩，若酒店没充饱随时补电", mapQuery: "352 S 250 E, Kanab, UT 84741", fromQuery: "Canyon Overlook Trailhead, Mount Carmel Junction, UT" },
+            { step: "3 · V4备充", leg: "~38 mi", ev: true, title: "Kanab 超充（待确认）", note: "Tesla 官网还查不到，出发前在 App 确认是否开放", mapQuery: "352 S 250 E, Kanab, UT 84741", fromQuery: "Canyon Overlook Trailhead, Mount Carmel Junction, UT" },
             { step: "4 · 羚羊谷", leg: "~73 mi", hl: true, title: "下羚羊谷 / Canyon X", note: "提前 30–45 分钟签到，严禁非透明背包", mapQuery: "Indian Route 222, Page, AZ 86040", fromQuery: "352 S 250 E, Kanab, UT 84741" },
             { step: "5 · 日落", leg: "~10 min", hl: true, title: "马蹄湾 Horseshoe Bend", note: "市政停车 $10（年卡不免），17:15 MST 日落", mapQuery: "Horseshoe Bend, Page, AZ 86040", fromQuery: "Indian Route 222, Page, AZ 86040" },
             { step: "6 · 过夜超充", leg: "~5 mi", ev: true, title: "Page Courtyard 超充 (150kW)", note: "晚间充到 90%–95%，迎接明天最长 280 mi", mapQuery: "600 Clubhouse Dr, Page, AZ 86040", fromQuery: "Horseshoe Bend, Page, AZ 86040" }
@@ -1163,7 +1163,7 @@
             {
               id: "d5-n1", time: "08:15 MST", badge: "动线去重亮点", tone: "peak",
               title: "穿隧道顺路走 Canyon Overlook Trail",
-              summary: "退房后走 US-9 东出锡安隧道，隧道口右手边小停车场即 Canyon Overlook。往返约 1 英里、耗时 45 分钟，晨光照在 Pine Creek 弯道红岩上非常立体，且比原方案 12/24 专门跑两遍省力得多。下山后若电量偏低，可在刚开通的 Kanab V4 超充（8 桩 325kW）快速补 10 分钟。",
+              summary: "退房后走 US-9 东出锡安隧道，隧道口右手边小停车场即 Canyon Overlook。往返约 1 英里、耗时 45 分钟，晨光照在 Pine Creek 弯道红岩上非常立体，且比原方案 12/24 专门跑两遍省力得多。下山后若电量偏低，先在 Tesla App 看 Kanab 超充是否已开放。",
               pois: [
                 {
                   name: "Canyon Overlook Trail", photo: "assets/southwest/canyon-overlook.jpg",
@@ -1228,7 +1228,7 @@
             {
               id: "d6-n1", time: "07:00 – 12:00 MST", badge: "补阿甘点 + 谷底团", tone: "peak",
               title: "07:00 出发 → 阿甘点打卡 → 纪念碑谷纳瓦霍导览团",
-              summary: "早上 06:30 佩吉打包早餐（如 Ranch House Grille 外带或酒店早餐），07:00 准点发车。约 09:10 到阿甘正传拍摄点（US-163 Mile Marker 13，原路书漏掉的经典公路机位），09:45 到游客中心报 1.5–2 小时纳瓦霍导游团进谷（门票约 $8/人，年卡不免）。",
+              summary: "早上 06:30 佩吉打包早餐（如 Ranch House Grille 外带或酒店早餐），07:00 准点发车。约 09:10 到阿甘正传拍摄点（US-163 Mile Marker 13，原路书漏掉的经典公路机位），09:45 到游客中心报 1.5–2 小时纳瓦霍导游团进谷（门票 $10/人 + $15/车，年卡不免）。",
               pois: [
                 {
                   name: "Forrest Gump Point (US-163)", photo: "assets/southwest/forrest-gump.jpg",
@@ -1406,7 +1406,7 @@
         }
       ],
       csrCredits: [
-        { title: "The Edit $250 × 2", big: "用 1 笔", text: "给维加斯 Mandalay Bay 12/22–24（Chase Travel 筛 The Edit 选 Pay now 预付），送 $100 餐饮额度（不含小费/停车/度假村费）及双早。第 2 笔本趟用不上。" },
+        { title: "The Edit $250 × 2", big: "用 1 笔", text: "给维加斯 Mandalay Bay 12/22–24（Chase Travel 筛 The Edit 选 Pay now 预付），送 $100 餐饮额度（不含小费/停车/度假村费）；Chase 页面没列早餐，入住时问。第 2 笔本趟用不上。" },
         { title: "2026 IHG 酒店 $250", big: "给锡安", text: "Holiday Inn La Verkin - Zion Park 12/24–26 两晚，在 Chase Travel 预付且确认页面显示可用 $250 指定品牌额度，预计抵后自付约 $30。" },
         { title: "StubHub $150", big: "买演出票", text: "必须先在 Chase Benefits / Offers 点击激活 Activate！12/31 前在 StubHub 或 viagogo 直购 12/23 维加斯演出票才算下半年额度。" },
         { title: "餐饮 $150", big: "先查账单", text: "仅限 OpenTable Exclusive Tables（维加斯有 Lotus of Siam、Sparrow+Wolf 等 6 家）。12/12 在 Ocean 48 若已刷掉 CSR 则下半年额度已用尽。" }
@@ -1415,10 +1415,10 @@
         { id: "bk-vegas", order: "1", title: "Mandalay Bay 12/22–24", sub: "Chase Travel · The Edit 预付 · 估 $184 → 自付 ~$0", note: "Google 无免费取消价；如有酒店高卡先 Match MGM Pearl 免 $40 停车", map: "3950 S Las Vegas Blvd, Las Vegas, NV 89119", phone: "(702) 632-7777" },
         { id: "bk-zion", order: "2", title: "Holiday Inn La Verkin 12/24–26", sub: "Chase Travel · IHG $250 预付 · 估 $280 → 自付 ~$30", note: "酒店配 4 个 Tesla 慢充位；订前确认页面标明触发 $250 额度", map: "186 E 500 N, La Verkin, UT 84745", phone: "(435) 359-4881" },
         { id: "bk-page", order: "3", title: "佩吉住宿 12/26（1 晚）", sub: "Best Western $148（含早）或 Lake Powell Resort $150", note: "Best Western 官网 $178 可免费取消到 12/23；Courtyard 约 $162（超充就在楼下）", map: "716 Rimview Dr, Page, AZ 86040", phone: "(928) 645-8868" },
-        { id: "bk-gc", order: "4", title: "大峡谷 Yavapai Lodge 12/27–28", sub: "Super.com 含税约 $369（不可退）/ 官网 $333/晚（12/25前可退）", note: "园内离 Mather Point 仅 5 分钟，无餐饮主餐厅（留咖啡和酒吧）", map: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", phone: "(928) 638-4001" },
+        { id: "bk-gc", order: "4", title: "大峡谷 Yavapai Lodge 12/27–28", sub: "12/21 复查：Super.com 低价已没；官网两晚含税 $720（到达前 48 小时可免费取消）", note: "园内离 Mather Point 仅 5 分钟，无餐饮主餐厅（留咖啡和酒吧）；嫌贵可改住园外：Williams 两晚含税约 $295，或 Tusayan 一晚 + Flagstaff 一晚约 $390", map: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", phone: "(928) 638-4001" },
         { id: "bk-sedona", order: "5", title: "塞多纳 Oak Creek Terrace 12/29", sub: "Booking.com 含税约 $176（免费取消到 12/25）", note: "在 89A 溪谷边，若遇降雪注意从南面经 AZ-179 慢速上行", map: "4548 N State Route 89A, Sedona, AZ 86336", phone: "(928) 282-3562" },
         { id: "bk-antelope", order: "6", title: "下羚羊谷 / Canyon X 导览 12/26", sub: "优先 Ken's / Dixie's 11:30–13:30 场次", note: "冬季圣诞周极易售罄；严守 Clear Bag 全透明袋规定", map: "Indian Route 222, Page, AZ 86040", phone: "(928) 645-6997" },
-        { id: "bk-dining", order: "7", title: "三顿关键圣诞正餐锁位", sub: "12/25 Zion Lodge · 12/28 El Tovar · 12/29 Elote/Mariposa", note: "圣诞当天锡安仅有 Red Rock Grill 稳定营业；Elote Cafe 仅限订位", map: "1 El Tovar Rd, Grand Canyon Village, AZ 86023", phone: "(833) 778-9290" },
+        { id: "bk-dining", order: "7", title: "三顿关键圣诞正餐锁位", sub: "12/25 Zion Lodge · 12/28 El Tovar · 12/29 Elote/Mariposa", note: "圣诞当天锡安一带餐厅都没公布营业时间，Red Rock Grill 先打电话；Elote Cafe 仅限订位", map: "1 El Tovar Rd, Grand Canyon Village, AZ 86023", phone: "(833) 778-9290" },
         { id: "bk-show", order: "8", title: "维加斯演出票（12/23 晚）", sub: "先激活 Chase Offer 再上 StubHub 买", note: "12/31 前入账触发下半年 $150 返现；顺手备好 $80 国家公园居民年卡预算", map: "Las Vegas Strip, NV", phone: "" }
       ],
       evLegs: [
@@ -1426,7 +1426,7 @@
         { day: "12/23 D2", leg: "维加斯市内 · 短途", station: "Mandalay 代客慢充 / 市区 V3", tip: "睡前去市区超充补到 90%，次日直接上路", map: "Tesla Supercharger, Las Vegas, NV" },
         { day: "12/24 D3", leg: "维加斯 → 锡安 · 160 mi", station: "St. George (250kW) + 酒店慢充", tip: "Convention Center Dr 最快，顺路去 Hurricane Walmart", map: "1835 S Convention Center Dr, St George, UT 84790" },
         { day: "12/25 D4", leg: "锡安主峡谷 · 短途", station: "Holiday Inn La Verkin（4 慢充）", tip: "周边无超充，今晚务必插着补满到 95%+", map: "186 E 500 N, La Verkin, UT 84745" },
-        { day: "12/26 D5", leg: "锡安 → 佩吉 · 120 mi", station: "Kanab 新站 (325kW V4) + Page (150kW)", tip: "Kanab Honey's Marketplace 已投运！佩吉当晚充到 90%+", map: "352 S 250 E, Kanab, UT 84741" },
+        { day: "12/26 D5", leg: "锡安 → 佩吉 · 120 mi", station: "Page (150kW)；Kanab 待确认", tip: "Kanab 站 Tesla 官网还查不到，以佩吉当晚充到 90%+ 为准", map: "352 S 250 E, Kanab, UT 84741" },
         { day: "12/27 D6", leg: "佩吉 → 纪念碑谷 → 大峡谷 · 280 mi", station: "Kayenta (250kW) + Tusayan (12桩)", tip: "Kayenta 充到 85% 即可（省 15–20 min 保东门日落）", map: "Tesla Supercharger, Kayenta, AZ" },
         { day: "12/28 D7", leg: "大峡谷南缘 · 短途", station: "Tusayan (12桩) 或 Williams (12桩)", tip: "晚上补足，明早出发别低于 60%", map: "Tesla Supercharger, Tusayan, AZ" },
         { day: "12/29 D8", leg: "大峡谷 → 塞多纳 · 115 mi", station: "Flagstaff (150kW) → 塞多纳 (72kW)", tip: "Flagstaff 先充够！塞多纳 14 桩但仅 72kW 较慢", map: "Tesla Supercharger, Flagstaff, AZ" },
@@ -1454,12 +1454,12 @@
         { id: "lg-vegas", module: "维加斯 Mandalay Bay (2晚)", date: "12/22–24", gross: 184, credit: 184, status: "pending", note: "The Edit 第 1 笔 $250 抵完余量作废；另送 $100 餐饮" },
         { id: "lg-zion", module: "锡安 Holiday Inn La Verkin (2晚)", date: "12/24–26", gross: 280, credit: 250, status: "pending", note: "IHG 指定品牌 $250 额度，预估自付约 $30" },
         { id: "lg-page", module: "佩吉住宿 (1晚)", date: "12/26", gross: 148, credit: 0, status: "pending", note: "Best Western $148 含早 / Lake Powell $150" },
-        { id: "lg-gc", module: "大峡谷 Yavapai Lodge (2晚)", date: "12/27–28", gross: 369, credit: 0, status: "pending", note: "Super.com 不可退 $369 / 官网可退 $333/晚" },
+        { id: "lg-gc", module: "大峡谷 Yavapai Lodge (2晚)", date: "12/27–28", gross: 720, credit: 0, status: "pending", note: "官网两晚含税 $720（到达前 48 小时可免费取消）；园外 Williams 约 $295，待定" },
         { id: "lg-sedona", module: "塞多纳 Oak Creek Terrace (1晚)", date: "12/29", gross: 176, credit: 0, status: "pending", note: "Booking.com 免费取消至 12/25" },
         { id: "lg-park", module: "国家公园年卡 + 马蹄湾停车", date: "12/24–26", gross: 90, credit: 0, status: "pending", note: "居民年卡 $80（免锡安+大峡谷+塞多纳）+ 马蹄湾 $10" },
         { id: "lg-show", module: "维加斯演出票 (StubHub)", date: "12/23", gross: 150, credit: 150, status: "pending", note: "先在 Chase Offers 激活再下单，上限 $150" },
         { id: "lg-antelope", module: "下羚羊谷 / Canyon X 导览", date: "12/26", gross: 180, credit: 0, status: "pending", note: "按实际人数填写含纳瓦霍税费总价" },
-        { id: "lg-mv", module: "纪念碑谷门票 + 导览团", date: "12/27", gross: 220, credit: 0, status: "pending", note: "纳瓦霍门票 $8/人 + 导览团，年卡不免" },
+        { id: "lg-mv", module: "纪念碑谷门票 + 导览团", date: "12/27", gross: 220, credit: 0, status: "pending", note: "纳瓦霍门票 $10/人 + $15/车 + 导览团，年卡不免" },
         { id: "lg-parking", module: "Mandalay 自助停车 (2晚)", date: "12/22–24", gross: 40, credit: 0, status: "pending", note: "MGM Pearl 会员可免为 $0" },
         { id: "lg-ev", module: "Model Y 全程超充 (~450 kWh)", date: "全程", gross: 200, credit: 0, status: "pending", note: "冬季按 $0.42–0.50/kWh 估算，结算给王总" }
       ],
@@ -1475,7 +1475,7 @@
         { title: "时区统一规则（冬令时）", text: "加州与内华达州为 PST (UTC-8)。12 月冬季犹他州、亚利桑那州及纳瓦霍部落全部统一为 MST (UTC-7)，比加州快 1 小时。即 12/24 进犹他拨快 1 小时，12/30 回加州拨慢 1 小时，中间 6 天完全无需再换算！" },
         { title: "圣诞假期特殊开放表", text: "锡安：12/24–25 可自驾进主峡谷，12/26–1/2 恢复强制班车。羚羊谷 & 纪念碑谷：12/25 与 1/1 闭园，其余日正常开放（纪念碑谷冬季 14:30 停入谷）。塞多纳接驳车：12/17–1/3 每天 07:00–17:30（仅 12/25 停运）。" },
         { title: "12/29 降雪与高原黑冰应对", text: "大峡谷南缘与 Flagstaff 海拔达 7,000 ft，12/29–30 预报有小到中雪。大峡谷冬季撒煤渣不撒盐，跟车拉大距离防崩玻璃；出发前查 az511.gov 与 udottraffic.utah.gov，89A 结冰立即切 I-17 → AZ-179。" },
-        { title: "2026 国家公园年卡政策", text: "America the Beautiful 年卡分美国居民 $80（美国驾照/绿卡/护照）与非居民 $250。只要同车有 1 名居民购入 $80 年卡，即可免锡安($35)+大峡谷($35)+塞多纳停车($5)+鲍威尔湖($30)。马蹄湾($10)与纪念碑谷($8/人)不适用。" }
+        { title: "2026 国家公园年卡政策", text: "America the Beautiful 年卡分美国居民 $80（美国驾照/绿卡/护照）与非居民 $250。只要同车有 1 名居民购入 $80 年卡，即可免锡安($35)+大峡谷($35)+塞多纳停车($5)+鲍威尔湖($30)。马蹄湾($10)与纪念碑谷（$10/人 + $15/车）不适用。" }
       ],
       gearCats: [
         { title: "证件、卡片与车辆必需", items: [
@@ -1508,7 +1508,7 @@
         { name: "AZ 511 / UT 511 实时路况", note: "冰雪封路查询（或直接开网页）", display: "511", tel: "511" },
         { name: "Mandalay Bay 维加斯", note: "3950 S Las Vegas Blvd · 12/22–24", display: "(702) 632-7777", tel: "+17026327777" },
         { name: "Holiday Inn La Verkin - Zion", note: "186 E 500 N · 12/24–26 · 确认慢充位", display: "(435) 359-4881", tel: "+14353594881" },
-        { name: "Zion Lodge / Red Rock Grill", note: "12/25 圣诞三道式大餐订位", display: "(833) 778-9290", tel: "+18337789290" },
+        { name: "Zion Lodge / Red Rock Grill", note: "12/25 问营业时间并订位", display: "(833) 778-9290", tel: "+18337789290" },
         { name: "Best Western View of Lake Powell", note: "716 Rimview Dr, Page · 12/26", display: "(928) 645-8868", tel: "+19286458868" },
         { name: "Ken's Tours 下羚羊谷", note: "Indian Route 222, Page · 12/26", display: "(928) 645-6997", tel: "+19286456997" },
         { name: "Dixie's Lower Antelope Canyon", note: "下羚羊谷备选运营商", display: "(928) 640-1761", tel: "+19286401761" },
