@@ -1169,62 +1169,64 @@
         },
         {
           code: "D4", dateStr: "2026-12-26", shortDate: "12/26 周六", theme: "布莱斯雪景", cityIndex: 6,
-          title: "圣乔治 ↔ 布莱斯峡谷 Bryce Canyon（雪中石林）",
-          routeLabel: "往返约 286 mi · 单程约 2h40 · MST",
-          baselineNote: "海拔约 2,400 m，26 日预报 -9°C ~ -1°C、多云无新雪。12/21 刚下过一场小雪，但积雪可能不厚，出发前先看 NPS 摄像头。去程走 I-15 → UT-20 → US-89 → UT-12，15:45 前返程少走夜路。",
+          title: "圣乔治 ↔ 布莱斯峡谷 Bryce Canyon（看完日落再回）",
+          routeLabel: "往返约 290 mi · 单程约 2h40 · MST",
+          baselineNote: "12/26 早上更新：晴，最高约 1°C，夜里 -9°C，早上风大体感约 -20°C。凌晨 3 点 UDOT：I-15、UT-20、US-89、UT-12 全程干、无管制。主方案看完 17:17 日落再回；下午 4 点起风下雪或来路见冰，就不等日落直接回。",
           cover: "assets/southwest/bryce-canyon.svg",
           droneStatus: "严格禁飞", droneTone: "rose",
           bed: "Staybridge Suites ST GEORGE（第 2 晚 · 已订含早）",
-          routeUrl: "https://www.google.com/maps/dir/1301+Sunland+Dr,+St+George,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT/Bryce+Point,+Bryce+Canyon+National+Park,+UT/26+S+Main+St,+Bryce+Canyon+City,+UT/1301+Sunland+Dr,+St+George,+UT",
+          routeUrl: "https://www.google.com/maps/dir/1301+Sunland+Dr,+St+George,+UT/5249+W+3650+S,+Cedar+City,+UT/26+S+Main+St,+Bryce+Canyon+City,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT/Bryce+Point,+Bryce+Canyon+National+Park,+UT/Inspiration+Point,+Bryce+Canyon+National+Park,+UT/1301+Sunland+Dr,+St+George,+UT",
           routeStops: [
-            { step: "1 · 出发", leg: "06:45 MST", title: "圣乔治 90%+ 电量出发", note: "先查 UDOT 路况；走 I-15 → UT-20 → US-89 → UT-12", mapQuery: "1301 Sunland Dr, St George, UT 84790" },
-            { step: "2 · 石林", leg: "~143 mi", hl: true, title: "Sunrise Point → Sunset Point", note: "约 09:30 到；上午光线最好，先看圆形剧场全景", mapQuery: "Sunset Point, Bryce Canyon National Park, UT", fromQuery: "1301 Sunland Dr, St George, UT 84790" },
-            { step: "3 · 步道", leg: "步行 2–3h", hl: true, title: "Queen's Garden + Navajo Loop", note: "约 3 mi，必须冰爪；Wall Street 一侧冬季关闭，走 Two Bridges 一侧", mapQuery: "Sunrise Point, Bryce Canyon National Park, UT", fromQuery: "Sunset Point, Bryce Canyon National Park, UT" },
-            { step: "4 · 午饭+超充", leg: "~4 mi", ev: true, title: "Bryce Canyon City 超充 (8 桩)", note: "26 S Main St，Ruby's Inn 旁；第三方资料，出发前在 Tesla App 确认", mapQuery: "26 S Main St, Bryce Canyon City, UT 84764", fromQuery: "Sunrise Point, Bryce Canyon National Park, UT" },
-            { step: "5 · 观景", leg: "~6 mi", hl: true, title: "Inspiration Point → Bryce Point", note: "雪后南段观景路可能临时封闭，圆形剧场一带优先除雪", mapQuery: "Bryce Point, Bryce Canyon National Park, UT", fromQuery: "26 S Main St, Bryce Canyon City, UT 84764" },
-            { step: "6 · 返程", leg: "15:45 MST", ev: true, title: "回圣乔治 + 250kW 超充", note: "约 18:30 到，充到 90%，明早 07:00 去佩吉", mapQuery: "1835 S Convention Center Dr, St George, UT 84790", fromQuery: "Bryce Point, Bryce Canyon National Park, UT" }
+            { step: "1 · 出发", leg: "09:30 MST", title: "吃完早饭从圣乔治出发", note: "走 I-15 → UT-20 → US-89 → UT-12；时间都是估的", mapQuery: "1301 Sunland Dr, St George, UT 84790" },
+            { step: "2 · 超充", leg: "~10:20", ev: true, title: "Cedar City 超充", note: "5249 W 3650 S，充 15–20 分钟回到 80%", mapQuery: "5249 W 3650 S, Cedar City, UT 84720", fromQuery: "1301 Sunland Dr, St George, UT 84790" },
+            { step: "3 · 午饭+超充", leg: "~12:20", ev: true, title: "布莱斯门口：午饭、充电、租冰爪", note: "超充 26 S Main St 充到 90%；冰爪在 Ruby's Inn Winter Activity Center 租，$10 一双，18:00 关门", mapQuery: "26 S Main St, Bryce Canyon City, UT 84764", fromQuery: "5249 W 3650 S, Cedar City, UT 84720" },
+            { step: "4 · 崖边步道", leg: "~13:20", hl: true, title: "Sunset Point → Sunrise Point", note: "沿崖边走，先看圆形剧场全景", mapQuery: "Sunset Point, Bryce Canyon National Park, UT", fromQuery: "26 S Main St, Bryce Canyon City, UT 84764" },
+            { step: "5 · 下谷底", leg: "~14:00", hl: true, title: "Queen's Garden 来回", note: "1–2 小时，一定穿冰爪；Navajo Loop 和 Wall Street 封闭", mapQuery: "Sunrise Point, Bryce Canyon National Park, UT", fromQuery: "Sunset Point, Bryce Canyon National Park, UT" },
+            { step: "6 · 日落", leg: "16:00–17:17", hl: true, title: "Bryce Point → Inspiration Point 日落", note: "先开去 Bryce Point，16:45 到 Inspiration Point 等 17:17 日落", mapQuery: "Inspiration Point, Bryce Canyon National Park, UT", fromQuery: "Bryce Point, Bryce Canyon National Park, UT" },
+            { step: "7 · 返程", leg: "17:30 MST", title: "还冰爪 → Cedar City 晚饭 → 回酒店", note: "冰爪 18:00 前还；约 19:15 在 Cedar City 吃 Mandarin 中餐，约 21:00 到酒店", mapQuery: "1301 Sunland Dr, St George, UT 84790", fromQuery: "Inspiration Point, Bryce Canyon National Park, UT" }
           ],
           checklist: [
-            { id: "d4-b1", tag: "路况", tone: "rose", text: "06:30 查 UDOT（I-15 / UT-20 / US-89 / UT-12）与 NPS Bryce 警报；有雪管制或结冰就推迟出发或放弃，别硬开王总的车" },
-            { id: "d4-b2", tag: "防滑", tone: "canyon", text: "冰爪必带：石林步道坡陡、背阴处压实成冰；没有冰爪只走崖顶观景点" },
-            { id: "d4-b3", tag: "保暖", tone: "river", text: "全天 -9°C ~ -1°C，比锡安低约 10°C：羽绒、帽子、手套、保温杯热水" },
-            { id: "d4-b4", tag: "年卡", tone: "amber", text: "Bryce 门票 $35/车，用昨天在锡安买的 $80 居民年卡免费进，带好驾照" },
-            { id: "d4-b5", tag: "充电", tone: "pine", text: "低温爬升耗电明显增加，中午在 Bryce Canyon City 补到 85%+；晚上回圣乔治 250kW 超充充到 90%" },
+            { id: "d4-b1", tag: "路况", tone: "rose", text: "凌晨 3 点 UDOT 显示去程几条路全程干；下午 4 点起风下雪，或来路见冰，就别等日落直接回" },
+            { id: "d4-b2", tag: "防滑", tone: "canyon", text: "下 Queen's Garden 一定穿冰爪：Ruby's Inn Winter Activity Center 租，$10 一双，18:00 关门，回程前还" },
+            { id: "d4-b3", tag: "保暖", tone: "river", text: "最高约 1°C，夜里 -9°C，早上体感约 -20°C：最厚的羽绒、帽子、手套、保温杯热水" },
+            { id: "d4-b4", tag: "年卡", tone: "amber", text: "用昨天在锡安买的 $80 年卡进园，带好证件" },
+            { id: "d4-b5", tag: "充电", tone: "pine", text: "Cedar City 充回 80%，布莱斯门口充到 90%，晚上回圣乔治再充，明天去佩吉" },
           ],
           timeline: [
             {
-              id: "d4-b-n1", time: "06:45 – 09:30 MST", badge: "早出发", tone: "default",
-              title: "圣乔治 → 布莱斯峡谷",
-              summary: "走 I-15 北上转 UT-20、US-89、UT-12，约 143 英里、2 小时 40 分。比穿锡安隧道的 UT-9 略远但更快，也把 Canyon Overlook 留给明天顺路走，不重复。",
-              callout: { tone: "warn", text: "雪景要看运气：Open-Meteo 估算 12/21 降雪约 1 cm，到 26 日前无新雪。先看 NPS 官网摄像头；若积雪很少，也可改回锡安（26 日起必须坐班车）。" }
+              id: "d4-b-n1", time: "09:30 – 12:20 MST", badge: "出发", tone: "default",
+              title: "圣乔治 → Cedar City 超充 → 布莱斯门口",
+              summary: "吃完早饭约 9:30 出发，10:20 左右在 Cedar City 超充（5249 W 3650 S）充 15–20 分钟回到 80%，再走 UT-20、US-89、UT-12，约 12:20 到布莱斯门口。先在 26 S Main St 超充充到 90%，一边吃午饭，一边在 Ruby's Inn Winter Activity Center 租冰爪（$10 一双）。",
+              callout: { tone: "ok", text: "凌晨 3 点 UDOT：I-15、UT-20、US-89、UT-12 全程干，没有限制；昨晚 US-89 的雪和冰已经没了。进园的 UT-63 和园内道路没查到。" }
             },
             {
-              id: "d4-b-n2", time: "09:30 – 12:30 MST", badge: "核心景点", tone: "peak",
-              title: "Sunrise / Sunset Point → Queen's Garden + Navajo Loop",
-              summary: "先在崖顶看圆形剧场全景，再从 Sunrise Point 下 Queen's Garden，接 Navajo Loop 的 Two Bridges 一侧回到 Sunset Point，约 3 英里、2–3 小时。Wall Street 一侧冬季因落石关闭（NPS 12/19 更新）。路面全是冰或体力不够，就只走 Sunrise – Sunset Point 之间的崖顶步道。",
+              id: "d4-b-n2", time: "13:20 – 16:00 MST", badge: "核心景点", tone: "peak",
+              title: "Sunset Point → Sunrise Point → Queen's Garden",
+              summary: "从 Sunset Point 沿崖边走到 Sunrise Point，看圆形剧场全景；约 14:00 从 Sunrise Point 下 Queen's Garden，来回 1–2 小时，原路返回。Navajo Loop 和 Wall Street 现在封闭。",
               pois: [
                 {
                   name: "Bryce Amphitheater（Sunrise / Sunset Point）", photo: "assets/southwest/bryce-canyon.svg",
                   address: "Bryce Canyon National Park, UT 84764", phone: "(435) 834-5322",
-                  note: "公园全年 24 小时开放；冬季没有园区班车，自驾到各观景点",
+                  note: "冬季没有园区班车，自驾到各观景点；冰爪一定要穿",
                   mapQuery: "Sunset Point, Bryce Canyon National Park, UT", xhs: "布莱斯峡谷 雪景 冬天", ig: "brycecanyon"
                 }
               ]
             },
             {
-              id: "d4-b-n3", time: "12:30 – 15:45 MST", badge: "午饭 & 观景点", tone: "peak",
-              title: "Bryce Canyon City 补电午饭 → Inspiration Point / Bryce Point",
-              summary: "中午出园到 Ruby's Inn 一带边吃边充。下午回园看 Inspiration Point 和 Bryce Point；南段观景路若开放、时间也够，再往 Rainbow Point 方向开一段。15:45 前返程，把 UT-12、UT-20 尽量放在天黑前走完（17:16 日落）。",
-              eat: [
-                "<span style='color:var(--accent-amber); font-weight:700;'>圣诞次日营业时间没核实，车上留一顿自带的吃的。</span>",
-                "<b>Ruby's Inn</b>（公园门口，餐厅 + 小超市，出发前打电话确认）"
-              ],
-              callout: { tone: "ok", text: "可选升级：26 日晚在 Bryce Canyon City 另订一晚。能看日落和 07:42 日出，27 日直接去佩吉约 152 mi，省掉回圣乔治的 143 mi；代价是多付一晚房费，且 Canyon Overlook 要改到 26 日去程走 UT-9 时顺路看。" }
+              id: "d4-b-n3", time: "16:00 – 17:30 MST", badge: "日落", tone: "peak",
+              title: "Bryce Point → Inspiration Point 日落",
+              summary: "16:00 开车先去 Bryce Point，16:45 到 Inspiration Point 等 17:17 日落。傍晚石林已在阴影里，主要看天色和远处的光。",
+              callout: { tone: "warn", text: "下午 4 点要是起风下雪，或者来的路上看到有冰，就别等日落，直接回。" }
             },
             {
-              id: "d4-b-n4", time: "18:30 MST", badge: "晚饭 & 充电", tone: "default",
-              title: "回圣乔治：晚饭 + 超充 90%",
-              summary: "圣乔治市区吃晚饭，顺路去 Convention Center Dr 250kW 超充充到 90%。明早 07:00 出发去佩吉，今晚把行李收好。"
+              id: "d4-b-n4", time: "17:30 – 21:00 MST", badge: "晚饭 & 回程", tone: "default",
+              title: "还冰爪 → Cedar City 晚饭 → 回圣乔治",
+              summary: "17:30 往回走，先在 18:00 前还冰爪。约 19:15 在 Cedar City 吃 Mandarin 中餐，约 21:00 回到圣乔治酒店。明天去佩吉，今晚在圣乔治把电充够、收好行李。",
+              eat: [
+                "<span style='color:var(--accent-amber); font-weight:700;'>圣诞次日营业时间没核实，车上留一顿自带的吃的。</span>",
+                "<b>Ruby's Inn</b>（公园门口，午饭）",
+                "<b>Mandarin</b>（Cedar City 中餐，晚饭）"
+              ]
             }
           ]
         },
@@ -1504,7 +1506,7 @@
         { day: "12/23 D1", leg: "尔湾 → 维加斯 · 约 260 mi", dest: "ARIA Resort, Las Vegas", arrive: "40%", station: "途中：Baker（96 桩 250kW）或 Barstow", tip: "出发 90% 左右，途中充一次到 80%。到维加斯留 40%，第二天不用急着找桩。", map: "71808 Baker Blvd, Baker, CA" },
         { day: "12/24 D2", leg: "维加斯市内 · 短途", dest: "LINQ 超充 (3993 Audrie St)", arrive: "不用设", station: "High Roller at LINQ（24 桩 250kW）", tip: "ARIA 有无可用慢充没查实，到店问前台。没有就傍晚去超充补到 80%，明早到圣乔治约 121 mi 够用。", map: "3993 Audrie St, Las Vegas, NV" },
         { day: "12/25 D3", leg: "维加斯 → 锡安 → 圣乔治 · 约 225 mi", dest: "Temple of Sinawava", arrive: "45%", station: "途中：St. George（12 桩 250kW）", tip: "留 45% 够在园里开再回圣乔治（约 54 mi）。Springdale 镇上有 8 桩 500kW 新站备用。晚上用酒店慢充，或去约 1 mi 外的超充充到 90%。", map: "1835 S Convention Center Dr, St George, UT 84790" },
-        { day: "12/26 D4", leg: "圣乔治 ↔ 布莱斯 · 往返约 290 mi", dest: "Bryce Canyon City 超充 (26 S Main St)", arrive: "20%", station: "Bryce Canyon City（8 桩 325kW）；备用 Cedar City", tip: "去程爬升约 5,000 ft，90% 出发预计剩 20% 出头；只有 80% 时车机可能加停 Cedar City。游览时充到 80%–85%，返程终点设酒店、到达 20%。", map: "26 S Main St, Bryce Canyon City, UT 84764" },
+        { day: "12/26 D4", leg: "圣乔治 ↔ 布莱斯 · 往返约 290 mi", dest: "先设 Cedar City 超充，再设 26 S Main St", arrive: "20%", station: "去程 Cedar City（5249 W 3650 S）充回 80%；布莱斯门口 26 S Main St 充到 90%", tip: "去程爬升约 5,000 ft。看完日落返程终点设酒店，到圣乔治后再充，明天去佩吉。", map: "26 S Main St, Bryce Canyon City, UT 84764" },
         { day: "12/27 D5", leg: "圣乔治 → 锡安东门 → 佩吉 · 约 195 mi", dest: "先设 Canyon Overlook，再设 Dixie's 下羚羊谷", arrive: "40%", station: "途中：Kanab（8 桩 325kW，6 月已开）", tip: "Kanab 停 15–20 分钟即可。看完马蹄湾去 Page Courtyard（8 桩 150kW）充到 90%；圣诞周可能排队，尽量当晚充完。", map: "600 Clubhouse Dr, Page, AZ 86040" },
         { day: "12/28 D6", leg: "佩吉 → 纪念碑谷 → 大峡谷 · 约 330 mi", dest: "先设 Kayenta 超充，再设 Yavapai Lodge", arrive: "20%", station: "Kayenta（8 桩 250kW，去程和回程各经过一次）", tip: "全程最吃电的一天。离开 Kayenta 前充到 85%–90%：到 Yavapai 约 154 mi 还要爬升，中间没有超充，只充 80% 预计只剩约 14%。", map: "Tesla Supercharger, Kayenta, AZ" },
         { day: "12/29 D7", leg: "大峡谷 → 塞多纳 · 约 125 mi（经 I-17、AZ-179）", dest: "Villas at Poco Diablo", arrive: "50%", station: "Yavapai Lodge East 免费慢充；途中 Flagstaff（12 桩 150kW）", tip: "NPS 写 Yavapai Lodge East 门口有 3 个 Tesla 慢充桩，免费但先到先得，入住当晚就插上。没抢到就在 Flagstaff 充到 80%。", map: "2650 S Beulah Blvd, Flagstaff, AZ" },
