@@ -735,7 +735,7 @@
       <div class="ed-head">
         <h2 class="ed-title">每日图文行程时间轴与分段导航</h2>
         <p class="ed-desc">
-          出发改到 12/23 后的 8 日主线：12/24 在维加斯囤好圣诞两天口粮（Hurricane Walmart 圣诞不开），12/25 06:00 早出发、趁无班车自驾玩一整天锡安，12/26 从圣乔治往返布莱斯峡谷看雪，12/27 起每天约 9:00 出发：12/27 经 Kanab 去佩吉、下午看下羚羊谷，12/28 纪念碑谷后从东门进大峡谷，12/29 经 Desert View、Flagstaff 和 I-17 下塞多纳（89A 峡谷段封闭），12/30 回尔湾。
+          出发改到 12/23 后的 8 日主线：12/24 在维加斯囤好圣诞两天口粮（Hurricane Walmart 圣诞不开），12/25 06:00 早出发、趁无班车自驾玩一整天锡安，12/26 从圣乔治往返布莱斯峡谷看雪，12/27 起每天约 9:00 出发：12/27 经 Kanab 去佩吉、下午看下羚羊谷，12/28 纪念碑谷跟团后进大峡谷，12/29 日出后经 Desert View、Flagstaff 和 I-17 下塞多纳（89A 峡谷段封闭），12/30 回尔湾。
         </p>
       </div>
 
@@ -1288,32 +1288,32 @@
         },
         {
           code: "D6", dateStr: "2026-12-28", shortDate: "12/28 周一", theme: "纪念碑谷+东门", cityIndex: 3,
-          title: "佩吉 → 纪念碑谷 → Kayenta → 东门进大峡谷",
+          title: "佩吉 → Kayenta → 纪念碑谷跟团 → 大峡谷",
           routeLabel: "约 300 mi · 9:00 出发 · MST",
-          baselineNote: "约 9:00 出发，约 11:15 到纪念碑谷。17 英里谷底环线现在只对导览团开放，不能自驾；门票 $10 一人，年卡不能用，冬季最后进入 14:30。跟不跟 1.5 小时环线团还没定。下午 Kayenta 充电吃饭，经 Cameron、Desert View 进大峡谷。",
+          baselineNote: "跟纪念碑谷 1:00 PM 环线团（待订；17 英里环线现在只对导览团开放，不能自驾）。约 9:00 出发，先在 Kayenta 充电吃午饭，团后回程再在 Kayenta 补 10 分钟电，约 18:00 到大峡谷酒店，天已黑，不赶日落。",
           cover: "assets/southwest/forrest-gump.jpg",
           droneStatus: "严格禁飞", droneTone: "rose",
           bed: "大峡谷：园内 Yavapai Lodge · East Room One King（已订 · [[YAV_CODE]]）",
-          routeUrl: "https://www.google.com/maps/dir/716+Rimview+Dr,+Page,+AZ/Monument+Valley+Navajo+Tribal+Park+Visitor+Center/Kayenta+Supercharger,+AZ/Cameron+Trading+Post,+AZ/Desert+View+Watchtower,+AZ/Yavapai+Lodge,+Grand+Canyon+Village,+AZ",
+          routeUrl: "https://www.google.com/maps/dir/716+Rimview+Dr,+Page,+AZ/Kayenta+Supercharger,+AZ/Monument+Valley+Navajo+Tribal+Park+Visitor+Center/Kayenta+Supercharger,+AZ/Cameron+Trading+Post,+AZ/Yavapai+Lodge,+Grand+Canyon+Village,+AZ",
           routeStops: [
-            { step: "1 · 出发", leg: "约 09:00", title: "佩吉出发（昨晚充到 95%）", note: "走 US-98 → US-160 → US-163", mapQuery: "716 Rimview Dr, Page, AZ 86040" },
-            { step: "2 · 纪念碑谷", leg: "约 11:15", hl: true, title: "纪念碑谷游客中心观景台", note: "门票 $10/人，年卡不能用；冬季最后进入 14:30；环线不能自驾", mapQuery: "Monument Valley Navajo Tribal Park Visitor Center", fromQuery: "716 Rimview Dr, Page, AZ 86040" },
-            { step: "3 · 待定", leg: "约 12:00", alt: true, title: "1.5 小时环线导览团（待定）", note: "环线只对导览团开放；不跟团就在观景台看完走", mapQuery: "Monument Valley Navajo Tribal Park Visitor Center", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
-            { step: "4 · 充电午饭", leg: "约 14:00", ev: true, title: "Kayenta 超充（8 桩）+ 午饭", note: "充到约 90% 再走，后面到大峡谷没有超充", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
-            { step: "5 · 东门", leg: "约 17:00", hl: true, title: "经 Cameron、Desert View 进大峡谷", note: "日落约 17:21，赶上算赚到；瞭望塔最后发票 15:40，日落时上不去", mapQuery: "Desert View Watchtower, Grand Canyon, AZ", fromQuery: "Tesla Supercharger, Kayenta, AZ" },
-            { step: "6 · 入住", leg: "~25 mi", title: "Yavapai Lodge", note: "已订 East Room One King，15:00–24:00 入住；天黑注意鹿", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" }
+            { step: "1 · 出发", leg: "约 09:00", title: "佩吉出发（昨晚充到 95%）", note: "走 US-98 → US-160", mapQuery: "716 Rimview Dr, Page, AZ 86040" },
+            { step: "2 · 充电午饭", leg: "约 10:40", ev: true, title: "Kayenta 超充（8 桩）+ 午饭", note: "充到约 90%，顺便吃午饭", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "716 Rimview Dr, Page, AZ 86040" },
+            { step: "3 · 观景台", leg: "约 11:50", hl: true, title: "纪念碑谷游客中心观景台", note: "门票 $10/人，年卡不能用；冬季最后进入 14:30", mapQuery: "Monument Valley Navajo Tribal Park Visitor Center", fromQuery: "Tesla Supercharger, Kayenta, AZ" },
+            { step: "4 · 跟团", leg: "13:00–14:30", hl: true, title: "环线导览团 1:00 PM（待订）", note: "12:45 到集合点 Navajo Market（Monument Valley Rd 和 US-163 路口）；团只有 9:00、11:00、13:00 三个时间", mapQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
+            { step: "5 · 补电", leg: "约 15:00", ev: true, title: "回程 Kayenta 再补约 10 分钟", note: "到大峡谷约 150 mi 没有超充，多留余量", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT" },
+            { step: "6 · 入住", leg: "约 18:00", title: "经 Cameron、东门到 Yavapai Lodge", note: "天已黑，不赶日落；Desert View 一带注意鹿", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Tesla Supercharger, Kayenta, AZ" }
           ],
           checklist: [
-            { id: "d6-c1", tag: "环线", tone: "rose", text: "纪念碑谷 17 英里环线现在只对导览团开放，不能自驾；跟团还是只看游客中心观景台，到了再定" },
+            { id: "d6-c1", tag: "跟团", tone: "rose", text: "1:00 PM 环线团还没订；12:45 到 Navajo Market 集合点。环线只对导览团开放，不能自驾" },
             { id: "d6-c2", tag: "门票", tone: "amber", text: "门票 $10 一人，国家公园年卡不能用；冬季 14:30 后不能进" },
-            { id: "d6-c3", tag: "充电", tone: "river", text: "Kayenta（8 桩）充到约 90% 再走：到 Yavapai 约 150 mi 且一路爬升，中间没有超充" },
-            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "Desert View 开往 Yavapai Lodge（约 25 mi）天黑后没有路灯，减速防鹿" }
+            { id: "d6-c3", tag: "充电", tone: "river", text: "去程 Kayenta 充到约 90%，回程再补约 10 分钟：到 Yavapai 约 150 mi 一路爬升，中间没有超充" },
+            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "东门到 Yavapai Lodge 天黑后没有路灯，减速防鹿" }
           ],
           timeline: [
             {
-              id: "d6-n1", time: "约 09:00 – 13:30 MST", badge: "纪念碑谷", tone: "peak",
-              title: "佩吉 → 纪念碑谷（环线团待定）",
-              summary: "约 9:00 出发，约 11:15 到纪念碑谷游客中心，先在观景台看 Mittens。17 英里谷底环线现在只对导览团开放，不能自驾（纳瓦霍公园官网附的 10/26 通知说暴雨冲坏了路面）。门票 $10 一人，国家公园年卡不能用，冬季最后进入 14:30。约 12:00 跟 1.5 小时环线团，还是看完观景台就走，到了再定。",
+              id: "d6-n1", time: "约 09:00 – 12:45 MST", badge: "充电 + 观景台", tone: "default",
+              title: "佩吉 → Kayenta 充电午饭 → 游客中心观景台",
+              summary: "约 9:00 出发，约 10:40 到 Kayenta 超充（8 桩）充到约 90%，顺便吃午饭。约 11:50 到纪念碑谷游客中心观景台看 Mittens（门票 $10 一人，年卡不能用）。",
               pois: [
                 {
                   name: "Monument Valley Navajo Tribal Park", photo: "assets/southwest/forrest-gump.jpg",
@@ -1324,12 +1324,18 @@
               ]
             },
             {
-              id: "d6-n2", time: "约 14:00 – 17:30 MST", badge: "充电 + 进园", tone: "default",
-              title: "Kayenta 充电吃饭 → Cameron → Desert View 进大峡谷",
-              summary: "约 14:00 在 Kayenta 超充（8 桩）充到约 90%，顺便吃午饭。经 Tuba City、Cameron 从东门进园，5 点多到 Desert View 一带，日落约 17:21，赶上算赚到。瞭望塔最后发票 15:40，日落时上不去，明早出园时可以再来。天黑后慢开约 25 英里到 Yavapai Lodge。",
-              callout: { tone: "warn", text: "Desert View 冬天没有餐饮，午饭在 Kayenta 或 Cameron Trading Post 解决。" },
+              id: "d6-n2", time: "13:00 – 14:30 MST", badge: "环线团", tone: "peak",
+              title: "纪念碑谷 1:00 PM 环线导览团（待订）",
+              summary: "17 英里谷底环线现在只对导览团开放，不能自驾（纳瓦霍公园官网附的 10/26 通知说暴雨冲坏路面）。Dineh Bekeyah 的环线团只有 9:00、11:00、13:00 三个时间，选 13:00 那场，12:45 到集合点 Navajo Market（Monument Valley Rd 和 US-163 路口），13:00 到 14:30。还没订。"
+            },
+            {
+              id: "d6-n3", time: "约 15:00 – 18:00 MST", badge: "去大峡谷", tone: "default",
+              title: "Kayenta 补电 → Cameron → 东门 → Yavapai Lodge",
+              summary: "回程路过 Kayenta 再补约 10 分钟电，经 Tuba City、Cameron 从东门进园，约 18:00 到酒店。天已黑，不赶日落；瞭望塔最后发票 15:40，明天再去。",
+              callout: { tone: "warn", text: "Desert View 冬天没有餐饮，晚饭在园内或 Tusayan 解决。" },
               eat: [
-                "午饭：<b>Kayenta</b> 超充附近快餐，或顺路 <b>Cameron Trading Post</b>（纳瓦霍炸饼塔可）",
+                "午饭：<b>Kayenta</b> 超充附近",
+                "路上：<b>Cameron Trading Post</b>（纳瓦霍炸饼塔可）",
                 "晚饭：园内 <b>Yavapai Tavern</b>（16:00–20:00）或去 Tusayan 吃 <b>Plaza Bonita</b>、<b>Big E Steakhouse</b>"
               ]
             }
@@ -1337,52 +1343,52 @@
         },
         {
           code: "D7", dateStr: "2026-12-29", shortDate: "12/29 周二", theme: "大峡谷日出→塞多纳", cityIndex: 4,
-          title: "大峡谷（可选日出）→ Desert View → Flagstaff → I-17 → 塞多纳",
-          routeLabel: "约 160 mi · 9:00 出发 · 89A 封闭走 I-17",
-          baselineNote: "日出 07:38 可选。约 9:00 往东走，经 Desert View（瞭望塔 9 点开）、Cameron 到 Flagstaff 充电吃饭，再走 I-17 转 AZ-179，约 14:00 到塞多纳。89A Oak Creek Canyon 峡谷段封闭，不走。",
+          title: "大峡谷日出 + Ooh Aah Point → Desert View → Flagstaff → 塞多纳",
+          routeLabel: "约 160 mi · 约 12:30 往东走 · 89A 封闭走 I-17",
+          baselineNote: "7:38 Mather Point 日出（Phoenix 去，小凤随意）。上午首选坐橙线接驳车走 South Kaibab 到 Ooh Aah Point，备选自驾 Hermit Road，还没定。约 12:30 往东走，经瞭望塔、Cameron、Flagstaff 充电，走 I-17 转 AZ-179，约 16:30 到塞多纳。",
           cover: "assets/southwest/grand-canyon-rim.jpg",
           droneStatus: "大峡谷禁飞 · 塞多纳限区", droneTone: "amber",
           bed: "塞多纳：Villas at Poco Diablo · Studio Suite（已订 · Chase Travel，16:00 入住，不可退）",
           routeUrl: "https://www.google.com/maps/dir/Mather+Point,+Grand+Canyon,+AZ/Desert+View+Watchtower,+AZ/Cameron+Trading+Post,+AZ/5650+US-89,+Flagstaff,+AZ/Bell+Rock+Trailhead,+Sedona,+AZ/200+Oak+Creek+Cliffs+Dr,+Sedona,+AZ",
           routeStops: [
-            { step: "1 · 日出（可选）", leg: "07:38", alt: true, title: "Mather Point 日出", note: "从 Yavapai 开车约 5 分钟；起不来就跳过", mapQuery: "Mather Point, Grand Canyon Village, AZ" },
-            { step: "2 · 出发", leg: "约 09:00", title: "往东开 Desert View Drive", note: "沿途观景点随停", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
-            { step: "3 · 瞭望塔", leg: "~25 mi", hl: true, title: "Desert View 瞭望塔", note: "9 点开；冬天没有餐饮", mapQuery: "Desert View Watchtower, Grand Canyon, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
-            { step: "4 · 充电午饭", leg: "~80 mi", ev: true, title: "Flagstaff 超充（US-89 5650 号）", note: "24 桩 250kW；充电时吃午饭", mapQuery: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" },
-            { step: "5 · 红岩路", leg: "~55 mi", hl: true, title: "I-17 → AZ-179 进塞多纳", note: "约 14:00 到；迎面正对 Bell Rock", mapQuery: "Bell Rock Trailhead, Sedona, AZ", fromQuery: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ" },
-            { step: "6 · 下午", leg: "14:00 起", hl: true, title: "Cathedral Rock / Bell Rock 走走", note: "接驳车运营时 Cathedral Rock 停车场关，停 1294 SR 179 换乘", mapQuery: "1294 State Route 179, Sedona, AZ 86336", fromQuery: "Bell Rock Trailhead, Sedona, AZ" },
-            { step: "7 · 日落", leg: "约 17:25", hl: true, title: "Airport Mesa 日落", note: "紧邻机场禁飞无人机，停车位少早点到", mapQuery: "Airport Mesa, Sedona, AZ", fromQuery: "1294 State Route 179, Sedona, AZ 86336" },
-            { step: "8 · 入住", leg: "~10 mi", title: "Villas at Poco Diablo", note: "16:00 入住 / 11:00 退房，不可退；度假村费与能源附加费到店另付", mapQuery: "200 Oak Creek Cliffs Dr, Sedona, AZ 86336", fromQuery: "Airport Mesa, Sedona, AZ" }
+            { step: "1 · 日出", leg: "07:38", hl: true, title: "Mather Point 日出", note: "从 Yavapai 开车约 5 分钟；Phoenix 去，小凤随意", mapQuery: "Mather Point, Grand Canyon Village, AZ" },
+            { step: "2 · 首选步道", leg: "约 09:30", hl: true, title: "橙线接驳车 → South Kaibab → Ooh Aah Point", note: "游客中心上车；往返 2.9 km、1–2 小时；上段可能结冰，要冰爪", mapQuery: "South Kaibab Trailhead, Grand Canyon, AZ", fromQuery: "Grand Canyon Visitor Center, AZ" },
+            { step: "2 · 备选", leg: "约 09:30", alt: true, title: "自驾 Hermit Road", note: "12 到 2 月私家车可进，沿路观景点随停", mapQuery: "Hermits Rest, Grand Canyon, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
+            { step: "3 · 瞭望塔", leg: "约 12:30 出发", hl: true, title: "Desert View 瞭望塔", note: "最后发票 15:40；冬天没有餐饮", mapQuery: "Desert View Watchtower, Grand Canyon, AZ", fromQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023" },
+            { step: "4 · 充电", leg: "~80 mi", ev: true, title: "Flagstaff 超充（US-89 5650 号）", note: "24 桩 250kW；顺便吃点东西", mapQuery: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" },
+            { step: "5 · 红岩路", leg: "~55 mi", hl: true, title: "I-17 → AZ-179 进塞多纳", note: "约 16:30 到；迎面正对 Bell Rock", mapQuery: "Bell Rock Trailhead, Sedona, AZ", fromQuery: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ" },
+            { step: "6 · 日落", leg: "约 17:20", alt: true, title: "Airport Mesa 日落（赶得上就去）", note: "紧邻机场禁飞无人机，停车位少", mapQuery: "Airport Mesa, Sedona, AZ", fromQuery: "Bell Rock Trailhead, Sedona, AZ" },
+            { step: "7 · 入住", leg: "~10 mi", title: "Villas at Poco Diablo", note: "16:00 入住 / 11:00 退房，不可退；度假村费与能源附加费到店另付", mapQuery: "200 Oak Creek Cliffs Dr, Sedona, AZ 86336", fromQuery: "Airport Mesa, Sedona, AZ" }
           ],
           checklist: [
-            { id: "d7-c1", tag: "日出可选", tone: "canyon", text: "想看日出就 07:15 出门去 Mather Point（约 -4°C 风大，穿最厚的）；起不来就跳过" },
-            { id: "d7-c2", tag: "89A 封闭", tone: "rose", text: "89A Oak Creek Canyon 峡谷段 11 月被洪水冲毁仍封闭（ADOT），Flagstaff 下塞多纳走 I-17 → AZ-179；出发前看 az511.gov 有没有雪" },
-            { id: "d7-c3", tag: "充电", tone: "river", text: "Flagstaff US-89 超充（24 桩 250kW）充够，明天回家路上还要充两次" },
+            { id: "d7-c1", tag: "日出", tone: "canyon", text: "07:10 左右出门去 Mather Point，约 -4°C 风大，穿最厚的" },
+            { id: "d7-c2", tag: "冰爪", tone: "pine", text: "South Kaibab 上段可能结冰，走 Ooh Aah Point 要穿冰爪；不想走就改自驾 Hermit Road" },
+            { id: "d7-c3", tag: "89A 封闭", tone: "rose", text: "89A Oak Creek Canyon 峡谷段 11 月被洪水冲毁仍封闭（ADOT），Flagstaff 下塞多纳走 I-17 → AZ-179；出发前看 az511.gov 有没有雪" },
             { id: "d7-c4", tag: "订位", tone: "amber", text: "Elote Cafe 只接受订位（周二到周六 17:00 起）" }
           ],
           timeline: [
             {
-              id: "d7-n1", time: "07:38（可选）– 12:00 MST", badge: "南缘 + 东段", tone: "peak",
-              title: "可选日出 → Desert View Drive → 瞭望塔",
-              summary: "日出 07:38，想看就去 Mather Point，离 Yavapai Lodge 开车约 5 分钟；起不来就跳过。约 9:00 往东开 Desert View Drive，沿途观景点随停，到 Desert View 登瞭望塔（9 点开）。然后经 Cameron 下 US-89 去 Flagstaff。",
+              id: "d7-n1", time: "07:38 – 12:30 MST", badge: "日出 + 步道", tone: "peak",
+              title: "Mather Point 日出 → Ooh Aah Point（或 Hermit Road）",
+              summary: "7:38 在 Mather Point 看日出，离 Yavapai Lodge 开车约 5 分钟（Phoenix 去，小凤随意）。约 9:30 从游客中心坐橙线接驳车到 South Kaibab 步道口，走到 Ooh Aah Point，往返 2.9 公里、1 到 2 小时，上段可能结冰，要冰爪。备选是自驾 Hermit Road（12 到 2 月私家车可进）。还没定。",
               pois: [
                 {
-                  name: "Desert View Watchtower", photo: "assets/southwest/desert-view.jpg",
-                  address: "Desert View Dr, Grand Canyon, AZ",
-                  note: "冬季上层观景台 09:00–16:00；冬天没有餐饮",
-                  mapQuery: "Desert View Watchtower, Grand Canyon, AZ", xhs: "大峡谷 东门 Desert View", ig: "desertviewwatchtower"
+                  name: "South Kaibab Trail · Ooh Aah Point", photo: "assets/southwest/grand-canyon-rim.jpg",
+                  address: "South Kaibab Trailhead, Grand Canyon, AZ",
+                  note: "橙线接驳车到步道口；往返约 2.9 km；冬季上段常结冰",
+                  mapQuery: "South Kaibab Trailhead, Grand Canyon, AZ", xhs: "大峡谷 Ooh Aah Point 冬天", ig: "southkaibabtrail"
                 }
               ]
             },
             {
-              id: "d7-n2", time: "约 12:00 – 14:00 MST", badge: "充电 + 下山", tone: "warn",
-              title: "Flagstaff 充电午饭 → I-17 → AZ-179",
-              summary: "在 Flagstaff US-89 上 5650 号的超充（24 桩 250kW）充电，顺便吃午饭。89A Oak Creek Canyon 峡谷段 11 月被洪水冲毁，ADOT 说 Flagstaff 到塞多纳只能走 I-17 和 AZ-179，修复要到 2027 年。上 I-17 南下转 AZ-179 北上，约 14:00 到塞多纳。"
+              id: "d7-n2", time: "约 12:30 – 16:30 MST", badge: "往东 + 下山", tone: "warn",
+              title: "Desert View 瞭望塔 → Cameron → Flagstaff 充电 → I-17 → AZ-179",
+              summary: "约 12:30 往东开 Desert View Drive，登瞭望塔（最后发票 15:40），经 Cameron 下 US-89 到 Flagstaff，在 US-89 上 5650 号的超充（24 桩 250kW）充电。89A Oak Creek Canyon 峡谷段封闭，走 I-17 南下转 AZ-179 北上，约 16:30 到塞多纳。"
             },
             {
-              id: "d7-n3", time: "14:00 – 20:00 MST", badge: "塞多纳", tone: "peak",
-              title: "Cathedral Rock / Bell Rock → Airport Mesa 日落 → 晚饭",
-              summary: "下午去 Cathedral Rock 或 Bell Rock 走走（接驳车运营时 Cathedral Rock 停车场关闭，停 North SR 179 Park & Ride 换乘 15 路）。Bell Rock 一带是荒野保护区，禁飞无人机。16:00 后可入住 Villas at Poco Diablo。约 17:25 在 Airport Mesa 看日落，晚饭 Elote Cafe（只接受订位）。",
+              id: "d7-n3", time: "约 16:30 – 20:00 MST", badge: "塞多纳", tone: "peak",
+              title: "入住 → Airport Mesa 日落（赶得上就去）→ 晚饭",
+              summary: "约 16:30 到塞多纳，入住 Villas at Poco Diablo。日落约 17:20，赶得上就去 Airport Mesa（紧邻机场禁飞无人机）。晚饭 Elote Cafe（只接受订位）。",
               eat: [
                 "晚饭：<b>Elote Cafe</b>（周二到周六 17:00 起，仅接受订位 (928) 203-0105）",
                 "备选：<b>Mariposa</b>（拉美烧烤，周二晚 16:00–21:00）、<b>Thai Spices</b>（泰式）"
@@ -1453,8 +1459,8 @@
         { day: "12/25 D3", leg: "维加斯 → 锡安 → 圣乔治 · 约 225 mi", dest: "Temple of Sinawava", arrive: "45%", station: "途中：St. George（12 桩 250kW）", tip: "留 45% 够在园里开再回圣乔治（约 54 mi）。Springdale 镇上有 8 桩 500kW 新站备用。晚上用酒店慢充，或去约 1 mi 外的超充充到 90%。", map: "1835 S Convention Center Dr, St George, UT 84790" },
         { day: "12/26 D4", leg: "圣乔治 ↔ 布莱斯 · 往返约 290 mi", dest: "先设 Cedar City 超充，再设 26 S Main St", arrive: "20%", station: "去程 Cedar City（5249 W 3650 S）充回 80%；布莱斯门口 26 S Main St 充到 90%", tip: "去程爬升约 5,000 ft。看完日落返程终点设酒店，到圣乔治后再充，明天去佩吉。", map: "26 S Main St, Bryce Canyon City, UT 84764" },
         { day: "12/27 D5", leg: "圣乔治 → Kanab → 佩吉 · 约 154 mi", dest: "BirdHouse，再设 Dixie's 下羚羊谷", arrive: "50%", station: "按需：Kanab（260 E 300 S）", tip: "电量约 96% 出发一般不用充；导航预计到达低于 20% 才在 Kanab 停 10 分钟。晚上入住后去 Page Courtyard 充到 95%。", map: "600 Clubhouse Dr, Page, AZ 86040" },
-        { day: "12/28 D6", leg: "佩吉 → 纪念碑谷 → 大峡谷 · 约 300 mi", dest: "先设纪念碑谷游客中心，再设 Kayenta 超充", arrive: "20%", station: "Kayenta（8 桩，纪念碑谷回程经过）", tip: "约 14:00 在 Kayenta 充到约 90% 再走：到 Yavapai 约 150 mi 一路爬升，中间没有超充。", map: "Tesla Supercharger, Kayenta, AZ" },
-        { day: "12/29 D7", leg: "大峡谷 → Desert View → Flagstaff → 塞多纳 · 约 160 mi", dest: "Flagstaff US-89 超充，再设 Villas at Poco Diablo", arrive: "50%", station: "Yavapai Lodge East 免费慢充；Flagstaff US-89 5650 号（24 桩 250kW）", tip: "Yavapai Lodge East 门口有 3 个 Tesla 慢充桩，免费先到先得，入住当晚插上；中午在 Flagstaff 充电吃饭。", map: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ" },
+        { day: "12/28 D6", leg: "佩吉 → Kayenta → 纪念碑谷 → 大峡谷 · 约 300 mi", dest: "先设 Kayenta 超充，再设纪念碑谷游客中心", arrive: "20%", station: "Kayenta（8 桩，去程和回程各经过一次）", tip: "去程约 10:40 在 Kayenta 充到约 90%；团后回程再补约 10 分钟：到 Yavapai 约 150 mi 一路爬升，中间没有超充。", map: "Tesla Supercharger, Kayenta, AZ" },
+        { day: "12/29 D7", leg: "大峡谷 → Desert View → Flagstaff → 塞多纳 · 约 160 mi", dest: "Flagstaff US-89 超充，再设 Villas at Poco Diablo", arrive: "50%", station: "Yavapai Lodge East 免费慢充；Flagstaff US-89 5650 号（24 桩 250kW）", tip: "Yavapai Lodge East 门口有 3 个 Tesla 慢充桩，免费先到先得，入住当晚插上；下午在 Flagstaff 充电。", map: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ" },
         { day: "12/30 D8", leg: "塞多纳 → 尔湾 · 约 470 mi", dest: "先设北凤凰城午饭点，再设 Irvine", arrive: "15%", station: "途中：凤凰城一带 + Quartzsite（250kW）", tip: "约 9:00 出发，中途充两次，加州时间下午 5 点多到家；最后可在 Indio 补一点。", map: "370 W Main Event Ln, Quartzsite, AZ 85346" },
       ],
       evChecklists: [
@@ -1484,7 +1490,7 @@
         { id: "lg-park", module: "国家公园年卡 + 马蹄湾停车", date: "12/25–27", gross: 90, credit: 0, status: "pending", note: "居民年卡 $80（免锡安+布莱斯+大峡谷+塞多纳）+ 马蹄湾 $10" },
         { id: "lg-show", module: "StubHub 2027 年票（不计入本次旅行）", date: "12/28 前", gross: 0, credit: 0, status: "pending", note: "先在 Chase 激活再下单，上限 $150" },
         { id: "lg-antelope", module: "佩吉 Dixie's 下羚羊谷 (2人)", date: "12/27", gross: 161, credit: 0, status: "confirmed", note: "按单人 $80.50 估算，以信用卡账单为准" },
-        { id: "lg-mv", module: "纪念碑谷门票（导览团待定）", date: "12/28", gross: 20, credit: 0, status: "pending", note: "门票 $10/人，年卡不能用；环线只对导览团开放，跟团另付" },
+        { id: "lg-mv", module: "纪念碑谷门票 + 1:00 PM 环线团（待订）", date: "12/28", gross: 20, credit: 0, status: "pending", note: "门票 $10/人，年卡不能用；环线只对导览团开放，跟团另付" },
         { id: "lg-parking", module: "ARIA 自助停车 (2晚)", date: "12/23–25", gross: 40, credit: 0, status: "pending", note: "MGM Pearl 会员可免为 $0" },
         { id: "lg-ev", module: "Model Y 全程超充 (~570 kWh)", date: "全程", gross: 255, credit: 0, status: "pending", note: "冬季按 $0.42–0.50/kWh 估算，结算给王总" }
       ],
@@ -1497,7 +1503,7 @@
       ],
       winterRules: [
         { title: "时区统一规则（冬令时）", text: "加州与内华达州为 PST (UTC-8)。12 月冬季犹他州、亚利桑那州及纳瓦霍部落全部统一为 MST (UTC-7)，比加州快 1 小时。即 12/25 进犹他拨快 1 小时，12/30 回加州拨慢 1 小时，中间几天完全无需再换算！" },
-        { title: "圣诞假期特殊开放表", text: "锡安：12/25 圣诞当天无班车，私家车可开 Zion Canyon Scenic Drive（车位满时 NPS 会临时封路）；12/26 起强制班车，首班 8:00、出峡谷末班 17:45。布莱斯：全年 24 小时开放，雪后道路可能临时关闭。羚羊谷 & 纪念碑谷：12/25 与 1/1 闭园，其余日正常开放（纪念碑谷冬季 14:30 停入谷）。塞多纳接驳车：节日期间每天约 07:00–17:30，12/29 下午去 Cathedral Rock 前查当天是否运营。" },
+        { title: "圣诞假期特殊开放表", text: "锡安：12/25 圣诞当天无班车，私家车可开 Zion Canyon Scenic Drive（车位满时 NPS 会临时封路）；12/26 起强制班车，首班 8:00、出峡谷末班 17:45。布莱斯：全年 24 小时开放，雪后道路可能临时关闭。羚羊谷 & 纪念碑谷：12/25 与 1/1 闭园，其余日正常开放（纪念碑谷冬季 14:30 停入谷）。塞多纳接驳车：节日期间每天约 07:00–17:30，12/30 想顺路去 Cathedral Rock 前查当天是否运营。" },
         { title: "12/29 降雪与高原黑冰应对", text: "大峡谷南缘与 Flagstaff 海拔达 7,000 ft，12/29–30 预报有小到中雪。大峡谷冬季撒煤渣不撒盐，跟车拉大距离防崩玻璃；出发前查 az511.gov 与 udottraffic.utah.gov；89A 峡谷段封闭，Flagstaff 之后走 I-17 → AZ-179。" },
         { title: "2026 国家公园年卡政策", text: "America the Beautiful 年卡分美国居民 $80（美国驾照/绿卡/护照）与非居民 $250。只要同车有 1 名居民购入 $80 年卡，即可免锡安($35)+布莱斯($35)+大峡谷($35)+塞多纳停车($5)+鲍威尔湖($30)。马蹄湾($10)与纪念碑谷（$10/人 + $15/车）不适用。" }
       ],
