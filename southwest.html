@@ -735,7 +735,7 @@
       <div class="ed-head">
         <h2 class="ed-title">每日图文行程时间轴与分段导航</h2>
         <p class="ed-desc">
-          出发改到 12/23 后的 8 日主线：12/24 在维加斯囤好圣诞两天口粮（Hurricane Walmart 圣诞不开），12/25 06:00 早出发、趁无班车自驾玩一整天锡安，12/26 从圣乔治往返布莱斯峡谷看雪，12/27 起每天约 9:00 出发：12/27 经 Kanab 去佩吉、下午看下羚羊谷，12/28 纪念碑谷跟团后进大峡谷，12/29 日出后经 Desert View、Flagstaff 和 I-17 下塞多纳（89A 峡谷段封闭），12/30 回尔湾。
+          出发改到 12/23 后的 8 日主线：12/24 在维加斯囤好圣诞两天口粮（Hurricane Walmart 圣诞不开），12/25 06:00 早出发、趁无班车自驾玩一整天锡安，12/26 从圣乔治往返布莱斯峡谷看雪，12/27 起每天约 9:00 出发（12/28 8:30）：12/27 经 Kanab 去佩吉、下午看下羚羊谷，12/28 纪念碑谷 11:00 跟团后进大峡谷，12/29 日出后经 Desert View、Flagstaff 和 I-17 下塞多纳（89A 峡谷段封闭），12/30 回尔湾。
         </p>
       </div>
 
@@ -1288,32 +1288,33 @@
         },
         {
           code: "D6", dateStr: "2026-12-28", shortDate: "12/28 周一", theme: "纪念碑谷+东门", cityIndex: 3,
-          title: "佩吉 → Kayenta → 纪念碑谷跟团 → 大峡谷",
-          routeLabel: "约 300 mi · 9:00 出发 · MST",
-          baselineNote: "跟纪念碑谷 1:00 PM 环线团（待订；17 英里环线现在只对导览团开放，不能自驾）。约 9:00 出发，先在 Kayenta 充电吃午饭，团后回程再在 Kayenta 补 10 分钟电，约 18:00 到大峡谷酒店，天已黑，不赶日落。",
+          title: "佩吉 → 纪念碑谷 11:00 跟团 → Kayenta → 东门日落",
+          routeLabel: "约 300 mi · 8:30 出发 · MST",
+          baselineNote: "今天 8:30 出发，赶纪念碑谷 11:00 环线团（待订；17 英里环线现在只对导览团开放，不能自驾）。昨晚充到 95%，去程中途不充；团后看游客中心观景台，Kayenta 充电吃午饭，约 16:45 到 Desert View 看日落，约 18:00 到酒店。",
           cover: "assets/southwest/forrest-gump.jpg",
           droneStatus: "严格禁飞", droneTone: "rose",
           bed: "大峡谷：园内 Yavapai Lodge · East Room One King（已订 · [[YAV_CODE]]）",
-          routeUrl: "https://www.google.com/maps/dir/716+Rimview+Dr,+Page,+AZ/Kayenta+Supercharger,+AZ/Monument+Valley+Navajo+Tribal+Park+Visitor+Center/Kayenta+Supercharger,+AZ/Cameron+Trading+Post,+AZ/Yavapai+Lodge,+Grand+Canyon+Village,+AZ",
+          routeUrl: "https://www.google.com/maps/dir/716+Rimview+Dr,+Page,+AZ/Monument+Valley+Navajo+Tribal+Park+Visitor+Center/Kayenta+Supercharger,+AZ/Cameron+Trading+Post,+AZ/Desert+View+Watchtower,+AZ/Yavapai+Lodge,+Grand+Canyon+Village,+AZ",
           routeStops: [
-            { step: "1 · 出发", leg: "约 09:00", title: "佩吉出发（昨晚充到 95%）", note: "走 US-98 → US-160", mapQuery: "716 Rimview Dr, Page, AZ 86040" },
-            { step: "2 · 充电午饭", leg: "约 10:40", ev: true, title: "Kayenta 超充（8 桩）+ 午饭", note: "充到约 90%，顺便吃午饭", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "716 Rimview Dr, Page, AZ 86040" },
-            { step: "3 · 观景台", leg: "约 11:50", hl: true, title: "纪念碑谷游客中心观景台", note: "门票 $10/人，年卡不能用；冬季最后进入 14:30", mapQuery: "Monument Valley Navajo Tribal Park Visitor Center", fromQuery: "Tesla Supercharger, Kayenta, AZ" },
-            { step: "4 · 跟团", leg: "13:00–14:30", hl: true, title: "环线导览团 1:00 PM（待订）", note: "12:45 到集合点 Navajo Market（Monument Valley Rd 和 US-163 路口）；团只有 9:00、11:00、13:00 三个时间", mapQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
-            { step: "5 · 补电", leg: "约 15:00", ev: true, title: "回程 Kayenta 再补约 10 分钟", note: "到大峡谷约 150 mi 没有超充，多留余量", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT" },
-            { step: "6 · 入住", leg: "约 18:00", title: "经 Cameron、东门到 Yavapai Lodge", note: "天已黑，不赶日落；Desert View 一带注意鹿", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Tesla Supercharger, Kayenta, AZ" }
+            { step: "1 · 出发", leg: "约 08:30", title: "佩吉出发（昨晚充到 95%）", note: "走 US-98 → US-160 → US-163，中途不充", mapQuery: "716 Rimview Dr, Page, AZ 86040" },
+            { step: "2 · 集合", leg: "约 10:30", hl: true, title: "Navajo Market 集合点", note: "Monument Valley Rd 和 US-163 路口", mapQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT", fromQuery: "716 Rimview Dr, Page, AZ 86040" },
+            { step: "3 · 跟团", leg: "11:00–12:30", hl: true, title: "纪念碑谷环线导览团（待订）", note: "环线只对导览团开放，不能自驾", mapQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT", fromQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT" },
+            { step: "4 · 观景台", leg: "约 12:45", hl: true, title: "纪念碑谷游客中心观景台", note: "门票 $10/人，年卡不能用；冬季最后进入 14:30", mapQuery: "Monument Valley Navajo Tribal Park Visitor Center", fromQuery: "Navajo Market, Monument Valley Rd and US-163, Monument Valley, UT" },
+            { step: "5 · 充电午饭", leg: "约 13:45", ev: true, title: "Kayenta 超充（8 桩）+ 午饭", note: "充到约 90% 再走，到大峡谷约 150 mi 没有超充", mapQuery: "Tesla Supercharger, Kayenta, AZ", fromQuery: "Monument Valley Navajo Tribal Park Visitor Center" },
+            { step: "6 · 日落", leg: "约 16:45", hl: true, title: "经 Cameron 到 Desert View 看日落", note: "日落约 17:20；瞭望塔最后发票 15:40，上不去", mapQuery: "Desert View Watchtower, Grand Canyon, AZ", fromQuery: "Tesla Supercharger, Kayenta, AZ" },
+            { step: "7 · 入住", leg: "约 18:00", title: "Yavapai Lodge", note: "已订 East Room One King；天黑注意鹿", mapQuery: "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023", fromQuery: "Desert View Watchtower, Grand Canyon, AZ" }
           ],
           checklist: [
-            { id: "d6-c1", tag: "跟团", tone: "rose", text: "1:00 PM 环线团还没订；12:45 到 Navajo Market 集合点。环线只对导览团开放，不能自驾" },
+            { id: "d6-c1", tag: "跟团", tone: "rose", text: "11:00 环线团还没订；约 10:30 到 Navajo Market 集合点。环线只对导览团开放，不能自驾" },
             { id: "d6-c2", tag: "门票", tone: "amber", text: "门票 $10 一人，国家公园年卡不能用；冬季 14:30 后不能进" },
-            { id: "d6-c3", tag: "充电", tone: "river", text: "去程 Kayenta 充到约 90%，回程再补约 10 分钟：到 Yavapai 约 150 mi 一路爬升，中间没有超充" },
-            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "东门到 Yavapai Lodge 天黑后没有路灯，减速防鹿" }
+            { id: "d6-c3", tag: "充电", tone: "river", text: "昨晚充到 95%，去程不充；团后在 Kayenta（8 桩）充到约 90% 再走" },
+            { id: "d6-c4", tag: "夜间防鹿", tone: "amber", text: "Desert View 开往 Yavapai Lodge（约 25 mi）天黑后没有路灯，减速防鹿" }
           ],
           timeline: [
             {
-              id: "d6-n1", time: "约 09:00 – 12:45 MST", badge: "充电 + 观景台", tone: "default",
-              title: "佩吉 → Kayenta 充电午饭 → 游客中心观景台",
-              summary: "约 9:00 出发，约 10:40 到 Kayenta 超充（8 桩）充到约 90%，顺便吃午饭。约 11:50 到纪念碑谷游客中心观景台看 Mittens（门票 $10 一人，年卡不能用）。",
+              id: "d6-n1", time: "约 08:30 – 12:45 MST", badge: "纪念碑谷跟团", tone: "peak",
+              title: "佩吉 → 纪念碑谷 11:00 环线团（待订）→ 游客中心观景台",
+              summary: "8:30 出发，昨晚充到 95%，中途不充，约 10:30 到集合点 Navajo Market（Monument Valley Rd 和 US-163 路口）。11:00 到 12:30 跟环线导览团（还没订）；17 英里谷底环线现在只对导览团开放，不能自驾（纳瓦霍公园官网附的 10/26 通知说暴雨冲坏路面）。约 12:45 去游客中心观景台看 Mittens，门票 $10 一人，年卡不能用。",
               pois: [
                 {
                   name: "Monument Valley Navajo Tribal Park", photo: "assets/southwest/forrest-gump.jpg",
@@ -1324,15 +1325,10 @@
               ]
             },
             {
-              id: "d6-n2", time: "13:00 – 14:30 MST", badge: "环线团", tone: "peak",
-              title: "纪念碑谷 1:00 PM 环线导览团（待订）",
-              summary: "17 英里谷底环线现在只对导览团开放，不能自驾（纳瓦霍公园官网附的 10/26 通知说暴雨冲坏路面）。Dineh Bekeyah 的环线团只有 9:00、11:00、13:00 三个时间，选 13:00 那场，12:45 到集合点 Navajo Market（Monument Valley Rd 和 US-163 路口），13:00 到 14:30。还没订。"
-            },
-            {
-              id: "d6-n3", time: "约 15:00 – 18:00 MST", badge: "去大峡谷", tone: "default",
-              title: "Kayenta 补电 → Cameron → 东门 → Yavapai Lodge",
-              summary: "回程路过 Kayenta 再补约 10 分钟电，经 Tuba City、Cameron 从东门进园，约 18:00 到酒店。天已黑，不赶日落；瞭望塔最后发票 15:40，明天再去。",
-              callout: { tone: "warn", text: "Desert View 冬天没有餐饮，晚饭在园内或 Tusayan 解决。" },
+              id: "d6-n2", time: "约 13:45 – 18:00 MST", badge: "充电 + 日落", tone: "default",
+              title: "Kayenta 充电午饭 → Cameron → Desert View 日落 → Yavapai Lodge",
+              summary: "约 13:45 在 Kayenta 超充（8 桩）充到约 90%，顺便吃午饭。经 Tuba City、Cameron 从东门进园，约 16:45 到 Desert View 看日落（约 17:20）。瞭望塔最后发票 15:40，今天上不去，明天往东走时再来。约 18:00 到 Yavapai Lodge。",
+              callout: { tone: "warn", text: "Desert View 冬天没有餐饮，午饭在 Kayenta 解决。" },
               eat: [
                 "午饭：<b>Kayenta</b> 超充附近",
                 "路上：<b>Cameron Trading Post</b>（纳瓦霍炸饼塔可）",
@@ -1459,7 +1455,7 @@
         { day: "12/25 D3", leg: "维加斯 → 锡安 → 圣乔治 · 约 225 mi", dest: "Temple of Sinawava", arrive: "45%", station: "途中：St. George（12 桩 250kW）", tip: "留 45% 够在园里开再回圣乔治（约 54 mi）。Springdale 镇上有 8 桩 500kW 新站备用。晚上用酒店慢充，或去约 1 mi 外的超充充到 90%。", map: "1835 S Convention Center Dr, St George, UT 84790" },
         { day: "12/26 D4", leg: "圣乔治 ↔ 布莱斯 · 往返约 290 mi", dest: "先设 Cedar City 超充，再设 26 S Main St", arrive: "20%", station: "去程 Cedar City（5249 W 3650 S）充回 80%；布莱斯门口 26 S Main St 充到 90%", tip: "去程爬升约 5,000 ft。看完日落返程终点设酒店，到圣乔治后再充，明天去佩吉。", map: "26 S Main St, Bryce Canyon City, UT 84764" },
         { day: "12/27 D5", leg: "圣乔治 → Kanab → 佩吉 · 约 154 mi", dest: "BirdHouse，再设 Dixie's 下羚羊谷", arrive: "50%", station: "按需：Kanab（260 E 300 S）", tip: "电量约 96% 出发一般不用充；导航预计到达低于 20% 才在 Kanab 停 10 分钟。晚上入住后去 Page Courtyard 充到 95%。", map: "600 Clubhouse Dr, Page, AZ 86040" },
-        { day: "12/28 D6", leg: "佩吉 → Kayenta → 纪念碑谷 → 大峡谷 · 约 300 mi", dest: "先设 Kayenta 超充，再设纪念碑谷游客中心", arrive: "20%", station: "Kayenta（8 桩，去程和回程各经过一次）", tip: "去程约 10:40 在 Kayenta 充到约 90%；团后回程再补约 10 分钟：到 Yavapai 约 150 mi 一路爬升，中间没有超充。", map: "Tesla Supercharger, Kayenta, AZ" },
+        { day: "12/28 D6", leg: "佩吉 → 纪念碑谷 → Kayenta → 大峡谷 · 约 300 mi", dest: "先设 Navajo Market，再设 Kayenta 超充", arrive: "20%", station: "Kayenta（8 桩，团后回程经过）", tip: "昨晚充到 95%，去程不充；团后约 13:45 在 Kayenta 充到约 90%：到 Yavapai 约 150 mi 一路爬升，中间没有超充。", map: "Tesla Supercharger, Kayenta, AZ" },
         { day: "12/29 D7", leg: "大峡谷 → Desert View → Flagstaff → 塞多纳 · 约 160 mi", dest: "Flagstaff US-89 超充，再设 Villas at Poco Diablo", arrive: "50%", station: "Yavapai Lodge East 免费慢充；Flagstaff US-89 5650 号（24 桩 250kW）", tip: "Yavapai Lodge East 门口有 3 个 Tesla 慢充桩，免费先到先得，入住当晚插上；下午在 Flagstaff 充电。", map: "Tesla Supercharger, 5650 US-89, Flagstaff, AZ" },
         { day: "12/30 D8", leg: "塞多纳 → 尔湾 · 约 470 mi", dest: "先设北凤凰城午饭点，再设 Irvine", arrive: "15%", station: "途中：凤凰城一带 + Quartzsite（250kW）", tip: "约 9:00 出发，中途充两次，加州时间下午 5 点多到家；最后可在 Indio 补一点。", map: "370 W Main Event Ln, Quartzsite, AZ 85346" },
       ],
@@ -1490,7 +1486,7 @@
         { id: "lg-park", module: "国家公园年卡 + 马蹄湾停车", date: "12/25–27", gross: 90, credit: 0, status: "pending", note: "居民年卡 $80（免锡安+布莱斯+大峡谷+塞多纳）+ 马蹄湾 $10" },
         { id: "lg-show", module: "StubHub 2027 年票（不计入本次旅行）", date: "12/28 前", gross: 0, credit: 0, status: "pending", note: "先在 Chase 激活再下单，上限 $150" },
         { id: "lg-antelope", module: "佩吉 Dixie's 下羚羊谷 (2人)", date: "12/27", gross: 161, credit: 0, status: "confirmed", note: "按单人 $80.50 估算，以信用卡账单为准" },
-        { id: "lg-mv", module: "纪念碑谷门票 + 1:00 PM 环线团（待订）", date: "12/28", gross: 20, credit: 0, status: "pending", note: "门票 $10/人，年卡不能用；环线只对导览团开放，跟团另付" },
+        { id: "lg-mv", module: "纪念碑谷门票 + 11:00 环线团（待订）", date: "12/28", gross: 20, credit: 0, status: "pending", note: "门票 $10/人，年卡不能用；环线只对导览团开放，跟团另付" },
         { id: "lg-parking", module: "ARIA 自助停车 (2晚)", date: "12/23–25", gross: 40, credit: 0, status: "pending", note: "MGM Pearl 会员可免为 $0" },
         { id: "lg-ev", module: "Model Y 全程超充 (~570 kWh)", date: "全程", gross: 255, credit: 0, status: "pending", note: "冬季按 $0.42–0.50/kWh 估算，结算给王总" }
       ],
