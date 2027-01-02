@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>Cabo 三天执行手册</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light;--bg:#fff;--ink:#12303a;--mut:#4d6670;--sea:#0b6e7f;--on:#fff;--band:#e3f4f4;--line:#bcdcdd;--hot:#d9381e;--soft:#ffe9df;--btn:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#07222b;--ink:#e9f6f6;--mut:#a3c3c8;--sea:#4cc3cf;--on:#04222a;--band:#0d323d;--line:#25545f;--hot:#ff8a6b;--soft:#4a2419;--btn:#123d49}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#07222b;--ink:#e9f6f6;--mut:#a3c3c8;--sea:#4cc3cf;--on:#04222a;--band:#0d323d;--line:#25545f;--hot:#ff8a6b;--soft:#4a2419;--btn:#123d49}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei","WenQuanYi Zen Hei",system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+header{background:#0b6e7f;color:#fff}.art svg{display:block;width:100%;height:auto;max-height:420px}
+.in,main{max-width:860px;margin:0 auto;padding:0 18px}.in{padding-bottom:20px}
+h1{font-size:34px;line-height:1.15;margin:14px 0 8px}.lead{margin:0 0 14px}
+.clock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.clock div{background:#075665;border-radius:12px;padding:10px 12px}.clock span{display:block;font-size:14px}.clock b{font-size:21px;font-variant-numeric:tabular-nums}
+.next{background:#ffdf6b;color:#12303a;border-radius:12px;padding:12px 14px;margin:12px 0 0}
+nav{position:sticky;top:0;z-index:3;display:flex;gap:4px;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 12px;overflow-x:auto}nav a{flex:none;color:var(--sea);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:10px}
+.key{color:var(--mut);font-size:15px;margin:16px 0}
+h2{font-size:27px;line-height:1.2;margin:0 0 12px}h3{font-size:19px;line-height:1.35;margin:20px 0 6px}h4{font-size:18px;line-height:1.35;margin:0 0 4px}p{margin:6px 0 10px}ul{padding-left:22px;margin:6px 0 12px}
+section{padding:26px 0;border-top:1px solid var(--line)}
+.bus{background:var(--band);margin:0 -18px;padding:26px 18px;border:0}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:0 0 8px}dt{font-size:14px;color:var(--mut)}dd{margin:0;font-weight:700;font-size:19px;line-height:1.3}dd.s{font-weight:400;font-size:14px;color:var(--mut);line-height:1.45;margin-top:3px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}.steps>li{counter-increment:s;position:relative;padding:16px 0 8px 46px;border-top:1px solid var(--line)}.steps>li::before{content:counter(s);position:absolute;left:0;top:16px;width:32px;height:32px;border-radius:50%;background:var(--sea);color:var(--on);font-weight:700;text-align:center;line-height:32px}.steps h3{margin-top:2px}
+.u{font-style:normal;font-size:14px;font-weight:600;background:var(--soft);color:var(--hot);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.btn{display:inline-block;font:inherit;font-size:16px;font-weight:600;line-height:1.3;min-height:44px;padding:11px 16px;border-radius:11px;border:1px solid var(--sea);background:var(--btn);color:var(--sea);text-decoration:none;cursor:pointer}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.es{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0}.es .zh{margin:0;font-size:15px;color:var(--mut)}.es .big{font-size:22px;line-height:1.35;font-weight:700;margin:4px 0 8px}
+.road{margin:16px 0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:15px;line-height:1.4}.road>div{display:grid;grid-template-columns:minmax(0,5fr) 18px minmax(0,8fr);gap:10px}.road span{padding:9px 0}.road span:first-child{text-align:right;color:var(--sea)}.road i{background:#5b6b70;border-left:2px solid var(--bg);border-right:2px solid var(--bg)}.road .rh span{font-size:14px;color:var(--mut)}.road .warn span:last-child{color:var(--hot)}.road .stop span:last-child{background:var(--hot);color:var(--bg);border-radius:9px;padding:9px 12px;font-size:18px}.road .past span{color:var(--mut)}
+.tl{list-style:none;padding:0;margin:0}.tl>li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}.tl time{font-weight:700;color:var(--sea);font-size:18px;line-height:1.35}.tl>li.now{background:var(--soft);margin:0 -10px;padding:14px 10px;border-radius:12px}
+.chk span{flex:1 1 0}.wx{color:var(--mut)}.plan{list-style:none;padding:0}.plan li{padding:9px 0;border-top:1px solid var(--line)}.plan1{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px}
+.chk{list-style:none;padding:0;margin:6px 0 12px}.chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;min-height:44px;cursor:pointer}.chk input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--sea)}.chk input:checked+span{color:var(--mut);text-decoration:line-through}
+.src{font-size:14px;color:var(--mut)}a{color:var(--sea)}
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:24px;background:#fff;color:#000}dialog[open]{display:flex;flex-direction:column;justify-content:center;gap:28px}#dt{font-size:clamp(34px,10.5vw,72px);line-height:1.25;font-weight:700;margin:0}dialog .btn{align-self:flex-start;background:#fff;color:#0b6e7f;border-color:#0b6e7f}
+@media(min-width:760px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.bus{border-radius:20px;padding:30px}h1{font-size:46px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<header><div class="art"><svg viewBox="0 0 800 420" role="img" aria-label="Cabo 的石拱门和鲸鱼尾巴" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="420" fill="#ffc77d"/><rect y="90" width="800" height="90" fill="#ffb07a"/><rect y="170" width="800" height="90" fill="#ff9478"/><circle cx="330" cy="205" r="58" fill="#fff0c2"/><path d="M800 78 L770 92 L742 84 L700 116 L668 108 L640 132 L604 124 L574 150 L540 146 L512 172 L486 176 L468 206 L452 262 L502 262 C506 222 522 202 544 202 C568 202 584 224 588 262 L800 262Z" fill="#8a4a3c"/><path d="M800 78 L770 92 L760 150 L716 176 L706 262 L800 262Z" fill="#6e382f"/><path d="M640 132 L604 124 L612 170 L596 210 L588 262 L640 262 L650 190Z" fill="#a65d49"/><path d="M0 232 L40 220 L70 228 L110 212 L160 240 L190 262 L0 262Z" fill="#b5624f"/><rect y="258" width="800" height="162" fill="#118599"/><path d="M262 258h136l-12 10h-112zM282 276h96l-10 8h-76zM298 294h64l-8 7h-48z" fill="#ffe1a6"/><path d="M0 300 Q50 290 100 300 T200 300 T300 300 T400 300 T500 300 T600 300 T700 300 T800 300 V420 H0Z" fill="#0f7789"/><path d="M168 372 C176 340 176 318 166 300 C140 304 108 294 92 262 C124 262 158 268 176 290 C194 268 228 262 260 262 C244 294 212 304 188 300 C180 318 184 340 196 372Z" fill="#0a3440"/><path d="M0 356 Q50 344 100 356 T200 356 T300 356 T400 356 T500 356 T600 356 T700 356 T800 356 V420 H0Z" fill="#0b6e7f"/><path d="M130 352q50 -14 104 0" fill="none" stroke="#d6f3f2" stroke-width="5" stroke-linecap="round"/></svg>
+</div>
+<div class="in"><h1>Cabo 三天执行手册</h1>
+<p class="lead">1 月 2 日凌晨 3:15 从家出发，坐大巴到 Riu Palace，1 月 4 日晚上回家。</p>
+<div class="clock"><div><span>加州和 Tijuana</span><b id="c1">PST</b></div><div><span>Cabo，快 1 小时</span><b id="c2">MST</b></div></div>
+<p class="next" id="next"><b>下一步</b> <span>今晚办回程值机，充电，闹钟定凌晨 2:30</span></p>
+</div></header>
+<nav class="scroll"><a href="#bus">大巴</a><a href="#tonight">今晚</a><a href="#d1">1/2</a><a href="#d2">1/3</a><a href="#d3">1/4</a><a href="#say">西语</a><a href="#pack">行李</a><a href="#help">应急</a></nav>
+<main>
+<p class="key">带 <em class="u">没核实</em> 的地方我没找到可靠来源，到现场看一眼再定。页面上没有单号和证件信息，那些在 Gmail 和你们手机的截图里。</p>
+
+<section id="bus" class="bus"><h2>机场坐大巴到 Riu</h2>
+<dl class="facts"><div><dt>票价</dt><dd>每人 120 比索</dd><dd class="s">两人 240，约 $12，只收比索现金</dd></div><div><dt>全程</dt><dd>1 到 1.5 小时</dd><dd class="s">堵车可能到 2 小时</dd></div><div><dt>班次</dt><dd>约 10 分钟一班</dd><dd class="s">实际常等 10 到 20 分钟，4:45 到 22:30</dd></div><div><dt>下车</dt><dd>El Tezal 站</dd><dd class="s">再叫 Uber，约 5 分钟到酒店</dd></div></dl>
+<ol class="steps">
+<li><h3>进安检前，在 Tijuana 机场取比索</h3><p>过完 CBX 桥出来就有 ATM，这是旅客几年前写的，安检里面有没有 <em class="u">没核实</em>，所以先取再进去。</p><ul><li>取 1,000 到 1,500 比索。屏幕问要不要按美元结算，选拒绝，按比索（MXN）扣。</li><li>买瓶水，把大票换成 50、100、200 的零钱。</li><li>没取到也不要紧，有份机场指南说 SJD 的 1 号航站楼到达厅有 Banorte 和 Banamex 的 ATM。</li></ul></li>
+<li><h3>落地后直接走出 1 号航站楼</h3><p>这是墨西哥国内航班，不过海关。你们只有随身包，不用等行李。里面会有人喊 taxi 或 free info，别停，直接出大门。</p></li>
+<li><h3>过到马路对面的候车亭</h3><p>车站在 1 号航站楼对面的路边，是一个白色遮阳棚，旁边有紫色的牌子。有旅客说站牌上只画了一辆公交车，没写字。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=23.162949%2C-109.717124&amp;travelmode=walking">走到车站</a></div><p>旅客说站上有穿背心的人卖票。没看到人就上车付给司机。</p><div class="es"><p class="zh">找不到车站，给工作人员看</p><p lang="es" class="big">¿Dónde está la parada del autobús Ruta del Desierto a Cabo San Lucas?</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div></li>
+<li><h3>认准车，上车前问一句</h3><p>车身是紫色配黄色或橙色，写着 <b lang="es">Ruta del Desierto</b>。这里不是起点站，车从 Santa Anita 开过来，所以一定要问清方向是 Cabo San Lucas。</p><div class="es"><p class="zh">上车前问司机</p><p lang="es" class="big">¿Va a Cabo San Lucas? Dos personas, por favor.</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div></li>
+<li><h3>坐在右边靠窗，打开离线地图</h3><p>告诉司机在 El Tezal 下，再自己盯着窗外。车往西南开，海在左边，山在右边，Costco 在右边。</p><div class="es"><p class="zh">付完钱给司机看</p><p lang="es" class="big">¿Nos puede avisar en la parada El Tezal, cerca del hotel Riu Palace? Gracias.</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div>
+<div class="road" role="img" aria-label="沿途顺序：机场，San José 市区，海岸公路，右边 Home Depot，右边 Costco，然后在 El Tezal 下车。看到右边 Walmart 就是坐过了。">
+<div class="rh"><span>左边，海</span><i></i><span>右边，山</span></div>
+<div><span></span><i></i><span><b>机场 1 号航站楼</b></span></div>
+<div><span></span><i></i><span>San José 市区，走走停停</span></div>
+<div><span>Palmilla 到 Cabo del Sol，一路度假村</span><i></i><span></span></div>
+<div><span></span><i></i><span>Home Depot，还有几分钟</span></div>
+<div class="warn"><span></span><i></i><span><b>Costco</b>，拿好包，走到车门</span></div>
+<div class="stop"><span>Riu 就在这一侧的海边</span><i></i><span><b>El Tezal，下车</b></span></div>
+<div class="past"><span></span><i></i><span><b>桥和 Walmart</b>，看到就是坐过了</span></div>
+</div></li>
+<li><h3>过了 Costco 就按铃</h3><p>站在 Mazda 车行旁边，地图上叫 PARADA AUTOBUS。没有铃就直接喊。</p><div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=22.9037608%2C-109.8906411">看下车点</a></div><div class="es"><p class="zh">喊停车</p><p lang="es" class="big">¡Bajan! El Tezal, por favor.</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div></li>
+<li><h3>叫 Uber 到酒店，不要横穿公路</h3><p>目的地选 <b>Hotel Riu Palace Cabo San Lucas</b>，别选成旁边的 Riu Santa Fe 或 Riu Palace Baja California。</p><p>下车点和酒店隔着一条大公路，我在街景里没看到斑马线和红绿灯。一定要走的话，Google 给的路线是 1.3 公里、18 分钟：沿路边往西走到桥下，从桥底穿过去，再往回走，拐进去海边的路。桥下没看到人行道，下过雨或天黑都别走。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hotel%20Riu%20Palace%20Cabo%20San%20Lucas&amp;travelmode=driving">导航到 Riu</a></div></li>
+</ol>
+<h3>万一不顺利</h3>
+<ul class="plan"><li><b>坐过站：</b>看到 Walmart 就在下一站下，或坐到市中心 Puerto Paraíso 商场，再叫 Uber，约 $5 到 $10。</li><li><b>等了 30 分钟没车，或者下大雨：</b>回 1 号航站楼找官方出租车柜台，一辆约 $65 到 $115，上车前说好总价。</li><li><b>想省事：</b>你看到的拼车两人 $58，要今晚先订，现场有没有位 <em class="u">没核实</em>。</li><li><b>机场叫 Uber：</b>到达厅不让 Uber 正式接客，别指望它。</li><li><b>Uber 叫不到：</b>在 El Tezal 路边找出租车，把酒店名给司机看。</li></ul>
+</section>
+
+<section id="tonight"><h2>今晚，1 月 1 日</h2>
+<ul class="chk"><li><label><input type="checkbox" id="n-1"><span><b>回程值机：</b>18:45 左右在 Volaris app 里办 1/4 的航班，别花钱换座</span></label></li><li><label><input type="checkbox" id="n-2"><span><b>截图存两台手机：</b>往返登机牌、CBX 过桥票、停车二维码、Riu 确认邮件、邮件里的酒店 Wi-Fi 密码</span></label></li><li><label><input type="checkbox" id="n-3"><span><b>Google 地图：</b>搜 Los Cabos，下载离线地图</span></label></li><li><label><input type="checkbox" id="n-4"><span><b>这一页：</b>把大巴那段截图，没信号也能看</span></label></li><li><label><input type="checkbox" id="n-5"><span><b>Priority Pass：</b>打开 app，看电子卡能不能显示</span></label></li><li><label><input type="checkbox" id="n-6"><span><b>Uber：</b>装好，登录，绑好信用卡</span></label></li><li><label><input type="checkbox" id="n-7"><span><b>充电：</b>手机、相机、充电宝</span></label></li><li><label><input type="checkbox" id="n-8"><span><b>车：</b>加油，伞和鞋套放车里</span></label></li><li><label><input type="checkbox" id="n-9"><span><b>闹钟：</b>凌晨 2:30，两台手机都定</span></label></li></ul>
+</section>
+
+<section id="d1"><h2>1 月 2 日，去 Cabo</h2><p class="wx">Cabo 18 到 26 度。一家预报没雨，另一家说有五成机会下雷阵雨。</p>
+<ol class="tl">
+<li class="" data-t="2027-01-02T03:15:00-08:00"><time>3:15</time><div><h4>从家出发</h4><p>能 3:00 走更稳。一路有雨，San Diego 那段要留意积水，看到积水别硬开。出门前查一次 Caltrans 路况和航班。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cross%20Border%20Xpress%2C%202745%20Otay%20Pacific%20Dr%2C%20San%20Diego%2C%20CA&amp;travelmode=driving">导航到 CBX</a></div></div></li>
+<li class="" data-t="2027-01-02T05:25:00-08:00"><time>5:25</time><div><h4>停进 Lot E</h4><p>从 Otay Pacific Drive 那侧进，在入口机器扫停车二维码。只能进出一次，停好就别再开出来。</p><ul><li>Lot E 是土路，挑高一点、有碎石的位置，避开水坑。</li><li>泥地里套鞋套，走上铺好的路就摘掉，不然很滑。</li><li>拍一张停车位置的照片，伞留在车里。</li></ul></div></li>
+<li class="" data-t="2027-01-02T05:45:00-08:00"><time>5:45</time><div><h4>过 CBX 桥</h4><p>出示过桥票、登机牌和护照。6 天以内不用办 FMM 表，护照会盖入境章，走之前看一眼盖了没有。</p></div></li>
+<li class="" data-t="2027-01-02T06:30:00-08:00"><time>6:30</time><div><h4>取比索，再过安检</h4><p>出桥就找 ATM。只带随身包可以走贵宾室的专用安检，在 Carl’s Jr. 旁边的走廊上 2 楼。</p></div></li>
+<li class="" data-t="2027-01-02T06:45:00-08:00"><time>6:45</time><div><h4>VIP Lounge 吃早饭</h4><p>过了安检在右手边，24 小时开，最多待 3 小时。出示 Priority Pass、登机牌和护照，可以带一个人。</p></div></li>
+<li class="" data-t="2027-01-02T08:15:00-08:00"><time>8:15</time><div><h4>到登机口</h4><p>登机牌上的登机时间要是更早，按登机牌的来。</p></div></li>
+<li class="" data-t="2027-01-02T09:00:00-08:00"><time>9:00</time><div><h4>起飞</h4><p>飞约 2 小时 10 分。手机落地会自动快 1 小时。</p></div></li>
+<li class="" data-t="2027-01-02T12:10:00-07:00"><time>12:10</time><div><h4><span>落地 SJD，当地时间</span></h4><p>打开蜂窝数据，照上面的大巴步骤走。</p><div class="row"><a class="btn" href="#bus">看大巴步骤</a></div></div></li>
+<li class="" data-t="2027-01-02T12:45:00-07:00"><time>12:45</time><div><h4>坐上大巴</h4><p>大约 14:00 到 14:15 在 El Tezal 下车。</p></div></li>
+<li class="" data-t="2027-01-02T14:30:00-07:00"><time>14:30</time><div><h4>到 Riu Palace</h4><p>网上入住已经办好。房间 15:00 以后给，早到就先寄存包。能不能先吃午饭、用泳池 <em class="u">没核实</em>，问前台。连上 Wi-Fi 就关掉蜂窝数据。</p></div></li>
+<li class="" data-t="2027-01-02T17:30:00-07:00"><time>傍晚</time><div><h4>泳池、日落、晚饭</h4><p>日落约 17:47。酒店门前浪急，游泳用泳池，下海先看旗子。晚饭去 Misaki 日料，有旅客说不收预约，18:30 开始，19:00 以后要排队。男士穿长裤，不能穿无袖上衣。</p></div></li>
+</ol></section>
+
+<section id="d2"><h2>1 月 3 日，出海看鲸</h2><p class="wx">18 到 25 度，没报雨，海上风大，带外套。</p>
+<ol class="tl">
+<li class="" data-t="2027-01-03T07:00:00-07:00"><time>7:00</time><div><h4>早饭，晕船药</h4><p>自助早餐几点开 <em class="u">没核实</em>，前一晚问前台。晕船药按说明书上的时间提前吃。</p></div></li>
+<li class="" data-t="2027-01-03T07:40:00-07:00"><time>7:40</time><div><h4>叫 Uber 去码头</h4><p>约 13 分钟，$5 到 $10。有旅客说 Uber 进不了 Riu 园区，要走到大门外上车。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=22.8816808%2C-109.9076295&amp;travelmode=driving">导航到码头</a></div></div></li>
+<li class="" data-t="2027-01-03T08:00:00-07:00"><time>8:00</time><div><h4>到 Marina 砍价</h4><p>先问两三家。目标是每人 $30 到 $40，两小时，这是按论坛里的老帖子估的，旺季可能更贵。</p><ul class="chk"><li><label><input type="checkbox" id="boat-1"><span>说清是两小时观鲸，不是只逛拱门</span></label></li><li><label><input type="checkbox" id="boat-2"><span>问清总价是两个人的，含不含码头费</span></label></li><li><label><input type="checkbox" id="boat-3"><span>船上有救生衣，也有观鲸许可标志（SEMARNAT）</span></label></li><li><label><input type="checkbox" id="boat-4"><span>上船前最多付一半，回来再付清</span></label></li><li><label><input type="checkbox" id="boat-5"><span>浪大就不坐小船</span></label></li></ul><div class="es"><p class="zh">问总价</p><p lang="es" class="big">¿Cuánto cuesta ver ballenas, dos horas, para dos personas en total?</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div><div class="es"><p class="zh">问码头费、救生衣和许可</p><p lang="es" class="big">¿Incluye el muelle y los chalecos salvavidas? ¿Tiene permiso de SEMARNAT?</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div></div></li>
+<li class="" data-t="2027-01-03T11:00:00-07:00"><time>11:00</time><div><h4>回酒店</h4><p>下午留给泳池和海滩。晚饭去 Krystal，男士同样穿长裤。</p></div></li>
+</ol>
+<p class="plan1"><b>没谈成或浪太大：</b>在 GetYourGuide 搜 Cabo Nature，订 1/4 早上 7:00，两人约 $169（12 月 30 日的价格），在 Breathless 酒店前的码头上船，约 9:30 回来，赶得上退房。到 1/3 当天再订，就不能免费取消了。</p></section>
+
+<section id="d3"><h2>1 月 4 日，老城和回家</h2><p class="wx">Cabo 17 到 24 度，没报雨。晚上 San Diego 可能有阵雨，伞在车里。</p>
+<ol class="tl">
+<li class="" data-t="2027-01-04T12:00:00-07:00"><time>12:00</time><div><h4>退房，去 San José 老城</h4><p>背着包走。到大门外叫 Uber，约 34 分钟。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jazmin%27s%20Restaurant%2C%20San%20Jos%C3%A9%20del%20Cabo&amp;travelmode=driving">导航到午饭</a></div></div></li>
+<li class="" data-t="2027-01-04T13:00:00-07:00"><time>13:00</time><div><h4>Jazmin’s 吃午饭</h4><p>在画廊区，周一照常营业，人均 200 到 800 比索。</p></div></li>
+<li class="" data-t="2027-01-04T14:15:00-07:00"><time>14:15</time><div><h4>Plaza Mijares 和画廊街</h4><p>离餐厅约 150 米。周一有些画廊不开。</p></div></li>
+<li class="" data-t="2027-01-04T15:45:00-07:00"><time>15:45</time><div><h4>Estero San José 湿地</h4><p>离广场约 2 公里，没有厕所，去之前在老城解决。累了就换成找家咖啡馆坐着。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Estero%20San%20Jos%C3%A9%2C%20San%20Jos%C3%A9%20del%20Cabo&amp;travelmode=driving">导航到湿地</a></div></div></li>
+<li class="" data-t="2027-01-04T17:00:00-07:00"><time>17:00</time><div><h4>去机场 1 号航站楼</h4><p>约 24 分钟。目的地选 SJD 的 Terminal 1，别选成 Cabo San Lucas 的小机场。</p><div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Terminal%201%2C%20Los%20Cabos%20International%20Airport&amp;travelmode=driving">导航到 T1</a></div></div></li>
+<li class="" data-t="2027-01-04T17:30:00-07:00"><time>17:30</time><div><h4>过安检，进 VIP Lounge</h4><p>在美食区楼上，8:00 到 20:00 开，同样用 Priority Pass。</p></div></li>
+<li class="" data-t="2027-01-04T19:00:00-07:00"><time>19:00</time><div><h4>到登机口</h4><p>19:44 起飞。登机时间以登机牌为准。</p></div></li>
+<li class="" data-t="2027-01-04T20:53:00-08:00"><time>20:53</time><div><h4><span>落地 Tijuana，加州时间</span></h4><p><b>别走出行李提取区。</b>CBX 入口就在那里的最里头，跟着 CBX 的牌子走，出去就回不来了。落地后 2 小时内要过桥，出示过桥票、来程登机牌和证件。</p></div></li>
+<li class="" data-t="2027-01-04T22:00:00-08:00"><time>22:00</time><div><h4>取车回家</h4><p>车位到 23:30。有雨就先套鞋套，慢慢开，约半夜前后到家。</p></div></li>
+</ol></section>
+
+<section id="say"><h2>给人看的西语</h2><p>点“放大给人看”，把手机递过去就行。</p>
+<div class="es"><p class="zh">告诉司机去酒店</p><p lang="es" class="big">Al hotel Riu Palace Cabo San Lucas, por favor.</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div>
+<div class="es"><p class="zh">换零钱</p><p lang="es" class="big">¿Me puede dar cambio en billetes de cincuenta y cien, por favor?</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div>
+<div class="es"><p class="zh">问出租车总价</p><p lang="es" class="big">¿Cuánto cuesta en total hasta el hotel Riu Palace Cabo San Lucas?</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div>
+<div class="es"><p class="zh">寄存背包</p><p lang="es" class="big">¿Podemos dejar las mochilas aquí hasta que esté lista la habitación?</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div>
+<div class="es"><p class="zh">需要帮忙</p><p lang="es" class="big">Necesitamos ayuda, por favor. No hablamos español.</p><div class="row"><button type="button" class="btn show">放大给人看</button><button type="button" class="btn copy">复制</button></div></div>
+</section>
+
+<section id="pack"><h2>行李，每人一个背包</h2><p>不超过 45 × 35 × 20 厘米，要能塞进座位底下。</p>
+<div class="two"><div><h3>证件和钱</h3><ul class="chk"><li><label><input type="checkbox" id="p1-1"><span>护照原件，加上回美国要用的证件</span></label></li><li><label><input type="checkbox" id="p1-2"><span>两张信用卡，分开放</span></label></li><li><label><input type="checkbox" id="p1-3"><span>少量美元小额现金，船家可能收</span></label></li></ul>
+<h3>身上穿</h3><ul class="chk"><li><label><input type="checkbox" id="p2-1"><span>长裤、T 恤、薄外套、运动鞋</span></label></li></ul>
+<h3>包里带</h3><ul class="chk"><li><label><input type="checkbox" id="p3-1"><span>短裤或裙子，一件 T 恤</span></label></li><li><label><input type="checkbox" id="p3-2"><span>泳装</span></label></li><li><label><input type="checkbox" id="p3-3"><span>内衣袜子两到三套，睡衣</span></label></li><li><label><input type="checkbox" id="p3-4"><span>牙刷牙膏，酒店有没有没查到</span></label></li><li><label><input type="checkbox" id="p3-5"><span>拖鞋，一次性的只在房间里穿</span></label></li></ul></div>
+<div><h3>防晒和药</h3><ul class="chk"><li><label><input type="checkbox" id="p4-1"><span>墨镜、帽子</span></label></li><li><label><input type="checkbox" id="p4-2"><span>防晒霜，100 毫升以内</span></label></li><li><label><input type="checkbox" id="p4-3"><span>晕船药、肠胃药、创可贴</span></label></li></ul>
+<h3>电子</h3><ul class="chk"><li><label><input type="checkbox" id="p5-1"><span>手机、相机、充电器，不用转换插头</span></label></li><li><label><input type="checkbox" id="p5-2"><span>充电宝随身带</span></label></li></ul>
+<h3>去 CBX 路上</h3><ul class="chk"><li><label><input type="checkbox" id="p6-1"><span>鞋套或厚塑料袋两副，来回各一副</span></label></li><li><label><input type="checkbox" id="p6-2"><span>皮筋、湿巾</span></label></li></ul></div></div>
+<h3>省流量</h3><ul class="plan"><li><b>你的额度：</b>墨西哥漫游每月 1 GB，看地图、微信和叫车够用，别刷视频。</li><li><b>数据漫游：</b>在美国就打开，之后别动它。</li><li><b>蜂窝数据：</b>在外面打开，到酒店连上 Wi-Fi 再关掉，选低数据模式。</li></ul></section>
+
+<section id="help"><h2>应急</h2><ul class="plan">
+<li><b>报警和急救：</b><a href="tel:911">911</a>，在墨西哥也是这个号。</li>
+<li><b>Riu Palace 前台，24 小时：</b><a href="tel:+526241467160">+52 624 146 7160</a></li>
+<li><b>航班变动：</b>看 Volaris app。误机先找机场的 Volaris 柜台。</li>
+<li><b>停车和过桥：</b>二维码打不开，就去 CBX 大厅找工作人员。</li>
+<li><b>手机没电：</b>记住酒店全名，Riu Palace Cabo San Lucas。</li></ul>
+<button type="button" class="btn" id="dl" hidden>保存离线版</button><p id="dlm" aria-live="polite"></p>
+<p class="src">核对于 2027 年 1 月 1 日晚。大巴票价和时间来自 Ruta del Desierto 官网，车站和路线来自 Google 地图和旅客评论，过桥和值机规则来自 CBX 和 Volaris 官网。</p></section>
+</main>
+<dialog id="dlg"><p id="dt" lang="es"></p><button type="button" class="btn" id="dc">关闭</button></dialog>
+<script id="app">{
+const doc=document.documentElement.cloneNode(true);doc.querySelectorAll('script:not(#app),meta[http-equiv],base').forEach(e=>e.remove());
+const src='<!DOCTYPE html>\n'+doc.outerHTML;
+const $=i=>document.getElementById(i);
+const fmt=z=>new Intl.DateTimeFormat('zh-CN',{timeZone:z,month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+const f1=fmt('America/Los_Angeles'),f2=fmt('America/Mazatlan');
+const steps=[...document.querySelectorAll('[data-t]')];
+const tick=()=>{const n=Date.now();$('c1').textContent=f1.format(n);$('c2').textContent=f2.format(n);
+ let cur=null,nx=null;for(const s of steps){const t=Date.parse(s.dataset.t);if(t<=n)cur=s;else if(!nx)nx=s;s.classList.remove('now')}
+ const end=Date.parse('2027-01-05T02:00:00-08:00');
+ if(cur&&n<end)cur.classList.add('now');
+ const first=Date.parse(steps[0].dataset.t),box=$('next').querySelector('span');
+ if(n>=end)box.textContent='行程结束，欢迎回家';
+ else if(n>=first-5400000&&nx)box.textContent=nx.querySelector('time').textContent+' '+nx.querySelector('h4').textContent;
+ else if(!nx)box.textContent=cur.querySelector('h4').textContent};
+tick();setInterval(tick,15000);
+const K='cabo-2027-',get=k=>{try{return localStorage.getItem(K+k)}catch{return null}},set=(k,v)=>{try{localStorage.setItem(K+k,v)}catch{}};
+for(const c of document.querySelectorAll('input[type=checkbox]')){c.checked=get(c.id)==='1';c.addEventListener('change',()=>set(c.id,c.checked?'1':'0'))}
+const d=$('dlg');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ const t=b.closest('.es')?.querySelector('.big').textContent;
+ if(b.classList.contains('show')){$('dt').textContent=t;d.showModal()}
+ if(b.classList.contains('copy')){const o='复制';navigator.clipboard?.writeText(t).then(()=>{b.textContent='已复制'},()=>{b.textContent='长按文字复制'});if(!navigator.clipboard)b.textContent='长按文字复制';setTimeout(()=>{b.textContent=o},2500)}});
+$('dc').addEventListener('click',()=>d.close());
+if(location.protocol.startsWith('http')){const b=$('dl');b.hidden=false;
+ b.addEventListener('click',()=>{const u=URL.createObjectURL(new Blob([src],{type:'text/html;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='cabo-guide.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);$('dlm').textContent='在浏览器的下载里，或文件 app 里打开'})}
+}
+</script></body></html>
